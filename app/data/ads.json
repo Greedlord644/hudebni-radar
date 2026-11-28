@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:51:37.727457+00:00",
+  "updatedAt": "2026-11-28T23:01:55.472516+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -220,6 +220,27 @@
     }
   ],
   "interesting": [
+    {
+      "id": "bandmate:798beca0-1df1-4bd1-ae73-001f09ebfc7c",
+      "title": "Založíme groove/sludge/death/thrash metalovou kapelu",
+      "url": "https://bandmate.cz/inzerat/zalo-me-groove-sludge-death-thrash-metalovou-kapelu-eiAMpn",
+      "date": "2026-11-28T22:53:02.521569+00:00",
+      "location": "Praha",
+      "author": "Filip Mleziva",
+      "excerpt": "Založíme groove/sludge/death/thrash metalovou kapelu Je mi 18 a hledám k sobě frajerky nebo borce, kteří mají rádi starší a hodně heavy metal. Chtěl bych hrát něco ve stylu Pantery, klidně namíchaný s něčím prasáckým jako Louisiana sludge, něčím syrovějším, nebo víc rafinovaným jako Florida death metal. Přesnou představu nemám,…",
+      "description": "Založíme groove/sludge/death/thrash metalovou kapelu Je mi 18 a hledám k sobě frajerky nebo borce, kteří mají rádi starší a hodně heavy metal. Chtěl bych hrát něco ve stylu Pantery, klidně namíchaný s něčím prasáckým jako Louisiana sludge, něčím syrovějším, nebo víc rafinovaným jako Florida death metal. Přesnou představu nemám, nechal bych to přirozeně někam spadnout.\nChtěl bych nejvíc hrát na kytaru, případně se zpěvem, nebo taky frontman na micu. Nechal bych to ale osudu, jak se sejdeme a budeme fungovat.\nMoje největší inspirace je Pantera, Death (a jiný death metal), Superjoint Ritual, Down (a další Louisiana sludge metal), zbytek je různej ale je to prostě metal do konce 90. let\nTakže pokud jsi holka nebo kluk, ideálně z Prahy 4 a ve věku 16 - 20, nelíbí se ti hudba, kterou poslouchají tvoji známí, a chceš hrát heavy, tak se ozvi. :) metal, rock kytara,zpěv",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Bandmate",
+      "score": 71,
+      "reasons": [
+        "Praha",
+        "lokální networking",
+        "podrobný inzerát"
+      ]
+    },
     {
       "id": "hudebnibazar:794164",
       "title": "Zpěv rock/punk/metal",
