@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T20:21:10.989967+00:00",
+  "updatedAt": "2026-11-28T20:31:23.956594+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -220,6 +220,28 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:794164",
+      "title": "Zpěv rock/punk/metal",
+      "url": "https://hudebnibazar.cz/zpev-rock-punk-metal/ID794164/",
+      "date": "2026-11-28T21:27:00+01:00",
+      "location": "Mělník",
+      "author": "Edii.Hurrycane",
+      "excerpt": "Ahoj, je mi 29 let jsem začínající zpěvák a rád bych se někde uchytil nebo založil vlastní projekt. Příležitostně hraji i na baskytaru, ale to je takové domácí hraní, na kapelu to není. Co bych chtěl dělat? ideálně Gothic rock/Hardcore punk/grunge, ale nebráním se žádné kytarové hudbě. Jedu spíše čistý hlas, harsh mi nejde. Co…",
+      "description": "Ahoj, je mi 29 let jsem začínající zpěvák a rád bych se někde uchytil nebo založil vlastní projekt.\nPříležitostně hraji i na baskytaru, ale to je takové domácí hraní, na kapelu to není.\nCo bych chtěl dělat? ideálně Gothic rock/Hardcore punk/grunge, ale nebráním se žádné kytarové hudbě. Jedu spíše čistý hlas, harsh mi nejde.\nCo mě inspiruje? Danzig, Misfits, The Cult, Charon, Type O Negative, Paradise Lost, Alice In Chains, Black Sabbath, Agnostic Front, U2, Corrosion of Conformity….z české scény zejména Lucie, Wanastowi Vjecy a Visací Zámek či Krucipüsk.\nPreferovaný jazyk? čeština, v angličtině neexceluji.\nOdkud jsem? Neratovice, preferuji nějáký radius Neratovice-Praha-Roudnice řekněme.\nBudu rád za jakoukoliv zprávu. Děkuji.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Grunge"
+      ],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 70,
+      "reasons": [
+        "grunge",
+        "Mělník"
+      ]
+    },
     {
       "id": "hudebnibazar:770622",
       "title": "HLEDÁM AUTORSKÝ BAND",
@@ -544,6 +566,39 @@
       ]
     },
     {
+      "id": "hudebnibazar:794691",
+      "title": "Hledáme Zpěváka/Zpěvačku do Modern Metal Kapely",
+      "url": "https://hudebnibazar.cz/hledame-zpevaka-zpevacku-do-modern-metal-kapely/ID794691/",
+      "date": "2026-11-27T09:35:00+01:00",
+      "location": "Ostrava",
+      "author": "Vitek.Krizek",
+      "excerpt": "Zdravím Kytarista (17) a bubeník (16) hledají zpěváka/zpěvačku do modern metalové kapely ve stylu: The Plot In You, Spiritbox, Bad Omens, A Day to Remember a Bring Me The Horizon. Hledáme někoho, kdo by zvládl čistý zpěv. Zpěv a texty bychom chtěli v angličtině. Věk okolo 14-21 let. Zkušebnu máme v Ostravě. Pokud bys měl/a…",
+      "description": "Zdravím\nKytarista (17) a bubeník (16) hledají zpěváka/zpěvačku do modern metalové kapely ve stylu: The Plot In You, Spiritbox, Bad Omens, A Day to Remember a Bring Me The Horizon.\nHledáme někoho, kdo by zvládl čistý zpěv.\nZpěv a texty bychom chtěli v angličtině.\nVěk okolo 14-21 let.\nZkušebnu máme v Ostravě.\nPokud bys měl/a zájem tak klidně napiš, nejlépe na Instagram\n@vitothecross nebo @damianstross\nNíže je odkaz na naší nahrávku:\nhttps://drive.google.com/file/d/1NurvJXZZgWt5Y3n_CCzHwQCZV9cu0Atx/view?usp=sharing",
+      "externalLinks": [
+        "https://drive.google.com/file/d/1NurvJXZZgWt5Y3n_CCzHwQCZV9cu0Atx/view?usp=sharing",
+        "https://instagram.com/vitothecross",
+        "https://instagram.com/damianstross"
+      ],
+      "influences": [
+        "Bring Me The Horizon",
+        "Bad Omens",
+        "Spiritbox",
+        "The Plot In You"
+      ],
+      "genres": [
+        "Modern metal"
+      ],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 100,
+      "reasons": [
+        "Bring Me The Horizon",
+        "Bad Omens",
+        "odkaz na profil / ukázku",
+        "Ostrava"
+      ]
+    },
+    {
       "id": "hudebnibazar:775914",
       "title": "Hledáme Baskytaristu/Baskytaristku do Modern Metal Kapely",
       "url": "https://hudebnibazar.cz/hledame-baskytaristu-baskytaristku-do-modern-metal-kapely/ID775914/",
@@ -563,39 +618,6 @@
         "The Plot In You",
         "Dayseeker",
         "Normandie"
-      ],
-      "genres": [
-        "Modern metal"
-      ],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 100,
-      "reasons": [
-        "Bring Me The Horizon",
-        "Bad Omens",
-        "odkaz na profil / ukázku",
-        "Ostrava"
-      ]
-    },
-    {
-      "id": "hudebnibazar:794691",
-      "title": "Hledáme Zpěváka/Zpěvačku do Modern Metal Kapely",
-      "url": "https://hudebnibazar.cz/hledame-zpevaka-zpevacku-do-modern-metal-kapely/ID794691/",
-      "date": "2026-11-27T09:35:00+01:00",
-      "location": "Ostrava",
-      "author": "Vitek.Krizek",
-      "excerpt": "Zdravím Kytarista (17) a bubeník (16) hledají zpěváka/zpěvačku do modern metalové kapely ve stylu: The Plot In You, Spiritbox, Bad Omens, A Day to Remember a Bring Me The Horizon. Hledáme někoho, kdo by zvládl čistý zpěv. Zpěv a texty bychom chtěli v angličtině. Věk okolo 14-21 let. Zkušebnu máme v Ostravě. Pokud bys měl/a…",
-      "description": "Zdravím\nKytarista (17) a bubeník (16) hledají zpěváka/zpěvačku do modern metalové kapely ve stylu: The Plot In You, Spiritbox, Bad Omens, A Day to Remember a Bring Me The Horizon.\nHledáme někoho, kdo by zvládl čistý zpěv.\nZpěv a texty bychom chtěli v angličtině.\nVěk okolo 14-21 let.\nZkušebnu máme v Ostravě.\nPokud bys měl/a zájem tak klidně napiš, nejlépe na Instagram\n@vitothecross nebo @damianstross\nNíže je odkaz na naší nahrávku:\nhttps://drive.google.com/file/d/1NurvJXZZgWt5Y3n_CCzHwQCZV9cu0Atx/view?usp=sharing",
-      "externalLinks": [
-        "https://drive.google.com/file/d/1NurvJXZZgWt5Y3n_CCzHwQCZV9cu0Atx/view?usp=sharing",
-        "https://instagram.com/vitothecross",
-        "https://instagram.com/damianstross"
-      ],
-      "influences": [
-        "Bring Me The Horizon",
-        "Bad Omens",
-        "Spiritbox",
-        "The Plot In You"
       ],
       "genres": [
         "Modern metal"
@@ -2012,28 +2034,6 @@
         "podrobný inzerát",
         "jasný projekt / zkušenosti",
         "Plzeň"
-      ]
-    },
-    {
-      "id": "hudebnibazar:794164",
-      "title": "Zpěv rock/punk/metal",
-      "url": "https://hudebnibazar.cz/zpev-rock-punk-metal/ID794164/",
-      "date": "2026-11-18T10:05:00+01:00",
-      "location": "Mělník",
-      "author": "Edii.Hurrycane",
-      "excerpt": "Ahoj, je mi 29 let jsem začínající zpěvák a rád bych se někde uchytil nebo založil vlastní projekt. Příležitostně hraji i na baskytaru, ale to je takové domácí hraní, na kapelu to není. Co bych chtěl dělat? ideálně Gothic rock/Hardcore punk/grunge, ale nebráním se žádné kytarové hudbě. Jedu spíše čistý hlas, harsh mi nejde. Co…",
-      "description": "Ahoj, je mi 29 let jsem začínající zpěvák a rád bych se někde uchytil nebo založil vlastní projekt.\nPříležitostně hraji i na baskytaru, ale to je takové domácí hraní, na kapelu to není.\nCo bych chtěl dělat? ideálně Gothic rock/Hardcore punk/grunge, ale nebráním se žádné kytarové hudbě. Jedu spíše čistý hlas, harsh mi nejde.\nCo mě inspiruje? Danzig, Misfits, The Cult, Charon, Type O Negative, Paradise Lost, Alice In Chains, Black Sabbath, Agnostic Front, U2, Corrosion of Conformity….z české scény zejména Lucie, Wanastowi Vjecy a Visací Zámek či Krucipüsk.\nPreferovaný jazyk? čeština, v angličtině neexceluji.\nOdkud jsem? Neratovice, preferuji nějáký radius Neratovice-Praha-Roudnice řekněme.\nBudu rád za jakoukoliv zprávu. Děkuji.",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [
-        "Grunge"
-      ],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 70,
-      "reasons": [
-        "grunge",
-        "Mělník"
       ]
     },
     {
