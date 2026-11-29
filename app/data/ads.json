@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:11:34.334961+00:00",
+  "updatedAt": "2026-11-29T12:21:30.371416+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -220,6 +220,27 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:796312",
+      "title": "Kapela z Prahy hledá basáka!",
+      "url": "https://hudebnibazar.cz/kapela-z-prahy-hleda-basaka/ID796312/",
+      "date": "2026-11-29T13:11:00+01:00",
+      "location": "Praha 9",
+      "author": "Jan.Koptik2",
+      "excerpt": "Kytarista a bubeník hledají basáka do rockového projektu hudebně inspirovaného Nirvanou, NIN nebo Tool. Jsme cca rok fungující kapela, která ale stále tak trochu začíná. Aranžmá písní jsou zčásti hotová. Od tebe chceme, aby ses jich držel, ale zároveň máš prostor pro vlastní kreativitu a hlavně pro diskuzi. Předchozí basák…",
+      "description": "Kytarista a bubeník hledají basáka do rockového projektu hudebně inspirovaného Nirvanou, NIN nebo Tool. Jsme cca rok fungující kapela, která ale stále tak trochu začíná. Aranžmá písní jsou zčásti hotová. Od tebe chceme, aby ses jich držel, ale zároveň máš prostor pro vlastní kreativitu a hlavně pro diskuzi. Předchozí basák odešel z důvodu kreativních neshod. Teď hledáme náhradu, která je pracovitá, zároveň ale není maniak, co bude vše hrotit. Nejsme žádná filharmonie :)\nPokud bys měl zájem, určitě se ozvi!",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 74,
+      "reasons": [
+        "Praha 9",
+        "lokální networking",
+        "podrobný inzerát"
+      ]
+    },
     {
       "id": "hudebnibazar:785747",
       "title": "HLEDÁM SPOLUHRÁČE",
