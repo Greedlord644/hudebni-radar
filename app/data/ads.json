@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T09:51:33.518219+00:00",
+  "updatedAt": "2026-11-29T10:01:56.093046+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -220,6 +220,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:785747",
+      "title": "HLEDÁM SPOLUHRÁČE",
+      "url": "https://hudebnibazar.cz/hledam-spoluhrace/ID785747/",
+      "date": "2026-11-29T10:59:00+01:00",
+      "location": "Praha 4",
+      "author": "Gogen.77",
+      "excerpt": "Jsem kytarista a hledám spoluhráče... ( tím myslím, hotovou kapelu.) Mám solidní zkušenosti, vybavení a hlavně chuť dělat kvalitní, autorskou muziku. (ROCK/HARD) Lokalita Praha",
+      "description": "Jsem kytarista a hledám spoluhráče...\n( tím myslím, hotovou kapelu.)\nMám solidní zkušenosti, vybavení a hlavně chuť dělat kvalitní, autorskou muziku. (ROCK/HARD)\nLokalita Praha",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 69,
+      "reasons": [
+        "Praha 4",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:785363",
       "title": "Melodic deathmetalová kapela z Prahy hledá bubeníka",
@@ -1403,26 +1423,6 @@
         "jasný projekt / zkušenosti",
         "odkaz na profil / ukázku",
         "Karviná"
-      ]
-    },
-    {
-      "id": "hudebnibazar:785747",
-      "title": "HLEDÁM SPOLUHRÁČE",
-      "url": "https://hudebnibazar.cz/hledam-spoluhrace/ID785747/",
-      "date": "2026-11-24T11:16:00+01:00",
-      "location": "Praha 4",
-      "author": "Gogen.77",
-      "excerpt": "Jsem kytarista a hledám spoluhráče... ( tím myslím, hotovou kapelu.) Mám solidní zkušenosti, vybavení a hlavně chuť dělat kvalitní, autorskou muziku. (ROCK/HARD) Lokalita Praha",
-      "description": "Jsem kytarista a hledám spoluhráče...\n( tím myslím, hotovou kapelu.)\nMám solidní zkušenosti, vybavení a hlavně chuť dělat kvalitní, autorskou muziku. (ROCK/HARD)\nLokalita Praha",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 69,
-      "reasons": [
-        "Praha 4",
-        "lokální networking"
       ]
     },
     {
@@ -5850,27 +5850,6 @@
       "reasons": [
         "Praha-východ",
         "lokální networking"
-      ]
-    },
-    {
-      "id": "hudebnibazar:711741",
-      "title": "Klávesáka  do autorského  projektu",
-      "url": "https://hudebnibazar.cz/klavesaka-do-autorskeho-projektu/ID711741/",
-      "date": "2026-09-30T11:52:00+02:00",
-      "location": "Karviná",
-      "author": "Dali.Kytara",
-      "excerpt": "Starší vyhraný solový kytarista s vlastními CD a autorským projektem, hledá k doplnění kapely klávesáka s chutí si zahrát.. Složení bass, kytara, bicí, vocal, případně kláves. Spousta materiálu k realizaci, vybavená zkušebna OV, Frenštát,včetně bicích. Stylově Blues rock, Funky, pop rock,hardrock. OV,KA,N.Jičin, Frenštát.",
-      "description": "Starší vyhraný solový kytarista s vlastními CD a autorským projektem, hledá k doplnění kapely klávesáka s chutí si zahrát.. Složení bass, kytara, bicí, vocal, případně kláves. Spousta materiálu k realizaci, vybavená zkušebna OV, Frenštát,včetně bicích. Stylově Blues rock, Funky, pop rock,hardrock.\nOV,KA,N.Jičin, Frenštát.",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 69,
-      "reasons": [
-        "podrobný inzerát",
-        "jasný projekt / zkušenosti",
-        "Karviná"
       ]
     }
   ]
