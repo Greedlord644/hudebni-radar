@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T19:11:35.473395+00:00",
+  "updatedAt": "2026-11-29T19:21:25.622616+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -220,6 +220,52 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:793637",
+      "title": "Podklady, tracky, Half-playback",
+      "url": "https://hudebnibazar.cz/podklady-tracky-half-playback/ID793637/",
+      "date": "2026-11-29T20:20:00+01:00",
+      "location": "Praha 2",
+      "author": "Nik.Ole",
+      "excerpt": "Potřebuju někoho, kdo dokáže udělat zajímavé podklady (nebo backing tracky) na live hraní – něco kde by byly kliky a nějaký samply / elektronika a tak. Jsme trio: kytara, bicí, basa. Harajeme Hendrixe, tvrdší muziku, psychedelic a tak. Ale chceme co celé udělat trochu jinak. Najde se někdo kreativní?",
+      "description": "Potřebuju někoho, kdo dokáže udělat zajímavé podklady (nebo backing tracky) na live hraní – něco kde by byly kliky a nějaký samply / elektronika a tak. Jsme trio: kytara, bicí, basa. Harajeme Hendrixe, tvrdší muziku, psychedelic a tak. Ale chceme co celé udělat trochu jinak. Najde se někdo kreativní?",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Elektronika"
+      ],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 60,
+      "reasons": [
+        "elektronika",
+        "Praha 2"
+      ]
+    },
+    {
+      "id": "hudebnibazar:796418",
+      "title": "Kapela Ta(h)udba hledá kytaristu",
+      "url": "https://hudebnibazar.cz/kapela-ta-h-udba-hleda-kytaristu/ID796418/",
+      "date": "2026-11-29T20:18:00+01:00",
+      "location": "Kroměříž",
+      "author": "Martin.Valenta3",
+      "excerpt": "Ahoj, do zaběhlé kapely hledáme kytaristu, který zvládne i sóla. Hrajeme párkrát do roka a tak nám to vyhovuje. Hrajeme styl Klus, Mirai atd. Časem vlastní tvorbu. Zkušebnu máme v Roštíně. Ozvi se",
+      "description": "Ahoj, do zaběhlé kapely hledáme kytaristu, který zvládne i sóla. Hrajeme párkrát do roka a tak nám to vyhovuje. Hrajeme styl Klus, Mirai atd. Časem vlastní tvorbu. Zkušebnu máme v Roštíně. Ozvi se",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=ZWxI511kOBA"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 78,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "odkaz na profil / ukázku",
+        "Kroměříž"
+      ]
+    },
     {
       "id": "hudebnibazar:784002",
       "title": "Kytarista hledá Trash metal band",
@@ -1664,28 +1710,6 @@
       "reasons": [
         "hledá produkci / pomoc se skladbami",
         "Brno"
-      ]
-    },
-    {
-      "id": "hudebnibazar:793637",
-      "title": "Podklady, tracky, Half-playback",
-      "url": "https://hudebnibazar.cz/podklady-tracky-half-playback/ID793637/",
-      "date": "2026-11-22T20:47:00+01:00",
-      "location": "Praha 2",
-      "author": "Nik.Ole",
-      "excerpt": "Potřebuju někoho, kdo dokáže udělat zajímavé podklady (nebo backing tracky) na live hraní – něco kde by byly kliky a nějaký samply / elektronika a tak. Jsme trio: kytara, bicí, basa. Harajeme Hendrixe, tvrdší muziku, psychedelic a tak. Ale chceme co celé udělat trochu jinak. Najde se někdo kreativní?",
-      "description": "Potřebuju někoho, kdo dokáže udělat zajímavé podklady (nebo backing tracky) na live hraní – něco kde by byly kliky a nějaký samply / elektronika a tak. Jsme trio: kytara, bicí, basa. Harajeme Hendrixe, tvrdší muziku, psychedelic a tak. Ale chceme co celé udělat trochu jinak. Najde se někdo kreativní?",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [
-        "Elektronika"
-      ],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 60,
-      "reasons": [
-        "elektronika",
-        "Praha 2"
       ]
     },
     {
