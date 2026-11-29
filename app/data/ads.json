@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T22:31:41.273372+00:00",
+  "updatedAt": "2026-11-29T22:41:33.650515+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -220,6 +220,31 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:796452",
+      "title": "Kapela Seriózny Biznis hľadá bubeníka",
+      "url": "https://hudebnibazar.cz/kapela-seriozny-biznis-hlada-bubenika/ID796452/",
+      "date": "2026-11-29T23:36:00+01:00",
+      "location": "Bratislavský kraj",
+      "author": "Vladimir.Gregor",
+      "excerpt": "Hľadáme do punk rockovej kapely bubeníka. Hráme vlastnú tvorbu so slovenskými textami https://www.youtube.com/@Serioznybiznis Máme vlastnú skúšobňu aj s bicími a skušky sú pravidelne každý týždeň. Ak ťa inzerát zaujal, napíš SMS alebo správu na facebooku: https://www.facebook.com/groups//user/ P.S. Bicie máme vlastné, aj…",
+      "description": "Hľadáme do punk rockovej kapely bubeníka. Hráme vlastnú tvorbu so slovenskými textami\nhttps://www.youtube.com/@Serioznybiznis\nMáme vlastnú skúšobňu aj s bicími a skušky sú pravidelne každý týždeň. Ak ťa inzerát zaujal, napíš SMS alebo správu na facebooku: https://www.facebook.com/groups//user/\nP.S. Bicie máme vlastné, aj stojany na činely, ale samotné činely a pedál na kopák sú len provizórne, odporúčame priniesť si vlastné",
+      "externalLinks": [
+        "https://www.youtube.com/@Serioznybiznis",
+        "https://www.facebook.com/groups/210213949015536/user/100095038972904/",
+        "https://instagram.com/Serioznybiznis"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 78,
+      "reasons": [
+        "podrobný inzerát",
+        "odkaz na profil / ukázku",
+        "Bratislavský kraj"
+      ]
+    },
     {
       "id": "hudebnibazar:793637",
       "title": "Podklady, tracky, Half-playback",
