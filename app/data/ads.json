@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T15:02:01.725160+00:00",
+  "updatedAt": "2026-11-30T15:11:38.595045+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -220,6 +220,30 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:796569",
+      "title": "Cacophonia - Thrashcore Pardubice hledají basáka",
+      "url": "https://hudebnibazar.cz/cacophonia-thrashcore-pardubice-hledaji-basaka/ID796569/",
+      "date": "2026-11-30T16:04:00+01:00",
+      "location": "Pardubice",
+      "author": "Stepan.Krivka",
+      "excerpt": "Nazdár! Hledáme loudila hlubokých tónů a parťáka do naší sestavy. Jsme kapela co začala po létech znovu hrát, máme vlastní a pouze vlastní autorskou tvorbu, zkušebnu v centru Pardubic se studiem kde si tvoříme ten náš gulášek. Na nic si nehrajeme, je nám přes 30, někomu i trochu víc přes 30. Máme chuť a hlavně nás to baví,…",
+      "description": "Nazdár!\nHledáme loudila hlubokých tónů a parťáka do naší sestavy.\nJsme kapela co začala po létech znovu hrát, máme vlastní a pouze vlastní autorskou tvorbu, zkušebnu v centru Pardubic se studiem kde si tvoříme ten náš gulášek.\nNa nic si nehrajeme, je nám přes 30, někomu i trochu víc přes 30.\nMáme chuť a hlavně nás to baví, děláme to pro sebe.\nMomentálně máme nasmlouvané koncerty, na květen zabookované studio. A rádi bychom už do toho napasovali nového basáka.\nCo vyžadujeme?\nMusíš chtít to dělat, je úplně jedno kolik ti je, bylo nebo bude, je naprosto jedno jestli ses bílej, žlutej nebo lososově růžovej. Hlavně to musíš chtít.\nMít nějaký nadhled a chtít pomoct s posouváním tělesa dopředu.\nMenší ochutnávka v odkazu.",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=ndg0WmEj12w"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 87,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "odkaz na profil / ukázku",
+        "Pardubice"
+      ]
+    },
     {
       "id": "hudebnibazar:796520",
       "title": "Studio Leo Holan, produkce... ex. ŠkWor",
