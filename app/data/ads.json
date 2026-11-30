@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:41:35.833456+00:00",
+  "updatedAt": "2026-11-30T17:51:42.923848+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -220,6 +220,30 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:770726",
+      "title": "Hledá se kytarista",
+      "url": "https://hudebnibazar.cz/hleda-se-kytarista/ID770726/",
+      "date": "2026-11-30T18:48:00+01:00",
+      "location": "Praha 15",
+      "author": "Katerina.Re",
+      "excerpt": "Máš sedmistrunku a baví Tě metal? Click. Samply. Živí: Bicí + Kytara + Basa + Zpěv Zpěv, Basu a Bicí máme. Kytaru (už) ne. Ale to neva - čekáme na TEBE a těšíme se, až se ozveš. PS: Jo a myslíme to fakt vážně, deska je na světě, další věci nachystané ve studiu a další koncerty se domlouvají.…",
+      "description": "Máš sedmistrunku a baví Tě metal?\nClick.\nSamply.\nŽiví: Bicí + Kytara + Basa + Zpěv\nZpěv, Basu a Bicí máme.\nKytaru (už) ne.\nAle to neva - čekáme na TEBE a těšíme se, až se ozveš.\nPS: Jo a myslíme to fakt vážně, deska je na světě, další věci nachystané ve studiu a další koncerty se domlouvají.\nhttps://www.youtube.com/@ROKKA_brightsun",
+      "externalLinks": [
+        "https://www.youtube.com/@ROKKA_brightsun",
+        "https://instagram.com/ROKKA_brightsun"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 81,
+      "reasons": [
+        "Praha 15",
+        "lokální networking",
+        "odkaz na profil / ukázku"
+      ]
+    },
     {
       "id": "hudebnibazar:796599",
       "title": "Hledáme zkušebnu",
