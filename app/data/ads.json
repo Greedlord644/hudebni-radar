@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T18:21:37.014124+00:00",
+  "updatedAt": "2026-11-30T18:31:40.655177+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -221,6 +221,30 @@
   ],
   "interesting": [
     {
+      "id": "hudebnibazar:788089",
+      "title": "Hledá se basák",
+      "url": "https://hudebnibazar.cz/hleda-se-basak/ID788089/",
+      "date": "2026-11-30T19:20:00+01:00",
+      "location": "Uherské Hradiště",
+      "author": "Tomas.Pa",
+      "excerpt": "Čau všichni, v kapele Shreds hledáme basáka. Nedávno jsme vydali druhé album a náš baskytarista musel odejít. Hledáme hlavně pohodového člověka, co má chuť hrát a bude ho to bavit. Zkušebnu máme ve Strážnici. Pokud bys měl zájem nebo o někom věděl, budeme rádi, když přijedeš na zkoušku!",
+      "description": "Čau všichni, v kapele Shreds hledáme basáka. Nedávno jsme vydali druhé album a náš baskytarista musel odejít. Hledáme hlavně pohodového člověka, co má chuť hrát a bude ho to bavit. Zkušebnu máme ve Strážnici. Pokud bys měl zájem nebo o někom věděl, budeme rádi, když přijedeš na zkoušku!",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=G1BkTSaKT3E"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 78,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "odkaz na profil / ukázku",
+        "Uherské Hradiště"
+      ]
+    },
+    {
       "id": "hudebnibazar:770726",
       "title": "Hledá se kytarista",
       "url": "https://hudebnibazar.cz/hleda-se-kytarista/ID770726/",
@@ -242,6 +266,26 @@
         "Praha 15",
         "lokální networking",
         "odkaz na profil / ukázku"
+      ]
+    },
+    {
+      "id": "bandmate:95fc75fb-262b-4147-a798-8f44f11f6cd5",
+      "title": "Looking for someone to sing musical theatre duet",
+      "url": "https://bandmate.cz/inzerat/looking-for-someone-to-sing-musical-theatre-duet-NJndbB",
+      "date": "2026-11-30T18:23:12.868358+00:00",
+      "location": "Praha",
+      "author": "Diana",
+      "excerpt": "Looking for someone to sing musical theatre duet Looking for a boy/man to sing \"Love is an open door\" from the movie \"Frozen\". klasika zpěv",
+      "description": "Looking for someone to sing musical theatre duet Looking for a boy/man to sing \"Love is an open door\" from the movie \"Frozen\". klasika zpěv",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Bandmate",
+      "score": 66,
+      "reasons": [
+        "Praha",
+        "lokální networking"
       ]
     },
     {
@@ -1539,30 +1583,6 @@
         "podrobný inzerát",
         "jasný projekt / zkušenosti",
         "Brno"
-      ]
-    },
-    {
-      "id": "hudebnibazar:788089",
-      "title": "Hledá se basák",
-      "url": "https://hudebnibazar.cz/hleda-se-basak/ID788089/",
-      "date": "2026-11-25T18:35:00+01:00",
-      "location": "Uherské Hradiště",
-      "author": "Tomas.Pa",
-      "excerpt": "Čau všichni, v kapele Shreds hledáme basáka. Nedávno jsme vydali druhé album a náš baskytarista musel odejít. Hledáme hlavně pohodového člověka, co má chuť hrát a bude ho to bavit. Zkušebnu máme ve Strážnici. Pokud bys měl zájem nebo o někom věděl, budeme rádi, když přijedeš na zkoušku!",
-      "description": "Čau všichni, v kapele Shreds hledáme basáka. Nedávno jsme vydali druhé album a náš baskytarista musel odejít. Hledáme hlavně pohodového člověka, co má chuť hrát a bude ho to bavit. Zkušebnu máme ve Strážnici. Pokud bys měl zájem nebo o někom věděl, budeme rádi, když přijedeš na zkoušku!",
-      "externalLinks": [
-        "https://www.youtube.com/watch?v=G1BkTSaKT3E"
-      ],
-      "influences": [],
-      "genres": [],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 78,
-      "reasons": [
-        "podrobný inzerát",
-        "jasný projekt / zkušenosti",
-        "odkaz na profil / ukázku",
-        "Uherské Hradiště"
       ]
     },
     {
