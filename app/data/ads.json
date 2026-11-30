@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:11:37.840392+00:00",
+  "updatedAt": "2026-11-30T11:21:35.618716+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -220,6 +220,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:796520",
+      "title": "Studio Leo Holan, produkce... ex. ŠkWor",
+      "url": "https://hudebnibazar.cz/studio-leo-holan-produkce-ex-skwor/ID796520/",
+      "date": "2026-11-30T12:20:00+01:00",
+      "location": "Praha-východ",
+      "author": "Leo.Holan",
+      "excerpt": "Nabízím své bohaté a dlouholeté zkušenosti s nahráváním a produkcí většinou rockové hudby. Těším se na spolupráci s Vámi...",
+      "description": "Nabízím své bohaté a dlouholeté zkušenosti s nahráváním a produkcí většinou rockové hudby.\nTěším se na spolupráci s Vámi...",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 69,
+      "reasons": [
+        "Praha-východ",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:778529",
       "title": "INSCRIPTION HLEDÁ KYTARISTU",
