@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T20:01:53.555134+00:00",
+  "updatedAt": "2026-11-30T20:11:34.002271+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -220,6 +220,27 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:777182",
+      "title": "Bubeník! Baskytarista! Kytarista! Art rock band tě chce!",
+      "url": "https://hudebnibazar.cz/bubenik-baskytarista-kytarista-art-rock-band-te-chce/ID777182/",
+      "date": "2026-11-30T21:03:00+01:00",
+      "location": "Praha 7",
+      "author": "Adelaidethegirl",
+      "excerpt": "Jsem písničkářka, zpěvačka a keyboardistka. Hledám hráče do kapely, ideálně hrát mé písně, kterých přibylo dost za posledních 28 let. Nápad je začít hrát co nejdřív po Praze a pak klidně i dál. Mám zkušebnu, takže jsem připravena začít zkoušet ihned, každý týden. Ženr je něco jako art rock, alt pop, industriální pop. Inspiraci…",
+      "description": "Jsem písničkářka, zpěvačka a keyboardistka. Hledám hráče do kapely, ideálně hrát mé písně, kterých přibylo dost za posledních 28 let. Nápad je začít hrát co nejdřív po Praze a pak klidně i dál. Mám zkušebnu, takže jsem připravena začít zkoušet ihned, každý týden.\nŽenr je něco jako art rock, alt pop, industriální pop. Inspiraci beru od PJ Harvey, Fiona Apple, Radiohead, Muse, Nirvana, FKA Twigs, NIN, Flaming Lips atd. Písně jsou už napsané a nahrané, ale ráda bych slyšela jak je přizpůsobíte ke svému stylu hraní a ke kapele celkově.\nNejlépe lidé v podobné životní fázi, tak mezi 23-37 a se zkušenostmi se svým nástrojem hrát s kapelou i live. Můžem mluvit česky, nebo anglicky. Pokud si myslíte, že bysme si sedli mi napište.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 74,
+      "reasons": [
+        "Praha 7",
+        "lokální networking",
+        "podrobný inzerát"
+      ]
+    },
     {
       "id": "hudebnibazar:788089",
       "title": "Hledá se basák",
