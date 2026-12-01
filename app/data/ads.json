@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T20:11:34.314496+00:00",
+  "updatedAt": "2026-12-01T20:21:46.493053+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -243,6 +243,30 @@
         "lokální networking",
         "odkaz na profil / ukázku",
         "podrobný inzerát"
+      ]
+    },
+    {
+      "id": "bandmate:40ddc6e8-6597-4580-a391-8616c91cd0a3",
+      "title": "MYIONA hledá kytaristu a baskytaristu | Modern Alternative Metal | Praha",
+      "url": "https://bandmate.cz/inzerat/myiona-hled-kytaristu-a-baskytaristu-modern-alternative-meta-kdya9o",
+      "date": "2026-12-01T20:12:38.622564+00:00",
+      "location": "Praha",
+      "author": "MYIONA",
+      "excerpt": "MYIONA hledá kytaristu a baskytaristu | Modern Alternative Metal | Praha MYIONA hledá kytaristu a baskytaristu | Modern Alternative Metal | Praha Jsme hudební projekt MYIONA, který se po období věnovaném převážně elektronické hudbě rozhodl vydat novým směrem – k živé kapele a modernímu alternativnímu metalu. Chceme propojit…",
+      "description": "MYIONA hledá kytaristu a baskytaristu | Modern Alternative Metal | Praha MYIONA hledá kytaristu a baskytaristu | Modern Alternative Metal | Praha\nJsme hudební projekt MYIONA, který se po období věnovaném převážně elektronické hudbě rozhodl vydat novým směrem – k živé kapele a modernímu alternativnímu metalu.\nChceme propojit hutné kytary, živou baskytaru, melodické vokály, screaming a elektronické prvky včetně samplů a atmosférických ploch.\nHledáme muzikanty se vztahem k Alternative Metal / Metalcore / Modern Metal, kteří mají vlastní nápady, cit pro melodii i energii a chuť tvořit autorskou hudbu.\nNejde nám jen o doplnění sestavy, ale o společné budování kapely s vlastní identitou a ambicí koncertovat.\nLokalita: Praha a blízké okolí.\nPokud tě naše vize oslovuje, ozvi se nám! 🤘 metal, elektronika kytara,basa",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Alt-metal",
+        "Modern metal",
+        "Elektronika"
+      ],
+      "isPrague": true,
+      "source": "Bandmate",
+      "score": 94,
+      "reasons": [
+        "alternative metal",
+        "Praha"
       ]
     },
     {
@@ -6011,30 +6035,6 @@
         "podrobný inzerát",
         "jasný projekt / zkušenosti",
         "Náchod"
-      ]
-    },
-    {
-      "id": "hudebnibazar:785575",
-      "title": "Hledám doprovodného kytaristu!",
-      "url": "https://hudebnibazar.cz/hledam-doprovodneho-kytaristu/ID785575/",
-      "date": "2026-10-02T22:19:00+02:00",
-      "location": "Hodonín",
-      "author": "Jakub.Lupac2",
-      "excerpt": "Ahoj, jmenuji se Jakub, jsem zpěvák a rád bych našel kytaristu, se kterým bych mohl společně hrát, tvořit vlastní písně a časem i vystupovat. Hudebně mě baví především pop a šanson. Hledám někoho, kdo má podobné hudební cítění, chuť tvořit a rád by se pustil do společného hudebního projektu. Nejde mi jen o občasné hraní, ale…",
-      "description": "Ahoj, jmenuji se Jakub, jsem zpěvák a rád bych našel kytaristu, se kterým bych mohl společně hrát, tvořit vlastní písně a časem i vystupovat.\nHudebně mě baví především pop a šanson. Hledám někoho, kdo má podobné hudební cítění, chuť tvořit a rád by se pustil do společného hudebního projektu.\nNejde mi jen o občasné hraní, ale také o vzájemnou inspiraci, společné nápady a případně i pravidelné vystupování. ?\nPokud tě to zaujalo, budu rád, když se mi ozveš.",
-      "externalLinks": [
-        "https://www.youtube.com/watch?v=oxHL-WqMmDY"
-      ],
-      "influences": [],
-      "genres": [],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 75,
-      "reasons": [
-        "podrobný inzerát",
-        "jasný projekt / zkušenosti",
-        "odkaz na profil / ukázku",
-        "Hodonín"
       ]
     }
   ]
