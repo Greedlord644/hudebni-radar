@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T11:02:37.486700+00:00",
+  "updatedAt": "2026-12-01T11:11:32.631104+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -220,6 +220,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:795747",
+      "title": "Hledám hudebního parťáka pro společné tvoření a nahrávání",
+      "url": "https://hudebnibazar.cz/hledam-hudebniho-partaka-pro-spolecne-tvoreni-a-nahravani/ID795747/",
+      "date": "2026-12-01T12:08:00+01:00",
+      "location": "Praha 5",
+      "author": "Franz.Tr",
+      "excerpt": "Zdar muzikanti a zvukoví mágové. Hledám někoho, kdo má rád hudbu nejen jako interpret, ale baví ho i její vznik – zvuk, aranže, produkce, hledání správného směru. Ideálně někoho, kdo má vlastní uši, nápady a chuť občas společně něco posunout. Pohybuju se od akustiky přes retrorock a postpunk až k sólovému hraní. Hraju ve třech…",
+      "description": "Zdar muzikanti a zvukoví mágové.\nHledám někoho, kdo má rád hudbu nejen jako interpret, ale baví ho i její vznik – zvuk, aranže, produkce, hledání správného směru. Ideálně někoho, kdo má vlastní uši, nápady a chuť občas společně něco posunout.\nPohybuju se od akustiky přes retrorock a postpunk až k sólovému hraní. Hraju ve třech autorských kapelách, skládám, píšu texty a nahrávám. Nějaké poloprofesionální nahrávky už mám za sebou, domácí archiv demáčů průběžně bobtná.\nJsem slušný textař, svérázný zpěvák, docela dobrý kytarista a obstojný baskytarista. Co mi občas chybí, je druhý pár uší, produkční odstup a někdo, kdo mi řekne, že už toho vrstvení bylo dost. :-)\nJe mi 49 a nechci jen donekonečna hromadit demáče. Rád bych se ve vlastní tvorbě někam posunul.\nBydlím na Praze 5, kousek od Cibulky, doma mám malé studio. Představuju si občasné setkání, poslech, debatu nad aranží nebo zvukem a případně společné nahrávání.\nNejde o placenou zakázku. Hledám někoho, koho by takové společné muzicírování a zvukové experimentování bavilo samo o sobě. Nečekám pravidelnou práci ani závazky. A dobrá večeře jako poděkování je samozřejmost – vařím docela dobře. :-)\nJestli tě baví zvuk, aranžování a autorská hudba, ozvi se.\nPetr alias Franz",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 100,
+      "reasons": [
+        "hledá produkci / pomoc se skladbami",
+        "Praha 5"
+      ]
+    },
     {
       "id": "hudebnibazar:785807",
       "title": "VOLNÝ KYTARISTA",
@@ -1494,26 +1514,6 @@
         "jasný projekt / zkušenosti",
         "odkaz na profil / ukázku",
         "Mladá Boleslav"
-      ]
-    },
-    {
-      "id": "hudebnibazar:795747",
-      "title": "producent projektů, druhý názor pro posun",
-      "url": "https://hudebnibazar.cz/producent-projektu-druhy-nazor-pro-posun/ID795747/",
-      "date": "2026-11-26T09:28:00+01:00",
-      "location": "Praha 5",
-      "author": "Franz.Tr",
-      "excerpt": "Pro sebe a své projekty - od akutria pres retrorock a postpunk k sólohraní, skládání a nahrávání ... hledám producenta, který by pro radost (prachy v tom nejsou) byl ochoten se sem tam sejít, posoudit tvorbu a směr uměleckého vývoje. Bydlím na praze 5, kousek u Cibulky, doma mám ministudio. Hraju v 3 autorských kapelách, je mi…",
-      "description": "Pro sebe a své projekty - od akutria pres retrorock a postpunk k sólohraní, skládání a nahrávání ... hledám producenta, který by pro radost (prachy v tom nejsou) byl ochoten se sem tam sejít, posoudit tvorbu a směr uměleckého vývoje.\nBydlím na praze 5, kousek u Cibulky, doma mám ministudio. Hraju v 3 autorských kapelách, je mi 49, a než zdechnu, chci sám sebou někam pohnout.\nNějaké poloprofi nahrávky jsou za mnou, viz odkaz dole, archív domademáčů bobtná, jsem schopný textař, svojský zpěvák a docela dobrý kytarista, hraju obstojně na basu a někdy má produkce trpí nedostatkem soudnosti.\nJsem dobrý kuchař, takže vždy večeři třeba za to, apod.\nPetr alias Franz",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 100,
-      "reasons": [
-        "hledá produkci / pomoc se skladbami",
-        "Praha 5"
       ]
     },
     {
