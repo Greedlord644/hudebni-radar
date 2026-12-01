@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T18:51:11.601286+00:00",
+  "updatedAt": "2026-12-01T19:02:06.166245+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -220,6 +220,30 @@
     }
   ],
   "interesting": [
+    {
+      "id": "bandmate:2f7f40e3-9d5a-4a41-a5d4-47ac0c53bbc3",
+      "title": "KOSTOLOM HLEDÁ KYTARISTU",
+      "url": "https://bandmate.cz/inzerat/kostolom-hled-kytaristu-VHLihf",
+      "date": "2026-12-01T18:54:48.826761+00:00",
+      "location": "Vrchlabí",
+      "author": "Kostolom",
+      "excerpt": "KOSTOLOM HLEDÁ KYTARISTU Do naší už značně rozjeté kapely Kostolom hledáme nového kytaristu z okolí Vrchlabí nebo z Královéhradeckého kraje! Hledáme někoho, kdo: • Má zkušenosti s kytarou a orientuje se v metalu popřípadě i funku. • Nebojí se experimentovat a přicházet s vlastními nápady. • Je pořádně bláznivej na stage a…",
+      "description": "KOSTOLOM HLEDÁ KYTARISTU Do naší už značně rozjeté kapely Kostolom hledáme nového kytaristu z okolí Vrchlabí nebo z Královéhradeckého kraje!\nHledáme někoho, kdo:\n• Má zkušenosti s kytarou a orientuje se v metalu popřípadě i funku.\n• Nebojí se experimentovat a přicházet s vlastními nápady.\n• Je pořádně bláznivej na stage a nebojí se do toho dát všechno.\n• Má chuť tvořit, zkoušet nové věci a posouvat kapelu dál.\n• Chce v kapele vydržet dlouhodobě a bere to vážně.\nCo očekáváme.\n• 100% přístup a aktivní zapojení do kapely.\n• Ochotu pravidelně zkoušet a udělat si na kapelu čas.\n• Chuť společně tvořit a pracovat na nových věcech.\n• Nehledáme někoho, kdo to bere jen jako občasný koníček, ale člověka, který do toho půjde naplno stejně jako my.\nInstagram: Kostolom.official\nYoutube: Kostolom.official metal, funk, experimentální kytara",
+      "externalLinks": [
+        "https://instagram.com/Kostolom.official"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Bandmate",
+      "score": 81,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "odkaz na profil / ukázku",
+        "Vrchlabí"
+      ]
+    },
     {
       "id": "hudebnibazar:795805",
       "title": "Hledám country partu/kapelu",
