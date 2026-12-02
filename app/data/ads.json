@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T10:11:33.054578+00:00",
+  "updatedAt": "2026-12-02T10:21:37.736225+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -220,6 +220,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:783227",
+      "title": "HLEDÁM AUTORSKÝ BAND",
+      "url": "https://hudebnibazar.cz/hledam-autorsky-band/ID783227/",
+      "date": "2026-12-02T11:19:00+01:00",
+      "location": "Praha 4",
+      "author": "Gogen.77",
+      "excerpt": "Pokud vám chybí nebo naopak překáží kytarista ve zkušeném ROCK-bandu, tak ho ochotně nahradím. Jen aktivní kapely z Prahy.",
+      "description": "Pokud vám chybí nebo naopak překáží kytarista ve zkušeném ROCK-bandu, tak ho ochotně nahradím.\nJen aktivní kapely z Prahy.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 69,
+      "reasons": [
+        "Praha 4",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:761277",
       "title": "SINGER WANTED, ROCK/FOLK ROCK",
@@ -909,7 +929,7 @@
     {
       "id": "midi:259710",
       "title": "ZKUŠENÁ ZPĚVAČKA HLEDÁ KLÁVESISTU  (šanson / pop-rock / jazz) – Pardubice a okolí",
-      "url": "https://www.midi.cz/inzerat/259710/zkusena-zpevacka-hleda-klavesistu-sanson-pop-rock-jazz-–-pardubice-a-okoli/",
+      "url": "http://www.midi.cz/inzerat/259710/zkusena-zpevacka-hleda-klavesistu-sanson-pop-rock-jazz-–-pardubice-a-okoli/",
       "date": "2026-11-29T15:37:00+01:00",
       "location": "Východní Čechy",
       "author": "HudbaPardubice",
@@ -1355,26 +1375,6 @@
         "moderní metal",
         "vlastní tvorba",
         "Svitavy"
-      ]
-    },
-    {
-      "id": "hudebnibazar:783227",
-      "title": "HLEDÁM AUTORSKÝ BAND",
-      "url": "https://hudebnibazar.cz/hledam-autorsky-band/ID783227/",
-      "date": "2026-11-27T11:10:00+01:00",
-      "location": "Praha 4",
-      "author": "Gogen.77",
-      "excerpt": "Pokud vám chybí nebo naopak překáží kytarista ve zkušeném ROCK-bandu, tak ho ochotně nahradím. Jen aktivní kapely z Prahy.",
-      "description": "Pokud vám chybí nebo naopak překáží kytarista ve zkušeném ROCK-bandu, tak ho ochotně nahradím.\nJen aktivní kapely z Prahy.",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 69,
-      "reasons": [
-        "Praha 4",
-        "lokální networking"
       ]
     },
     {
@@ -3122,7 +3122,7 @@
     {
       "id": "midi:259475",
       "title": "Profesionální univerzální kytarista hledá aktivní kapelu nebo záskoky (Praha)",
-      "url": "https://www.midi.cz/inzerat/259475/profesionalni-univerzalni-kytarista-hleda-aktivni-kapelu-nebo-zaskoky-praha/",
+      "url": "http://www.midi.cz/inzerat/259475/profesionalni-univerzalni-kytarista-hleda-aktivni-kapelu-nebo-zaskoky-praha/",
       "date": "2026-11-09T15:12:00+01:00",
       "location": "Praha",
       "author": "Paul Seedorenko",
