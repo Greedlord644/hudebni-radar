@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T15:51:41.632836+00:00",
+  "updatedAt": "2026-12-02T16:02:17.258608+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -220,6 +220,31 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:797001",
+      "title": "Hľadám ludi do novej kapely (indie rock, post hardcore...)",
+      "url": "https://hudebnibazar.cz/hladam-ludi-do-novej-kapely-indie-rock-post-hardcore/ID797001/",
+      "date": "2026-12-02T17:00:00+01:00",
+      "location": "Bratislavský kraj",
+      "author": "Matus.Majercik2",
+      "excerpt": "Ahoj, hľadám ľudí, s ktorými začať hrať v novej kapele v Prahe, ideálne: basáka, bubeníka a speváka(čku)/gitarist(k)u (ja sám hram na gitaru). Veľkou výhodou by bolo, keby ste mali skúšobnú xd. Vek ideálne od 18 do 30 ale je to v podstate jedno. Dalej tu dávam nejaké referenčné body (nemám to ale na 100 percent všetko určené,…",
+      "description": "Ahoj, hľadám ľudí, s ktorými začať hrať v novej kapele v Prahe, ideálne: basáka, bubeníka a speváka(čku)/gitarist(k)u (ja sám hram na gitaru). Veľkou výhodou by bolo, keby ste mali skúšobnú xd. Vek ideálne od 18 do 30 ale je to v podstate jedno.\nDalej tu dávam nejaké referenčné body (nemám to ale na 100 percent všetko určené, takže to absolutne nemusí znieť iba ako kapely alebo žánre, čo tu píšem).\nŽánre: post-hardcore, emo, math rock, noise rock, shoegaze, indie rock, post rock...\nKapely: At the Drive-In, Unwound, Fugazi, Pavement...\nČo sa týka mňa, tak mám už nejaké skúsenosti s hraním v kapelách ako aj s koncertovanim po cesku a slovensku, v rozhlasoch, na festivaloch aj v kluboch xd. Mám 22 rokov a študujem v Prahe.\nAk si sa v kapelách alebo žánroch našiel tak napíš najelpšie na IG matus_majercik a niečo vymyslíme.",
+      "externalLinks": [
+        "https://instagram.com/matus_majercik"
+      ],
+      "influences": [],
+      "genres": [
+        "Emo"
+      ],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 74,
+      "reasons": [
+        "emo",
+        "odkaz na profil / ukázku",
+        "Bratislavský kraj"
+      ]
+    },
     {
       "id": "hudebnibazar:796994",
       "title": "Cellistka nebo cellista a perkusista",
