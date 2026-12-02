@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T15:41:42.148626+00:00",
+  "updatedAt": "2026-12-02T15:51:41.632836+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -220,6 +220,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:796994",
+      "title": "Cellistka nebo cellista a perkusista",
+      "url": "https://hudebnibazar.cz/cellistka-nebo-cellista-a-perkusista/ID796994/",
+      "date": "2026-12-02T16:48:00+01:00",
+      "location": "Praha 10",
+      "author": "Miroslav.Klaus",
+      "excerpt": "Hledáme cellistku, nebo cellistu a hráče na perkuse do hudebního projektu. Máme vlastní tvorbu ( folk rock ).",
+      "description": "Hledáme cellistku, nebo cellistu a hráče na perkuse do hudebního projektu. Máme vlastní tvorbu ( folk rock ).",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 72,
+      "reasons": [
+        "Praha 10",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:792818",
       "title": "Zkušený muzikant  hledá sestavu pro pop-rock-metal",
