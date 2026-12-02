@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T09:41:39.858764+00:00",
+  "updatedAt": "2026-12-02T09:51:18.227118+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -220,6 +220,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:761277",
+      "title": "SINGER WANTED, ROCK/FOLK ROCK",
+      "url": "https://hudebnibazar.cz/singer-wanted-rock-folk-rock/ID761277/",
+      "date": "2026-12-02T10:45:00+01:00",
+      "location": "Praha 1",
+      "author": "Petr.Burke",
+      "excerpt": "Looking for SINGER, NEW SONGS, ROCK, FOLK ROCK, BLUES ROCK. New songs. Hledá se ZPĚVÁK, ROCK, FOLK ROCK, BLUES ROCK. Chci dělat nové songy, rock, folk rock, blues rock.",
+      "description": "Looking for SINGER, NEW SONGS, ROCK, FOLK ROCK, BLUES ROCK. New songs.\nHledá se ZPĚVÁK, ROCK, FOLK ROCK, BLUES ROCK. Chci dělat nové songy, rock, folk rock, blues rock.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 66,
+      "reasons": [
+        "Praha 1",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:796019",
       "title": "Hledáme klávesy z UH",
@@ -1563,26 +1583,6 @@
       "reasons": [
         "alt metal",
         "Praha 3"
-      ]
-    },
-    {
-      "id": "hudebnibazar:761277",
-      "title": "SINGER WANTED, ROCK/FOLK ROCK",
-      "url": "https://hudebnibazar.cz/singer-wanted-rock-folk-rock/ID761277/",
-      "date": "2026-11-26T14:00:00+01:00",
-      "location": "Praha 1",
-      "author": "Petr.Burke",
-      "excerpt": "Looking for SINGER, NEW SONGS, ROCK, FOLK ROCK, BLUES ROCK. New songs. Hledá se ZPĚVÁK, ROCK, FOLK ROCK, BLUES ROCK. Chci dělat nové songy, rock, folk rock, blues rock.",
-      "description": "Looking for SINGER, NEW SONGS, ROCK, FOLK ROCK, BLUES ROCK. New songs.\nHledá se ZPĚVÁK, ROCK, FOLK ROCK, BLUES ROCK. Chci dělat nové songy, rock, folk rock, blues rock.",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 66,
-      "reasons": [
-        "Praha 1",
-        "lokální networking"
       ]
     },
     {
