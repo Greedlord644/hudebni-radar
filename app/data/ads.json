@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T22:41:38.281966+00:00",
+  "updatedAt": "2026-12-03T22:51:40.065021+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -201,6 +201,26 @@
   ],
   "interesting": [
     {
+      "id": "hudebnibazar:770622",
+      "title": "HLEDÁM AUTORSKÝ BAND",
+      "url": "https://hudebnibazar.cz/hledam-autorsky-band/ID770622/",
+      "date": "2026-12-03T21:20:00+01:00",
+      "location": "Praha 4",
+      "author": "Gogen.77",
+      "excerpt": "Pokud vám chybí nebo naopak překáží kytarista ve zkušeném ROCK-bandu, tak ho ochotně nahradím. Jen aktivní kapely z Prahy.",
+      "description": "Pokud vám chybí nebo naopak překáží kytarista ve zkušeném ROCK-bandu, tak ho ochotně nahradím.\nJen aktivní kapely z Prahy.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 69,
+      "reasons": [
+        "Praha 4",
+        "lokální networking"
+      ]
+    },
+    {
       "id": "bandmate:6fb601e6-4ed9-42ef-96c8-31ec4da194fc",
       "title": "Hledám členy do kapely (bicí, basa, popřípadě lead kytara)",
       "url": "https://bandmate.cz/inzerat/hled-m-leny-do-kapely-bic-basa-pop-pad-lead-kytara-UHETaI",
@@ -315,6 +335,48 @@
       ]
     },
     {
+      "id": "hudebnibazar:780041",
+      "title": "Kytarista hledá kapelu",
+      "url": "https://hudebnibazar.cz/kytarista-hleda-kapelu/ID780041/",
+      "date": "2026-12-03T12:44:00+01:00",
+      "location": "Praha 4",
+      "author": "Krystof.Novak2",
+      "excerpt": "Zdravím. Jsem kytarista (Praha, 20 let). Hráč, dovolím si říct průměrný, spíše rytmický než sólový. Jsem flexibilní, co se lazení a žánrů týče. Hraju/poslouchám hlavně deathcore, metalcore, shoegaze a alt rock. Spíše bych preferoval připojit se k něčemu už \"zajetýmu\". Menší zkušenosti s vystupováním mám také, něco málo i…",
+      "description": "Zdravím. Jsem kytarista (Praha, 20 let). Hráč, dovolím si říct průměrný, spíše rytmický než sólový. Jsem flexibilní, co se lazení a žánrů týče. Hraju/poslouchám hlavně deathcore, metalcore, shoegaze a alt rock. Spíše bych preferoval připojit se k něčemu už \"zajetýmu\". Menší zkušenosti s vystupováním mám také, něco málo i uzpívám.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Alt-rock"
+      ],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 94,
+      "reasons": [
+        "alt rock",
+        "Praha 4"
+      ]
+    },
+    {
+      "id": "hudebnibazar:786529",
+      "title": "HLEDÁM SPOLUHRÁČE",
+      "url": "https://hudebnibazar.cz/hledam-spoluhrace/ID786529/",
+      "date": "2026-12-03T10:48:00+01:00",
+      "location": "Praha 4",
+      "author": "Gogen.77",
+      "excerpt": "Jsem kytarista a hledám spoluhráče... ( tím myslím, hotovou kapelu.) Mám solidní zkušenosti, vybavení a hlavně chuť dělat kvalitní, autorskou muziku. (Hard Rock / Sofistikovaný Metal) Lokace Praha",
+      "description": "Jsem kytarista a hledám spoluhráče...\n( tím myslím, hotovou kapelu.)\nMám solidní zkušenosti, vybavení a hlavně chuť dělat kvalitní, autorskou muziku. (Hard Rock / Sofistikovaný Metal)\nLokace Praha",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 69,
+      "reasons": [
+        "Praha 4",
+        "lokální networking"
+      ]
+    },
+    {
       "id": "hudebnibazar:790284",
       "title": "Hledáme bubeníka a baskytaristu!",
       "url": "https://hudebnibazar.cz/hledame-bubenika-a-baskytaristu/ID790284/",
@@ -338,6 +400,30 @@
         "jasný projekt / zkušenosti",
         "odkaz na profil / ukázku",
         "Olomouc"
+      ]
+    },
+    {
+      "id": "hudebnibazar:720493",
+      "title": "Hledáme bubeníka",
+      "url": "https://hudebnibazar.cz/hledame-bubenika/ID720493/",
+      "date": "2026-12-03T07:46:00+01:00",
+      "location": "Rokycany",
+      "author": "Veskarel",
+      "excerpt": "Zdravím, hledáme do bendu spoluhráče na bicí nástroje, hrajeme vlastní muziku a také kavry, v současné době nahráváme CD, hrajeme bluesrockovou muziku, dle zájmu pošlu nahrávky.",
+      "description": "Zdravím, hledáme do bendu spoluhráče na bicí nástroje, hrajeme vlastní muziku a také kavry, v současné době nahráváme CD, hrajeme bluesrockovou muziku, dle zájmu pošlu nahrávky.",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=a2hY1DQzVmk&list=RDa2hY1DQzVmk&start_radio=1"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 75,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "odkaz na profil / ukázku",
+        "Rokycany"
       ]
     },
     {
@@ -386,6 +472,29 @@
       ]
     },
     {
+      "id": "hudebnibazar:792818",
+      "title": "Zkušený muzikant  hledá sestavu pro pop-rock-metal",
+      "url": "https://hudebnibazar.cz/zkuseny-muzikant-hleda-sestavu-pro-pop-rock-metal/ID792818/",
+      "date": "2026-12-02T12:20:00+01:00",
+      "location": "Nový Jičín",
+      "author": "Vlada.Brent",
+      "excerpt": "Ahoj, jsem hudebník s dlouholetou praxí (50 let, foto v inzerátu aktuální) a hledám lidi pro vytvoření nového, kvalitního hudebního tělesa ve Valašském Meziříčí a okolí. Sám hraju na kytaru, basu, piano, bicí, ovládám sborový zpěv a aktivně aranžuji a skládám v různých stylech. Vlastních skladeb mám připravený dostatek. Koho k…",
+      "description": "Ahoj, jsem hudebník s dlouholetou praxí (50 let, foto v inzerátu aktuální) a hledám lidi pro vytvoření nového, kvalitního hudebního tělesa ve Valašském Meziříčí a okolí.\nSám hraju na kytaru, basu, piano, bicí, ovládám sborový zpěv a aktivně aranžuji a skládám v různých stylech. Vlastních skladeb mám připravený dostatek.\nKoho k sobě hledám:\n• Baskytaristu\n• Bubeníka\n• Kytaristu\n• Pianistu / Klávesáka\nMoje podmínky a premisa:\n• Hledám pokročilé muzikanty: Prosím ne začátečníci.\n• Správné nastavení mysli: Hledám lidi, kterým jde v první řadě o tvorbu, ne o peníze.\n• Žánr: Premisa je dělat kvalitní hudbu ve stylu pop-rock-metal. Pak se uvidí, co dál.\n• Věk: Neřeším. Rozhoduje přístup a chemie.\nUkázku mé tvorby najdeš dole v odkazu, další dema rád pošlu vážným zájemcům do zpráv. Pokud tě to oslovilo a chceš tvořit něco solidního, ozvi se!",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=hXwmrFksRLQ"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 78,
+      "reasons": [
+        "podrobný inzerát",
+        "odkaz na profil / ukázku",
+        "Nový Jičín"
+      ]
+    },
+    {
       "id": "hudebnibazar:783227",
       "title": "HLEDÁM AUTORSKÝ BAND",
       "url": "https://hudebnibazar.cz/hledam-autorsky-band/ID783227/",
@@ -403,28 +512,6 @@
       "reasons": [
         "Praha 4",
         "lokální networking"
-      ]
-    },
-    {
-      "id": "hudebnibazar:796019",
-      "title": "Hledáme klávesy z UH",
-      "url": "https://hudebnibazar.cz/hledame-klavesy-z-uh/ID796019/",
-      "date": "2026-12-01T21:42:00+01:00",
-      "location": "Uherské Hradiště",
-      "author": "Risa.Kisa",
-      "excerpt": "a okolí, jsme kapela RENNY s okolí Uherského hradiště i zkušebna je v okolí nyní děláme rekonstrukci kapely hrajeme modern rock s atraktivním ženským zpěvem. Složení kytara, basa , buben, \"klávesy\" a zpěvačka. Skladby jako podklady děláme na PC. Nejsou složité, jsou melodické a líbivé. Na vlastní uši lze slyšet na živé zkoušce…",
-      "description": "a okolí, jsme kapela RENNY s okolí Uherského hradiště i zkušebna je v okolí nyní děláme rekonstrukci kapely hrajeme modern rock s atraktivním ženským zpěvem. Složení kytara, basa , buben, \"klávesy\" a zpěvačka. Skladby jako podklady děláme na PC. Nejsou složité, jsou melodické a líbivé. Na vlastní uši lze slyšet na živé zkoušce ve čtvrtek. Nesháníme virtuosa. Na věku nezáleží. Přijdi se podívat, poslechnout a zkusit to, jsme v pohodě.",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [
-        "Modern rock"
-      ],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 62,
-      "reasons": [
-        "modern rock",
-        "Uherské Hradiště"
       ]
     },
     {
