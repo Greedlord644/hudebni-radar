@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:11:39.816134+00:00",
+  "updatedAt": "2026-12-03T19:21:42.674666+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -201,33 +201,6 @@
   ],
   "interesting": [
     {
-      "id": "hudebnibazar:783198",
-      "title": "Hledáme baskytaristu (rock, autorská tvorba)",
-      "url": "https://hudebnibazar.cz/hledame-baskytaristu-rock-autorska-tvorba/ID783198/",
-      "date": "2026-12-03T20:03:00+01:00",
-      "location": "Hradec Králové",
-      "author": "Miloslav.Trubka",
-      "excerpt": "Kapela Morte Forte z Chlumce nad Cidlinou hledá baskytaristu. Hrajeme specifický styl melodického hardrocku/metalu ve spojení s trumpetami (autorské skladby). Hledáme spolehlivého parťáka s vlastním vybavením a možností dojíždění, který by s námi chtěl naplno budovat naší kapelu. Oceníme zkušenosti s pódiovým hraním, případně i…",
-      "description": "Kapela Morte Forte z Chlumce nad Cidlinou hledá baskytaristu.\nHrajeme specifický styl melodického hardrocku/metalu ve spojení s trumpetami (autorské skladby).\nHledáme spolehlivého parťáka s vlastním vybavením a možností dojíždění, který by s námi chtěl naplno budovat naší kapelu.\nOceníme zkušenosti s pódiovým hraním, případně i s nahráváním ve studiu.\nJsme parta kamarádů kolem věku 30 let. Hledáme tak někoho ideálně do věku 35 let. Máme zkušenosti z malých i velkých koncertů. Zkušebnu máme a domluvené koncerty také.\nV případě zájmu nám neváhej napsat (FB, Insta, SMS, mail) nebo zavolat (tel.: – rádi probereme podrobnosti.\nBudeme se těšit!\nMorte Forte\nNaše tvorba:\nhttps://open.spotify.com/artist/1XNvcG9LqdYZicUMFaPtGO?si=ke-XtKIwSLKfa-9rJOPrJQ\nhttps://m.youtube.com/playlist?list=OLAK5uy_muemsqqzkDuXbuO3Y9X5htESa7kvSMar8&playnext=1&index=1\nmail:\nweb: https://www.morteforte.cz/",
-      "externalLinks": [
-        "https://www.youtube.com/watch?v=TqjqusmvxO8",
-        "https://open.spotify.com/artist/1XNvcG9LqdYZicUMFaPtGO?si=ke-XtKIwSLKfa-9rJOPrJQ",
-        "https://m.youtube.com/playlist?list=OLAK5uy_muemsqqzkDuXbuO3Y9X5htESa7kvSMar8&playnext=1&index=1",
-        "https://www.morteforte.cz/"
-      ],
-      "influences": [],
-      "genres": [],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 92,
-      "reasons": [
-        "podrobný inzerát",
-        "jasný projekt / zkušenosti",
-        "odkaz na profil / ukázku",
-        "Hradec Králové"
-      ]
-    },
-    {
       "id": "hudebnibazar:797232",
       "title": "Najde se tu Zpívající Basák?",
       "url": "https://hudebnibazar.cz/najde-se-tu-zpivajici-basak/ID797232/",
@@ -312,6 +285,32 @@
       ]
     },
     {
+      "id": "hudebnibazar:790284",
+      "title": "Hledáme bubeníka a baskytaristu!",
+      "url": "https://hudebnibazar.cz/hledame-bubenika-a-baskytaristu/ID790284/",
+      "date": "2026-12-03T10:36:00+01:00",
+      "location": "Olomouc",
+      "author": "Fanynka.Vesela",
+      "excerpt": "Ahoj všichni, hledáme bubeníka/bubenici a basáka/basačku do naší energické funkrockové kapely s českou autorskou tvorbou. Věk ideálně 20-50 let. Nejsme úplní amatéři a naše songy vyžadují alespoň trochu hudebního skillu, takže bychom k sobě rádi našli někoho hudebně pokročilejšího s citem pro muziku. Zkušebnu máme v Olomouci.…",
+      "description": "Ahoj všichni, hledáme bubeníka/bubenici a basáka/basačku do naší energické funkrockové kapely s českou autorskou tvorbou.\nVěk ideálně 20-50 let.\nNejsme úplní amatéři a naše songy vyžadují alespoň trochu hudebního skillu, takže bychom k sobě rádi našli někoho hudebně pokročilejšího s citem pro muziku.\nZkušebnu máme v Olomouci.\nNěco z naší tvorby najdeš zde: https://www.youtube.com/@jocose_band\nNapiš, pošleme více info!",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=uO0BSNMJT48",
+        "https://www.youtube.com/@jocose_band",
+        "https://instagram.com/jocose_band"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 78,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "odkaz na profil / ukázku",
+        "Olomouc"
+      ]
+    },
+    {
       "id": "hudebnibazar:720493",
       "title": "Hledáme bubeníka",
       "url": "https://hudebnibazar.cz/hledame-bubenika/ID720493/",
@@ -333,31 +332,6 @@
         "jasný projekt / zkušenosti",
         "odkaz na profil / ukázku",
         "Rokycany"
-      ]
-    },
-    {
-      "id": "hudebnibazar:797001",
-      "title": "Hľadám ludi do novej kapely (indie rock, post hardcore...)",
-      "url": "https://hudebnibazar.cz/hladam-ludi-do-novej-kapely-indie-rock-post-hardcore/ID797001/",
-      "date": "2026-12-02T17:00:00+01:00",
-      "location": "Bratislavský kraj",
-      "author": "Matus.Majercik2",
-      "excerpt": "Ahoj, hľadám ľudí, s ktorými začať hrať v novej kapele v Prahe, ideálne: basáka, bubeníka a speváka(čku)/gitarist(k)u (ja sám hram na gitaru). Veľkou výhodou by bolo, keby ste mali skúšobnú xd. Vek ideálne od 18 do 30 ale je to v podstate jedno. Dalej tu dávam nejaké referenčné body (nemám to ale na 100 percent všetko určené,…",
-      "description": "Ahoj, hľadám ľudí, s ktorými začať hrať v novej kapele v Prahe, ideálne: basáka, bubeníka a speváka(čku)/gitarist(k)u (ja sám hram na gitaru). Veľkou výhodou by bolo, keby ste mali skúšobnú xd. Vek ideálne od 18 do 30 ale je to v podstate jedno.\nDalej tu dávam nejaké referenčné body (nemám to ale na 100 percent všetko určené, takže to absolutne nemusí znieť iba ako kapely alebo žánre, čo tu píšem).\nŽánre: post-hardcore, emo, math rock, noise rock, shoegaze, indie rock, post rock...\nKapely: At the Drive-In, Unwound, Fugazi, Pavement...\nČo sa týka mňa, tak mám už nejaké skúsenosti s hraním v kapelách ako aj s koncertovanim po cesku a slovensku, v rozhlasoch, na festivaloch aj v kluboch xd. Mám 22 rokov a študujem v Prahe.\nAk si sa v kapelách alebo žánroch našiel tak napíš najelpšie na IG matus_majercik a niečo vymyslíme.",
-      "externalLinks": [
-        "https://instagram.com/matus_majercik"
-      ],
-      "influences": [],
-      "genres": [
-        "Emo"
-      ],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 74,
-      "reasons": [
-        "emo",
-        "odkaz na profil / ukázku",
-        "Bratislavský kraj"
       ]
     },
     {
@@ -463,31 +437,6 @@
       "reasons": [
         "modern rock",
         "Uherské Hradiště"
-      ]
-    },
-    {
-      "id": "hudebnibazar:794505",
-      "title": "Insinistra looking for a bassist",
-      "url": "https://hudebnibazar.cz/insinistra-looking-for-a-bassist/ID794505/",
-      "date": "2026-12-01T21:07:00+01:00",
-      "location": "Praha 9",
-      "author": "Alex.P",
-      "excerpt": "Symphonic Metal band Insinistra is looking for a bassist. If you're a guitarist, keyboardist or a drummer, we're also glad to consider a lineup expansion. Essential conditions are: - 4-piece band - professional approach - friendly atmosphere - private rehearsal studio in Prague - regular concerts in the Czech Republic and…",
-      "description": "Symphonic Metal band Insinistra is looking for a bassist.\nIf you're a guitarist, keyboardist or a drummer, we're also glad to consider a lineup expansion.\nEssential conditions are:\n- 4-piece band\n- professional approach\n- friendly atmosphere\n- private rehearsal studio in Prague\n- regular concerts in the Czech Republic and nearby countries\n- the tuning for all songs is B standard\n- we play with IEM and silent scene approach, so only digital guitar processing\n- we play to the click\n- we stick precisely to the written material with no improvisation on stage\n- we rehearse once a week and sometimes twice if we feel it's needed for the upcoming gig\n- we dress up for the stage according to the concept of the band: briefly it's full-black looks with shirts and boots, no t-shirts and sneackers\n- we communicate in English\nAll the public information including social media and streaming platform links can be found on our website:\nhttps://insinistra.com",
-      "externalLinks": [
-        "https://www.youtube.com/watch?v=bs17MJ8wvbc",
-        "https://insinistra.com"
-      ],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 83,
-      "reasons": [
-        "Praha 9",
-        "lokální networking",
-        "odkaz na profil / ukázku",
-        "podrobný inzerát"
       ]
     },
     {
@@ -1535,40 +1484,6 @@
         "Bad Omens",
         "Spiritbox",
         "The Plot In You"
-      ],
-      "genres": [
-        "Modern metal"
-      ],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 100,
-      "reasons": [
-        "Bring Me The Horizon",
-        "Bad Omens",
-        "odkaz na profil / ukázku",
-        "Ostrava"
-      ]
-    },
-    {
-      "id": "hudebnibazar:775914",
-      "title": "Hledáme Baskytaristu/Baskytaristku do Modern Metal Kapely",
-      "url": "https://hudebnibazar.cz/hledame-baskytaristu-baskytaristku-do-modern-metal-kapely/ID775914/",
-      "date": "2026-11-27T09:35:00+01:00",
-      "location": "Ostrava",
-      "author": "Vitek.Krizek",
-      "excerpt": "Zdravím Kytarista (17), bubeník (16) a zpěvačka (18) hledají baskytaristu/baskytaristku do modern metalové kapely ve stylu : Bad Omens, Dayseeker, Spiritbox, The Plot In You, Bring Me The Horizon a Normandie. Hrajeme v nízkém ladění Drop C# až po Drop F. Ideální by bylo kdybys měl/a 5 strunnou baskytaru (není podmínkou). Věk…",
-      "description": "Zdravím\nKytarista (17), bubeník (16) a zpěvačka (18) hledají baskytaristu/baskytaristku do modern metalové kapely ve stylu : Bad Omens, Dayseeker, Spiritbox, The Plot In You, Bring Me The Horizon a Normandie.\nHrajeme v nízkém ladění Drop C# až po Drop F.\nIdeální by bylo kdybys měl/a 5 strunnou baskytaru (není podmínkou).\nVěk okolo 14-21 let.\nZkušebnu máme v Ostravě a zkoušky bývají co týden o víkendu podle domluvy.\nPokud bys měl/a zájem tak klidně napiš, nejlépe na Instagram\n@vitothecross nebo @damianstross\nNíže je odkaz na naší nahrávku.",
-      "externalLinks": [
-        "https://instagram.com/vitothecross",
-        "https://instagram.com/damianstross"
-      ],
-      "influences": [
-        "Bring Me The Horizon",
-        "Bad Omens",
-        "Spiritbox",
-        "The Plot In You",
-        "Dayseeker",
-        "Normandie"
       ],
       "genres": [
         "Modern metal"
