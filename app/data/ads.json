@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T15:51:38.816791+00:00",
+  "updatedAt": "2026-12-03T16:02:15.534371+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -220,6 +220,27 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:797232",
+      "title": "Najde se tu Zpívající Basák?",
+      "url": "https://hudebnibazar.cz/najde-se-tu-zpivajici-basak/ID797232/",
+      "date": "2026-12-03T16:57:00+01:00",
+      "location": "Benešov",
+      "author": "Mara.E.J",
+      "excerpt": "Ahoj! Poohlížím se po Baskytaristovi do nové autorské, rockové kapely. Na YT máme pár ukázek z živého hraní. Jak jsem psal, jsme nová kapela a vše se staví. Nicméně 13.12 vyjde první singl, videoklip a nahraný už máme i druhý singl. Šlapeme do toho jak se dá... Při živých hraních by se nám hodil pěvecký support, hlavně do…",
+      "description": "Ahoj!\nPoohlížím se po Baskytaristovi do nové autorské, rockové kapely.\nNa YT máme pár ukázek z živého hraní. Jak jsem psal, jsme nová kapela a vše se staví. Nicméně 13.12 vyjde první singl, videoklip a nahraný už máme i druhý singl. Šlapeme do toho jak se dá...\nPři živých hraních by se nám hodil pěvecký support, hlavně do chorusu a do dvojhlasů.\nKoncerty se nám rýsují po celé ČR, ale zázemí máme v okrese Benešov.\nHledám někoho, kdo by chtěl dělat hudbu víc než jako koníček a má tak možnost podle toho upravit své priority.\nChtěli bychom parťáka v našem věku, tedy 20-30 let.\nTak jestli tě to trošku zaujalo, určitě brnkni :-)",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 75,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "Benešov"
+      ]
+    },
     {
       "id": "hudebnibazar:797195",
       "title": "V pátek přijedete s kapelou. V neděli odjíždíte se singlem.",
