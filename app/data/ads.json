@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:41:43.080233+00:00",
+  "updatedAt": "2026-12-03T16:51:32.946564+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -263,44 +263,46 @@
       ]
     },
     {
-      "id": "hudebnibazar:780041",
-      "title": "Kytarista hledá kapelu",
-      "url": "https://hudebnibazar.cz/kytarista-hleda-kapelu/ID780041/",
-      "date": "2026-12-03T12:44:00+01:00",
-      "location": "Praha 4",
-      "author": "Krystof.Novak2",
-      "excerpt": "Zdravím. Jsem kytarista (Praha, 20 let). Hráč, dovolím si říct průměrný, spíše rytmický než sólový. Jsem flexibilní, co se lazení a žánrů týče. Hraju/poslouchám hlavně deathcore, metalcore, shoegaze a alt rock. Spíše bych preferoval připojit se k něčemu už \"zajetýmu\". Menší zkušenosti s vystupováním mám také, něco málo i…",
-      "description": "Zdravím. Jsem kytarista (Praha, 20 let). Hráč, dovolím si říct průměrný, spíše rytmický než sólový. Jsem flexibilní, co se lazení a žánrů týče. Hraju/poslouchám hlavně deathcore, metalcore, shoegaze a alt rock. Spíše bych preferoval připojit se k něčemu už \"zajetýmu\". Menší zkušenosti s vystupováním mám také, něco málo i uzpívám.",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [
-        "Alt-rock"
+      "id": "hudebnibazar:720493",
+      "title": "Hledáme bubeníka",
+      "url": "https://hudebnibazar.cz/hledame-bubenika/ID720493/",
+      "date": "2026-12-03T07:46:00+01:00",
+      "location": "Rokycany",
+      "author": "Veskarel",
+      "excerpt": "Zdravím, hledáme do bendu spoluhráče na bicí nástroje, hrajeme vlastní muziku a také kavry, v současné době nahráváme CD, hrajeme bluesrockovou muziku, dle zájmu pošlu nahrávky.",
+      "description": "Zdravím, hledáme do bendu spoluhráče na bicí nástroje, hrajeme vlastní muziku a také kavry, v současné době nahráváme CD, hrajeme bluesrockovou muziku, dle zájmu pošlu nahrávky.",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=a2hY1DQzVmk&list=RDa2hY1DQzVmk&start_radio=1"
       ],
-      "isPrague": true,
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
       "source": "Hudební bazar",
-      "score": 94,
+      "score": 75,
       "reasons": [
-        "alt rock",
-        "Praha 4"
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "odkaz na profil / ukázku",
+        "Rokycany"
       ]
     },
     {
-      "id": "hudebnibazar:786529",
-      "title": "HLEDÁM SPOLUHRÁČE",
-      "url": "https://hudebnibazar.cz/hledam-spoluhrace/ID786529/",
-      "date": "2026-12-03T10:48:00+01:00",
-      "location": "Praha 4",
-      "author": "Gogen.77",
-      "excerpt": "Jsem kytarista a hledám spoluhráče... ( tím myslím, hotovou kapelu.) Mám solidní zkušenosti, vybavení a hlavně chuť dělat kvalitní, autorskou muziku. (Hard Rock / Sofistikovaný Metal) Lokace Praha",
-      "description": "Jsem kytarista a hledám spoluhráče...\n( tím myslím, hotovou kapelu.)\nMám solidní zkušenosti, vybavení a hlavně chuť dělat kvalitní, autorskou muziku. (Hard Rock / Sofistikovaný Metal)\nLokace Praha",
+      "id": "hudebnibazar:796994",
+      "title": "Cellistka nebo cellista a perkusista",
+      "url": "https://hudebnibazar.cz/cellistka-nebo-cellista-a-perkusista/ID796994/",
+      "date": "2026-12-02T16:48:00+01:00",
+      "location": "Praha 10",
+      "author": "Miroslav.Klaus",
+      "excerpt": "Hledáme cellistku, nebo cellistu a hráče na perkuse do hudebního projektu. Máme vlastní tvorbu ( folk rock ).",
+      "description": "Hledáme cellistku, nebo cellistu a hráče na perkuse do hudebního projektu. Máme vlastní tvorbu ( folk rock ).",
       "externalLinks": [],
       "influences": [],
       "genres": [],
       "isPrague": true,
       "source": "Hudební bazar",
-      "score": 69,
+      "score": 72,
       "reasons": [
-        "Praha 4",
+        "Praha 10",
         "lokální networking"
       ]
     },
@@ -325,6 +327,51 @@
         "podrobný inzerát",
         "odkaz na profil / ukázku",
         "Nový Jičín"
+      ]
+    },
+    {
+      "id": "hudebnibazar:783227",
+      "title": "HLEDÁM AUTORSKÝ BAND",
+      "url": "https://hudebnibazar.cz/hledam-autorsky-band/ID783227/",
+      "date": "2026-12-02T11:19:00+01:00",
+      "location": "Praha 4",
+      "author": "Gogen.77",
+      "excerpt": "Pokud vám chybí nebo naopak překáží kytarista ve zkušeném ROCK-bandu, tak ho ochotně nahradím. Jen aktivní kapely z Prahy.",
+      "description": "Pokud vám chybí nebo naopak překáží kytarista ve zkušeném ROCK-bandu, tak ho ochotně nahradím.\nJen aktivní kapely z Prahy.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 69,
+      "reasons": [
+        "Praha 4",
+        "lokální networking"
+      ]
+    },
+    {
+      "id": "hudebnibazar:794505",
+      "title": "Insinistra looking for a bassist",
+      "url": "https://hudebnibazar.cz/insinistra-looking-for-a-bassist/ID794505/",
+      "date": "2026-12-01T21:07:00+01:00",
+      "location": "Praha 9",
+      "author": "Alex.P",
+      "excerpt": "Symphonic Metal band Insinistra is looking for a bassist. If you're a guitarist, keyboardist or a drummer, we're also glad to consider a lineup expansion. Essential conditions are: - 4-piece band - professional approach - friendly atmosphere - private rehearsal studio in Prague - regular concerts in the Czech Republic and…",
+      "description": "Symphonic Metal band Insinistra is looking for a bassist.\nIf you're a guitarist, keyboardist or a drummer, we're also glad to consider a lineup expansion.\nEssential conditions are:\n- 4-piece band\n- professional approach\n- friendly atmosphere\n- private rehearsal studio in Prague\n- regular concerts in the Czech Republic and nearby countries\n- the tuning for all songs is B standard\n- we play with IEM and silent scene approach, so only digital guitar processing\n- we play to the click\n- we stick precisely to the written material with no improvisation on stage\n- we rehearse once a week and sometimes twice if we feel it's needed for the upcoming gig\n- we dress up for the stage according to the concept of the band: briefly it's full-black looks with shirts and boots, no t-shirts and sneackers\n- we communicate in English\nAll the public information including social media and streaming platform links can be found on our website:\nhttps://insinistra.com",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=bs17MJ8wvbc",
+        "https://insinistra.com"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 83,
+      "reasons": [
+        "Praha 9",
+        "lokální networking",
+        "odkaz na profil / ukázku",
+        "podrobný inzerát"
       ]
     },
     {
@@ -1399,6 +1446,40 @@
         "Bad Omens",
         "Spiritbox",
         "The Plot In You"
+      ],
+      "genres": [
+        "Modern metal"
+      ],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 100,
+      "reasons": [
+        "Bring Me The Horizon",
+        "Bad Omens",
+        "odkaz na profil / ukázku",
+        "Ostrava"
+      ]
+    },
+    {
+      "id": "hudebnibazar:775914",
+      "title": "Hledáme Baskytaristu/Baskytaristku do Modern Metal Kapely",
+      "url": "https://hudebnibazar.cz/hledame-baskytaristu-baskytaristku-do-modern-metal-kapely/ID775914/",
+      "date": "2026-11-27T09:35:00+01:00",
+      "location": "Ostrava",
+      "author": "Vitek.Krizek",
+      "excerpt": "Zdravím Kytarista (17), bubeník (16) a zpěvačka (18) hledají baskytaristu/baskytaristku do modern metalové kapely ve stylu : Bad Omens, Dayseeker, Spiritbox, The Plot In You, Bring Me The Horizon a Normandie. Hrajeme v nízkém ladění Drop C# až po Drop F. Ideální by bylo kdybys měl/a 5 strunnou baskytaru (není podmínkou). Věk…",
+      "description": "Zdravím\nKytarista (17), bubeník (16) a zpěvačka (18) hledají baskytaristu/baskytaristku do modern metalové kapely ve stylu : Bad Omens, Dayseeker, Spiritbox, The Plot In You, Bring Me The Horizon a Normandie.\nHrajeme v nízkém ladění Drop C# až po Drop F.\nIdeální by bylo kdybys měl/a 5 strunnou baskytaru (není podmínkou).\nVěk okolo 14-21 let.\nZkušebnu máme v Ostravě a zkoušky bývají co týden o víkendu podle domluvy.\nPokud bys měl/a zájem tak klidně napiš, nejlépe na Instagram\n@vitothecross nebo @damianstross\nNíže je odkaz na naší nahrávku.",
+      "externalLinks": [
+        "https://instagram.com/vitothecross",
+        "https://instagram.com/damianstross"
+      ],
+      "influences": [
+        "Bring Me The Horizon",
+        "Bad Omens",
+        "Spiritbox",
+        "The Plot In You",
+        "Dayseeker",
+        "Normandie"
       ],
       "genres": [
         "Modern metal"
