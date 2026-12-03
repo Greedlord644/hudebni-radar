@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:01:48.490054+00:00",
+  "updatedAt": "2026-12-03T19:11:39.816134+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -201,6 +201,33 @@
   ],
   "interesting": [
     {
+      "id": "hudebnibazar:783198",
+      "title": "Hledáme baskytaristu (rock, autorská tvorba)",
+      "url": "https://hudebnibazar.cz/hledame-baskytaristu-rock-autorska-tvorba/ID783198/",
+      "date": "2026-12-03T20:03:00+01:00",
+      "location": "Hradec Králové",
+      "author": "Miloslav.Trubka",
+      "excerpt": "Kapela Morte Forte z Chlumce nad Cidlinou hledá baskytaristu. Hrajeme specifický styl melodického hardrocku/metalu ve spojení s trumpetami (autorské skladby). Hledáme spolehlivého parťáka s vlastním vybavením a možností dojíždění, který by s námi chtěl naplno budovat naší kapelu. Oceníme zkušenosti s pódiovým hraním, případně i…",
+      "description": "Kapela Morte Forte z Chlumce nad Cidlinou hledá baskytaristu.\nHrajeme specifický styl melodického hardrocku/metalu ve spojení s trumpetami (autorské skladby).\nHledáme spolehlivého parťáka s vlastním vybavením a možností dojíždění, který by s námi chtěl naplno budovat naší kapelu.\nOceníme zkušenosti s pódiovým hraním, případně i s nahráváním ve studiu.\nJsme parta kamarádů kolem věku 30 let. Hledáme tak někoho ideálně do věku 35 let. Máme zkušenosti z malých i velkých koncertů. Zkušebnu máme a domluvené koncerty také.\nV případě zájmu nám neváhej napsat (FB, Insta, SMS, mail) nebo zavolat (tel.: – rádi probereme podrobnosti.\nBudeme se těšit!\nMorte Forte\nNaše tvorba:\nhttps://open.spotify.com/artist/1XNvcG9LqdYZicUMFaPtGO?si=ke-XtKIwSLKfa-9rJOPrJQ\nhttps://m.youtube.com/playlist?list=OLAK5uy_muemsqqzkDuXbuO3Y9X5htESa7kvSMar8&playnext=1&index=1\nmail:\nweb: https://www.morteforte.cz/",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=TqjqusmvxO8",
+        "https://open.spotify.com/artist/1XNvcG9LqdYZicUMFaPtGO?si=ke-XtKIwSLKfa-9rJOPrJQ",
+        "https://m.youtube.com/playlist?list=OLAK5uy_muemsqqzkDuXbuO3Y9X5htESa7kvSMar8&playnext=1&index=1",
+        "https://www.morteforte.cz/"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 92,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "odkaz na profil / ukázku",
+        "Hradec Králové"
+      ]
+    },
+    {
       "id": "hudebnibazar:797232",
       "title": "Najde se tu Zpívající Basák?",
       "url": "https://hudebnibazar.cz/najde-se-tu-zpivajici-basak/ID797232/",
@@ -282,32 +309,6 @@
       "reasons": [
         "Praha 4",
         "lokální networking"
-      ]
-    },
-    {
-      "id": "hudebnibazar:790284",
-      "title": "Hledáme bubeníka a baskytaristu!",
-      "url": "https://hudebnibazar.cz/hledame-bubenika-a-baskytaristu/ID790284/",
-      "date": "2026-12-03T10:36:00+01:00",
-      "location": "Olomouc",
-      "author": "Fanynka.Vesela",
-      "excerpt": "Ahoj všichni, hledáme bubeníka/bubenici a basáka/basačku do naší energické funkrockové kapely s českou autorskou tvorbou. Věk ideálně 20-50 let. Nejsme úplní amatéři a naše songy vyžadují alespoň trochu hudebního skillu, takže bychom k sobě rádi našli někoho hudebně pokročilejšího s citem pro muziku. Zkušebnu máme v Olomouci.…",
-      "description": "Ahoj všichni, hledáme bubeníka/bubenici a basáka/basačku do naší energické funkrockové kapely s českou autorskou tvorbou.\nVěk ideálně 20-50 let.\nNejsme úplní amatéři a naše songy vyžadují alespoň trochu hudebního skillu, takže bychom k sobě rádi našli někoho hudebně pokročilejšího s citem pro muziku.\nZkušebnu máme v Olomouci.\nNěco z naší tvorby najdeš zde: https://www.youtube.com/@jocose_band\nNapiš, pošleme více info!",
-      "externalLinks": [
-        "https://www.youtube.com/watch?v=uO0BSNMJT48",
-        "https://www.youtube.com/@jocose_band",
-        "https://instagram.com/jocose_band"
-      ],
-      "influences": [],
-      "genres": [],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 78,
-      "reasons": [
-        "podrobný inzerát",
-        "jasný projekt / zkušenosti",
-        "odkaz na profil / ukázku",
-        "Olomouc"
       ]
     },
     {
@@ -1346,33 +1347,6 @@
       "reasons": [
         "hledá produkci / pomoc se skladbami",
         "Plzeň"
-      ]
-    },
-    {
-      "id": "hudebnibazar:783198",
-      "title": "Hledáme baskytaristu (rock, autorská tvorba)",
-      "url": "https://hudebnibazar.cz/hledame-baskytaristu-rock-autorska-tvorba/ID783198/",
-      "date": "2026-11-27T23:57:00+01:00",
-      "location": "Hradec Králové",
-      "author": "Miloslav.Trubka",
-      "excerpt": "Kapela Morte Forte z Chlumce nad Cidlinou hledá baskytaristu. Hrajeme specifický styl melodického hardrocku/metalu ve spojení s trumpetami (autorské skladby). Hledáme spolehlivého parťáka s vlastním vybavením a možností dojíždění, který by s námi chtěl naplno budovat naší kapelu. Oceníme zkušenosti s pódiovým hraním, případně i…",
-      "description": "Kapela Morte Forte z Chlumce nad Cidlinou hledá baskytaristu.\nHrajeme specifický styl melodického hardrocku/metalu ve spojení s trumpetami (autorské skladby).\nHledáme spolehlivého parťáka s vlastním vybavením a možností dojíždění, který by s námi chtěl naplno budovat naší kapelu.\nOceníme zkušenosti s pódiovým hraním, případně i s nahráváním ve studiu.\nJsme parta kamarádů kolem věku 30 let. Hledáme tak někoho ideálně do věku 35 let. Máme zkušenosti z malých i velkých koncertů. Zkušebnu máme a domluvené koncerty také.\nV případě zájmu nám neváhej napsat (FB, Insta, SMS, mail) nebo zavolat (tel.: – rádi probereme podrobnosti.\nBudeme se těšit!\nMorte Forte\nNaše tvorba:\nhttps://open.spotify.com/artist/1XNvcG9LqdYZicUMFaPtGO?si=ke-XtKIwSLKfa-9rJOPrJQ\nhttps://m.youtube.com/playlist?list=OLAK5uy_muemsqqzkDuXbuO3Y9X5htESa7kvSMar8&playnext=1&index=1\nmail:\nweb: https://www.morteforte.cz/",
-      "externalLinks": [
-        "https://www.youtube.com/watch?v=TqjqusmvxO8",
-        "https://open.spotify.com/artist/1XNvcG9LqdYZicUMFaPtGO?si=ke-XtKIwSLKfa-9rJOPrJQ",
-        "https://m.youtube.com/playlist?list=OLAK5uy_muemsqqzkDuXbuO3Y9X5htESa7kvSMar8&playnext=1&index=1",
-        "https://www.morteforte.cz/"
-      ],
-      "influences": [],
-      "genres": [],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 92,
-      "reasons": [
-        "podrobný inzerát",
-        "jasný projekt / zkušenosti",
-        "odkaz na profil / ukázku",
-        "Hradec Králové"
       ]
     },
     {
@@ -5973,27 +5947,6 @@
         "podrobný inzerát",
         "jasný projekt / zkušenosti",
         "odkaz na profil / ukázku",
-        "Brno"
-      ]
-    },
-    {
-      "id": "hudebnibazar:785961",
-      "title": "Hledáme bubeníka nebo bubenici",
-      "url": "https://hudebnibazar.cz/hledame-bubenika-nebo-bubenici/ID785961/",
-      "date": "2026-10-04T21:07:00+02:00",
-      "location": "Brno",
-      "author": "Musik.22",
-      "excerpt": "Jsme zpěvačka, kytarista a baskytarista z Brna. Do nového projektu hledáme pohodového člověka, se kterým si sedneme hudebně i lidsky. Vlastní tvorba, české texty, líbí se nám rock a punk, ale jsme otevřeni různým žánrům. Ozvi se, zkusíme si zahrát, pokecáme o představách a uvidí se. Zkušebnu máme zajištěnou. Začátečník nevadí,…",
-      "description": "Jsme zpěvačka, kytarista a baskytarista z Brna. Do nového projektu hledáme pohodového člověka, se kterým si sedneme hudebně i lidsky.\nVlastní tvorba, české texty, líbí se nám rock a punk, ale jsme otevřeni různým žánrům.\nOzvi se, zkusíme si zahrát, pokecáme o představách a uvidí se.\nZkušebnu máme zajištěnou.\nZačátečník nevadí, důležitá je chuť se učit a zlepšovat.",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 69,
-      "reasons": [
-        "podrobný inzerát",
-        "jasný projekt / zkušenosti",
         "Brno"
       ]
     }
