@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:11:46.900646+00:00",
+  "updatedAt": "2026-12-04T09:21:37.435719+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -5909,26 +5909,6 @@
         "emo",
         "odkaz na profil / ukázku",
         "Praha"
-      ]
-    },
-    {
-      "id": "hudebnibazar:765482",
-      "title": "Bubeník - Rhythm&Blues/Rock&Roll - Praha",
-      "url": "https://hudebnibazar.cz/bubenik-rhythm-blues-rock-roll-praha/ID765482/",
-      "date": "2026-10-05T11:19:00+02:00",
-      "location": "Rakovník",
-      "author": "Jiri.Hamouz",
-      "excerpt": "Sháním bubeníka, z Prahy či okolí, pro založení kapely. Myšlenka je hrát směsici blues a rock&rollu s agresivnějším zvukem alá Nick Curran. Bližší podrobnosti po zprávách.",
-      "description": "Sháním bubeníka, z Prahy či okolí, pro založení kapely. Myšlenka je hrát směsici blues a rock&rollu s agresivnějším zvukem alá Nick Curran. Bližší podrobnosti po zprávách.",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 66,
-      "reasons": [
-        "Rakovník",
-        "lokální networking"
       ]
     }
   ]
