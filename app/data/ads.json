@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T15:41:37.153124+00:00",
+  "updatedAt": "2026-12-04T15:51:36.701371+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -200,6 +200,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:797397",
+      "title": "Hledáme bubeníka a basáka - Praha",
+      "url": "https://hudebnibazar.cz/hledame-bubenika-a-basaka-praha/ID797397/",
+      "date": "2026-12-04T16:42:00+01:00",
+      "location": "Praha 7",
+      "author": "Miroslav.Matousek2",
+      "excerpt": "Zpěvačka a kytarista z Prahy hledají bubeníka a basáka do autorské kapely. Zatím jsme hráli klasický rock (25 koncertů v roce 2026 ve složení basa+bicí+kytara+zpěvy), ale teď chceme rozšířit záběr a dělat modernější styl, třeba jako HAIM. Máme rádi i prvky funky. Nebráníme se elektronice. Jsme zkušení muzikanti, požadujeme…",
+      "description": "Zpěvačka a kytarista z Prahy hledají bubeníka a basáka do autorské kapely. Zatím jsme hráli klasický rock (25 koncertů v roce 2026 ve složení basa+bicí+kytara+zpěvy), ale teď chceme rozšířit záběr a dělat modernější styl, třeba jako HAIM. Máme rádi i prvky funky. Nebráníme se elektronice. Jsme zkušení muzikanti, požadujeme hlavně pevný groove, ochotu zkoušet a základní zkušenosti s hraním v českých podmínkách.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 72,
+      "reasons": [
+        "Praha 7",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:775914",
       "title": "Hledáme Baskytaristu/Baskytaristku do Modern Metal Kapely",
