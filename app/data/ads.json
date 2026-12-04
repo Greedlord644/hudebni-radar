@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T02:21:35.635977+00:00",
+  "updatedAt": "2026-12-04T02:31:53.956549+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -332,6 +332,28 @@
         "podrobný inzerát",
         "jasný projekt / zkušenosti",
         "Ostrava"
+      ]
+    },
+    {
+      "id": "hudebnibazar:780041",
+      "title": "Kytarista hledá kapelu",
+      "url": "https://hudebnibazar.cz/kytarista-hleda-kapelu/ID780041/",
+      "date": "2026-12-03T12:44:00+01:00",
+      "location": "Praha 4",
+      "author": "Krystof.Novak2",
+      "excerpt": "Zdravím. Jsem kytarista (Praha, 20 let). Hráč, dovolím si říct průměrný, spíše rytmický než sólový. Jsem flexibilní, co se lazení a žánrů týče. Hraju/poslouchám hlavně deathcore, metalcore, shoegaze a alt rock. Spíše bych preferoval připojit se k něčemu už \"zajetýmu\". Menší zkušenosti s vystupováním mám také, něco málo i…",
+      "description": "Zdravím. Jsem kytarista (Praha, 20 let). Hráč, dovolím si říct průměrný, spíše rytmický než sólový. Jsem flexibilní, co se lazení a žánrů týče. Hraju/poslouchám hlavně deathcore, metalcore, shoegaze a alt rock. Spíše bych preferoval připojit se k něčemu už \"zajetýmu\". Menší zkušenosti s vystupováním mám také, něco málo i uzpívám.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Alt-rock"
+      ],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 94,
+      "reasons": [
+        "alt rock",
+        "Praha 4"
       ]
     },
     {
