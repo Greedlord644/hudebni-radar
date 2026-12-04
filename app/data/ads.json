@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:21:32.068520+00:00",
+  "updatedAt": "2026-12-04T08:31:51.731192+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -200,6 +200,30 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:785363",
+      "title": "Melodic deathmetalová kapela z Prahy hledá bubeníka",
+      "url": "https://hudebnibazar.cz/melodic-deathmetalova-kapela-z-prahy-hleda-bubenika/ID785363/",
+      "date": "2026-12-04T09:26:00+01:00",
+      "location": "Praha 4",
+      "author": "Standa.Xxx",
+      "excerpt": "Jsme melo-deathová kapela z Prahy, hrajeme vlastní tvorbu a na kontě máme (relativně) čerstvě vydanou první desku. Kalendář se nám postupně plní hezkými akcemi a zrovna hledáme bubeníka, což může být příležitost právě pro tebe. Co bys měl splňovat: – Pozitivní vztah ke svému nástroji (chuť cvičit a posouvat se) – Spolehlivou…",
+      "description": "Jsme melo-deathová kapela z Prahy, hrajeme vlastní tvorbu a na kontě máme (relativně) čerstvě vydanou první desku. Kalendář se nám postupně plní hezkými akcemi a zrovna hledáme bubeníka, což může být příležitost právě pro tebe.\nCo bys měl splňovat:\n– Pozitivní vztah ke svému nástroji (chuť cvičit a posouvat se)\n– Spolehlivou dvojšlapku ve vyšších BPM (kolem 200)\n– Vlastní gear\n– Kamarádství s metronomem (hrajeme na klik se samply)\n– Spolehlivost\nCo nabízíme:\n– Zázemí fungující kapely – je jen na tobě, do jaké míry se budeš chtít zapojit (čistě hráčská role, nebo i něco navíc)\n– Vlastní hlídanou zkušebnu v Praze (kamery, alarm – gear je v naprostém bezpečí)\n– Pravidelné hraní na koncertech a festivalech v ČR i v zahraničí\n– Jasný směr a vize\nCo navíc potěší, ale není nutností:\n– Používáme vlastní in-ear monitoring, takže je výhodou, pokud už in-ear máš, nebo vlastníš minimálne sluchátka.\nV kapele je nám aktuálně 26 až 34 let, ale pokud si sedneme lidsky i hudebně, věk pro nás není rozhodující. Jakmile bude set nadrilovaný, není nutné se scházet každý týden, takže to dává smysl i pro někoho dojíždějícího.\nJestli tě to zaujalo, ozvi se i s případnými otázkami.",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=UuF5TFMg9rI"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 94,
+      "reasons": [
+        "Praha 4",
+        "lokální networking",
+        "odkaz na profil / ukázku",
+        "podrobný inzerát"
+      ]
+    },
     {
       "id": "hudebnibazar:770622",
       "title": "HLEDÁM AUTORSKÝ BAND",
@@ -469,6 +493,29 @@
       "reasons": [
         "Praha 10",
         "lokální networking"
+      ]
+    },
+    {
+      "id": "hudebnibazar:792818",
+      "title": "Zkušený muzikant  hledá sestavu pro pop-rock-metal",
+      "url": "https://hudebnibazar.cz/zkuseny-muzikant-hleda-sestavu-pro-pop-rock-metal/ID792818/",
+      "date": "2026-12-02T12:20:00+01:00",
+      "location": "Nový Jičín",
+      "author": "Vlada.Brent",
+      "excerpt": "Ahoj, jsem hudebník s dlouholetou praxí (50 let, foto v inzerátu aktuální) a hledám lidi pro vytvoření nového, kvalitního hudebního tělesa ve Valašském Meziříčí a okolí. Sám hraju na kytaru, basu, piano, bicí, ovládám sborový zpěv a aktivně aranžuji a skládám v různých stylech. Vlastních skladeb mám připravený dostatek. Koho k…",
+      "description": "Ahoj, jsem hudebník s dlouholetou praxí (50 let, foto v inzerátu aktuální) a hledám lidi pro vytvoření nového, kvalitního hudebního tělesa ve Valašském Meziříčí a okolí.\nSám hraju na kytaru, basu, piano, bicí, ovládám sborový zpěv a aktivně aranžuji a skládám v různých stylech. Vlastních skladeb mám připravený dostatek.\nKoho k sobě hledám:\n• Baskytaristu\n• Bubeníka\n• Kytaristu\n• Pianistu / Klávesáka\nMoje podmínky a premisa:\n• Hledám pokročilé muzikanty: Prosím ne začátečníci.\n• Správné nastavení mysli: Hledám lidi, kterým jde v první řadě o tvorbu, ne o peníze.\n• Žánr: Premisa je dělat kvalitní hudbu ve stylu pop-rock-metal. Pak se uvidí, co dál.\n• Věk: Neřeším. Rozhoduje přístup a chemie.\nUkázku mé tvorby najdeš dole v odkazu, další dema rád pošlu vážným zájemcům do zpráv. Pokud tě to oslovilo a chceš tvořit něco solidního, ozvi se!",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=hXwmrFksRLQ"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 78,
+      "reasons": [
+        "podrobný inzerát",
+        "odkaz na profil / ukázku",
+        "Nový Jičín"
       ]
     },
     {
@@ -1216,30 +1263,6 @@
       "reasons": [
         "Praha 4",
         "lokální networking"
-      ]
-    },
-    {
-      "id": "hudebnibazar:785363",
-      "title": "Melodic deathmetalová kapela z Prahy hledá bubeníka",
-      "url": "https://hudebnibazar.cz/melodic-deathmetalova-kapela-z-prahy-hleda-bubenika/ID785363/",
-      "date": "2026-11-29T07:10:00+01:00",
-      "location": "Praha 4",
-      "author": "Standa.Xxx",
-      "excerpt": "Jsme melo-deathová kapela z Prahy, hrajeme vlastní tvorbu a na kontě máme (relativně) čerstvě vydanou první desku. Kalendář se nám postupně plní hezkými akcemi a zrovna hledáme bubeníka, což může být příležitost právě pro tebe. Co bys měl splňovat: – Pozitivní vztah ke svému nástroji (chuť cvičit a posouvat se) – Spolehlivou…",
-      "description": "Jsme melo-deathová kapela z Prahy, hrajeme vlastní tvorbu a na kontě máme (relativně) čerstvě vydanou první desku. Kalendář se nám postupně plní hezkými akcemi a zrovna hledáme bubeníka, což může být příležitost právě pro tebe.\nCo bys měl splňovat:\n– Pozitivní vztah ke svému nástroji (chuť cvičit a posouvat se)\n– Spolehlivou dvojšlapku ve vyšších BPM (kolem 200)\n– Vlastní gear\n– Kamarádství s metronomem (hrajeme na klik se samply)\n– Spolehlivost\nCo nabízíme:\n– Zázemí fungující kapely – je jen na tobě, do jaké míry se budeš chtít zapojit (čistě hráčská role, nebo i něco navíc)\n– Vlastní hlídanou zkušebnu v Praze (kamery, alarm – gear je v naprostém bezpečí)\n– Pravidelné hraní na koncertech a festivalech v ČR i v zahraničí\n– Jasný směr a vize\nCo navíc potěší, ale není nutností:\n– Používáme vlastní in-ear monitoring, takže je výhodou, pokud už in-ear máš, nebo vlastníš minimálne sluchátka.\nV kapele je nám aktuálně 26 až 34 let, ale pokud si sedneme lidsky i hudebně, věk pro nás není rozhodující. Jakmile bude set nadrilovaný, není nutné se scházet každý týden, takže to dává smysl i pro někoho dojíždějícího.\nJestli tě to zaujalo, ozvi se i s případnými otázkami.",
-      "externalLinks": [
-        "https://www.youtube.com/watch?v=UuF5TFMg9rI"
-      ],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 94,
-      "reasons": [
-        "Praha 4",
-        "lokální networking",
-        "odkaz na profil / ukázku",
-        "podrobný inzerát"
       ]
     },
     {
