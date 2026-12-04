@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T13:41:35.119179+00:00",
+  "updatedAt": "2026-12-04T13:51:32.476694+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -200,6 +200,32 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:797378",
+      "title": "Nocturnal Pestilence hledají bubeníka!",
+      "url": "https://hudebnibazar.cz/nocturnal-pestilence-hledaji-bubenika/ID797378/",
+      "date": "2026-12-04T14:49:00+01:00",
+      "location": "Praha 10",
+      "author": "Matyas.Linek",
+      "excerpt": "Jsme metalová kapela Nocturnal Pestilence z Prahy a hrajeme vlastní skladby, ve kterých spojujeme naši lásku k black metalu s moderními metalovými žánry jako je metalcore, hardcore či nu-metal. Hledáme bubeníka, který by s námi sdílel chuť hrát s energií, co nás baví, a případně se chtěl podílet na další tvorbě. Očekáváme…",
+      "description": "Jsme metalová kapela Nocturnal Pestilence z Prahy a hrajeme vlastní skladby, ve kterých spojujeme naši lásku k black metalu s moderními metalovými žánry jako je metalcore, hardcore či nu-metal. Hledáme bubeníka, který by s námi sdílel chuť hrát s energií, co nás baví, a případně se chtěl podílet na další tvorbě.\nOčekáváme spolehlivý, přátelský přístup a odpovídající hráčské schopnosti. Nabízíme zařízenou zkušebnu včetně bicích, pravidelné zkoušky (cca jednou za 14 dní), koncertování (cca 2x za měsíc) a vřelý osobní přístup. Zájemci, prosím, mrkněte na naši tvorbu na Spotify, YouTube… a pojďte zkusit, jestli můžete naskočit a užívat si to společně s námi! ❤\nYT kanál:\nhttps://youtube.com/@nocturnalpestilence?si=gLjfFp663L4Ag8ef",
+      "externalLinks": [
+        "https://youtube.com/@nocturnalpestilence?si=gLjfFp663L4Ag8ef",
+        "https://instagram.com/nocturnalpestilence"
+      ],
+      "influences": [],
+      "genres": [
+        "Nu-metal"
+      ],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 100,
+      "reasons": [
+        "nu-metal",
+        "odkaz na profil / ukázku",
+        "Praha 10"
+      ]
+    },
     {
       "id": "hudebnibazar:792631",
       "title": "TixTide Hledá bubeníka do kapely",
