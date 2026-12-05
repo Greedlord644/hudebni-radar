@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:21:31.068909+00:00",
+  "updatedAt": "2026-12-05T19:31:46.863447+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -200,6 +200,32 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:797600",
+      "title": "ALTERACT - searchin' for singer",
+      "url": "https://hudebnibazar.cz/alteract-searchin-for-singer/ID797600/",
+      "date": "2026-12-05T20:23:00+01:00",
+      "location": "Praha 10",
+      "author": "L.S6",
+      "excerpt": "ALTERACT, AN INTERNATIONAL ROCK BAND BASED IN PRAGUE, IS STARTING AUDITIONS FOR AN ENGLISH-SPEAKING MALE SINGER. CHECK OUR MUSIC & IF YOU THINK IT CAN WORK, LET US KNOW. https://www.youtube.com/@Alteract_band https://www.facebook.com/Alteractband contact: www.youtube.com/@Alteract_band",
+      "description": "ALTERACT, AN INTERNATIONAL ROCK BAND BASED IN PRAGUE, IS STARTING AUDITIONS FOR AN ENGLISH-SPEAKING MALE SINGER.\nCHECK OUR MUSIC & IF YOU THINK IT CAN WORK, LET US KNOW.\nhttps://www.youtube.com/@Alteract_band\nhttps://www.facebook.com/Alteractband\ncontact:\nwww.youtube.com/@Alteract_band",
+      "externalLinks": [
+        "https://www.youtube.com/@Alteract_band",
+        "https://www.facebook.com/Alteractband",
+        "https://instagram.com/Alteract_band"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 83,
+      "reasons": [
+        "Praha 10",
+        "lokální networking",
+        "odkaz na profil / ukázku",
+        "podrobný inzerát"
+      ]
+    },
     {
       "id": "hudebnibazar:797595",
       "title": "Mladý tvůrčí bubeník hledá rockovou kapelu",
