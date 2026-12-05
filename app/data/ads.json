@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:11:27.059870+00:00",
+  "updatedAt": "2026-12-05T15:21:39.177771+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -200,6 +200,30 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:797536",
+      "title": "Kapela",
+      "url": "https://hudebnibazar.cz/kapela/ID797536/",
+      "date": "2026-12-05T15:09:00+01:00",
+      "location": "Praha 5",
+      "author": "Dominick.Weczerek",
+      "excerpt": "Čau! Jsem basák a dávám dohromady novou kapelu v Praze. Stylově to bude přímočarý Oi! a skinhead rock'n'roll, punkrock – hudebně někde na pomezí kapel jako Tři sestry, Orlík nebo Horkýže Slíže. Prostě energická muzika, co má tah na branku. Hledám do sestavy: • 1 nebo 2 kytaristy • Bubeníka • Zpěváka Jde mi hlavně o chuť hrát,…",
+      "description": "Čau! Jsem basák a dávám dohromady novou kapelu v Praze. Stylově to bude přímočarý Oi! a skinhead rock'n'roll, punkrock – hudebně někde na pomezí kapel jako Tři sestry, Orlík nebo Horkýže Slíže. Prostě energická muzika, co má tah na branku.\nHledám do sestavy:\n• 1 nebo 2 kytaristy\n• Bubeníka\n• Zpěváka\nJde mi hlavně o chuť hrát, potkávat se ve zkušebně a dělat dobrou muziku. Pokud tě to zaujalo a chceš se přidat, ozvi se!\n@dominickmusik",
+      "externalLinks": [
+        "https://instagram.com/dominickmusik"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 86,
+      "reasons": [
+        "Praha 5",
+        "lokální networking",
+        "odkaz na profil / ukázku",
+        "podrobný inzerát"
+      ]
+    },
     {
       "id": "hudebnibazar:797525",
       "title": "Hledám bubeníka a baskytaristu",
