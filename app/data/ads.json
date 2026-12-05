@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:01:42.435220+00:00",
+  "updatedAt": "2026-12-05T15:11:27.059870+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -438,6 +438,26 @@
         "lokální networking",
         "odkaz na profil / ukázku",
         "podrobný inzerát"
+      ]
+    },
+    {
+      "id": "hudebnibazar:770622",
+      "title": "HLEDÁM AUTORSKÝ BAND",
+      "url": "https://hudebnibazar.cz/hledam-autorsky-band/ID770622/",
+      "date": "2026-12-03T21:20:00+01:00",
+      "location": "Praha 4",
+      "author": "Gogen.77",
+      "excerpt": "Pokud vám chybí nebo naopak překáží kytarista ve zkušeném ROCK-bandu, tak ho ochotně nahradím. Jen aktivní kapely z Prahy.",
+      "description": "Pokud vám chybí nebo naopak překáží kytarista ve zkušeném ROCK-bandu, tak ho ochotně nahradím.\nJen aktivní kapely z Prahy.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 69,
+      "reasons": [
+        "Praha 4",
+        "lokální networking"
       ]
     },
     {
@@ -5868,26 +5888,6 @@
       "reasons": [
         "Praha 4",
         "lokální networking"
-      ]
-    },
-    {
-      "id": "hudebnibazar:786277",
-      "title": "Bubenik hledá další spoluhráče.",
-      "url": "https://hudebnibazar.cz/bubenik-hleda-dalsi-spoluhrace/ID786277/",
-      "date": "2026-10-06T17:09:00+02:00",
-      "location": "Příbram",
-      "author": "Martin.Hochmann",
-      "excerpt": "Ahoj, hledám spoluhráče pro domácí nahrávání hudebních inspirací. Cinkni a domluvíme se Lokalita Písek. Tel.",
-      "description": "Ahoj, hledám spoluhráče pro domácí nahrávání hudebních inspirací. Cinkni a domluvíme se\nLokalita Písek. Tel.",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 100,
-      "reasons": [
-        "hledá produkci / pomoc se skladbami",
-        "Příbram"
       ]
     }
   ]
