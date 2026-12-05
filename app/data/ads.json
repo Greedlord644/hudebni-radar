@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:31:55.129016+00:00",
+  "updatedAt": "2026-12-05T18:41:33.044363+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -200,6 +200,29 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:797591",
+      "title": "Vocalist and lyricist looking for a creative partner(s)",
+      "url": "https://hudebnibazar.cz/vocalist-and-lyricist-looking-for-a-creative-partner-s/ID797591/",
+      "date": "2026-12-05T19:32:00+01:00",
+      "location": "Praha 10",
+      "author": "Irina.Hv",
+      "excerpt": "I'm a Prague-based vocalist and lyricist looking for a creative partner(s) and music producer to develop an original music project together. I'm interested in alternative pop, electronic music, experimental sounds, atmospheric vocals and emotional songwriting. Ideally, I'd love to build a creative duo where we co-write music,…",
+      "description": "I'm a Prague-based vocalist and lyricist looking for a creative partner(s) and music producer to develop an original music project together.\nI'm interested in alternative pop, electronic music, experimental sounds, atmospheric vocals and emotional songwriting.\nIdeally, I'd love to build a creative duo where we co-write music, experiment with beats, melodies and sounds, while complementing each other's strengths.\nI'm looking for genuine artistic chemistry and long-term creative collaboration rather than simply hiring someone to produce tracks for me.\nIf this resonates with you, let's connect and see what we can create together.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Emo",
+        "Elektronika"
+      ],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 67,
+      "reasons": [
+        "emo",
+        "Praha 10"
+      ]
+    },
     {
       "id": "hudebnibazar:794691",
       "title": "Hledáme Zpěváka/Zpěvačku do Modern Metal Kapely",
