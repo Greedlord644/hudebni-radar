@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:11:44.428560+00:00",
+  "updatedAt": "2026-12-05T13:22:13.331862+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -200,6 +200,27 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:797525",
+      "title": "Hledám bubeníka a baskytaristu",
+      "url": "https://hudebnibazar.cz/hledam-bubenika-a-baskytaristu/ID797525/",
+      "date": "2026-12-05T14:19:00+01:00",
+      "location": "Praha 7",
+      "author": "Radek.Sobisek",
+      "excerpt": "Stavím autorský hudební projekt postavený na syrovém zvuku, atmosféře a nekompromisním přístupu (metal / temný rock / akustika / experiment). Hledám spolehlivého bubeníka a baskytaristu z Prahy a okolí, se kterými budeme kombinovat efektivní práci z domova a pravidelné osobní schůzky či hraní v Praze. Jak spolupráce funguje:…",
+      "description": "Stavím autorský hudební projekt postavený na syrovém zvuku, atmosféře a nekompromisním přístupu (metal / temný rock / akustika / experiment). Hledám spolehlivého bubeníka a baskytaristu z Prahy a okolí, se kterými budeme kombinovat efektivní práci z domova a pravidelné osobní schůzky či hraní v Praze.\nJak spolupráce funguje:\nPráce z domova (hlavní motor tvorby): Pošlu ti připravený základ (kytary, zpěv, tempo/click, strukturu). Ty doma nahraješ a doplníš svou stopu (u bicích reálné bicí / špičkové e-bicí + MIDI/WAV multitrack, u basy čistou DI i hotový zvuk) a pošleš ji zpět.\nOsobní setkávání (Praha): Pravidelné schůzky nad aranžemi a společné hraní v hodinových zkušebnách v Praze (vlastní zkušebnu zatím nedržíme).\nPracuji v Cubase, sdílení projektů a stop přes cloud – rychlá, věcná komunikace bez zbytečného zdržování.\nKoho hledám:\nHráče, který svůj nástroj reálně ovládá, drží groove/timing a baví ho temnější, syrová i experimentální hudba\nČlověka, který má doma základní nahrávací setup (zvukovka, DAW) a dokáže dodat čisté stopy v termínu, ale zároveň se chce potkávat osobně v Praze\nSpolehlivost a tah na branku – co se domluví, to platí, žádné sliby a výmluvy\nUkázky mé tvorby a kontakt najdeš na: radeksobisek.com Pokud tě to oslovilo, napiš pár vět o sobě, pošli krátkou ukázku své hry (ideálně vlastní nahrávku z domova) a napiš, na jaký setup nahráváš.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 83,
+      "reasons": [
+        "Praha 7",
+        "lokální networking",
+        "podrobný inzerát"
+      ]
+    },
     {
       "id": "hudebnibazar:780196",
       "title": "Black'n'roll ze studia shání bubenici, bubeníka na stage",
