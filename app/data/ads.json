@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T16:51:30.407001+00:00",
+  "updatedAt": "2026-12-05T17:02:00.186679+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -200,6 +200,28 @@
     }
   ],
   "interesting": [
+    {
+      "id": "bandmate:67019927-30aa-46dc-8b9b-5d60cc7817c4",
+      "title": "Klávesák hledá kapelu nebo hudební skupinu v Brně a okolí",
+      "url": "https://bandmate.cz/inzerat/kl-ves-k-hled-kapelu-nebo-hudebn-skupinu-v-brn-a-okol-adDOjo",
+      "date": "2026-12-05T16:57:31.972108+00:00",
+      "location": "Brno",
+      "author": "Boris Fuchs",
+      "excerpt": "Klávesák hledá kapelu nebo hudební skupinu v Brně a okolí Je mi 16 let a hraju na klávesy. Hledám kapelu nebo hudební skupinu, ideálně muzikanty přibližně v mém věku. Baví mě hudba obecně a nebráním se prakticky žádnému hudebnímu stylu. Rád zkouším nové věci, učím se a poznávám nové muzikanty. Chtěl bych společně hrát, zkoušet…",
+      "description": "Klávesák hledá kapelu nebo hudební skupinu v Brně a okolí Je mi 16 let a hraju na klávesy. Hledám kapelu nebo hudební skupinu, ideálně muzikanty přibližně v mém věku. Baví mě hudba obecně a nebráním se prakticky žádnému hudebnímu stylu. Rád zkouším nové věci, učím se a poznávám nové muzikanty. Chtěl bych společně hrát, zkoušet a třeba časem vystupovat. Budu rád za každou nabídku. pop, klasika, folk, world, jazz, elektronika klávesy",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Elektronika"
+      ],
+      "isPrague": false,
+      "source": "Bandmate",
+      "score": 59,
+      "reasons": [
+        "elektronika",
+        "Brno"
+      ]
+    },
     {
       "id": "hudebnibazar:797536",
       "title": "Kapela",
