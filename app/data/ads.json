@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T19:41:39.901691+00:00",
+  "updatedAt": "2026-12-06T19:51:39.850051+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -282,6 +282,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:797792",
+      "title": "Hledáme klávesy do indie psychadelic projektu",
+      "url": "https://hudebnibazar.cz/hledame-klavesy-do-indie-psychadelic-projektu/ID797792/",
+      "date": "2026-12-06T20:41:00+01:00",
+      "location": "Praha 10",
+      "author": "Lakostoln",
+      "excerpt": "Popis inzerátu Ahoj hledáme klavésy do psychadelick indie rock projektu. Mame za sebou pár koncertů a hrajeme převážně vlastní hudbu.Takže pokud máš odhodlání a chuť tvořit a nahrávat hudbu tak si s námi pojd někdy zajamovat. (Většinou skládáme podle jamu) Jsme ve složení bicí basa kytara zpěv (22let) Budeme se těšit. piš…",
+      "description": "Popis inzerátu\nAhoj hledáme klavésy do psychadelick indie rock projektu. Mame za sebou pár koncertů a hrajeme převážně vlastní hudbu.Takže pokud máš odhodlání a chuť tvořit a nahrávat hudbu tak si s námi pojd někdy zajamovat. (Většinou skládáme podle jamu)\nJsme ve složení bicí basa kytara zpěv (22let)\nBudeme se těšit.\npiš rovnou do zpráv pls",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 75,
+      "reasons": [
+        "Praha 10",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:797788",
       "title": "Hledáme zpěv do,, indie psychadelic projektu",
