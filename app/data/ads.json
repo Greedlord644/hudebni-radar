@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T22:31:32.631742+00:00",
+  "updatedAt": "2026-12-06T22:41:09.744550+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -400,7 +400,9 @@
       "author": "Viktor.Cech",
       "excerpt": "Hledám zkušeného hráče na klávesy nebo spíše sampler typu NORD, který by byl ochotný dělat aranže a nahrávky k mým písním, samozřejmě i s Live vystupováním. Studio mám k dispozici.",
       "description": "Hledám zkušeného hráče na klávesy nebo spíše sampler typu NORD, který by byl ochotný dělat aranže a nahrávky k mým písním, samozřejmě i s Live vystupováním. Studio mám k dispozici.",
-      "externalLinks": [],
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=FervutXDLCY"
+      ],
       "influences": [],
       "genres": [],
       "isPrague": false,
@@ -408,6 +410,7 @@
       "score": 100,
       "reasons": [
         "hledá produkci / pomoc se skladbami",
+        "odkaz na profil / ukázku",
         "České Budějovice"
       ]
     },
