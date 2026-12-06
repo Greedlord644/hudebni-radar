@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-06T15:11:35.974318+00:00",
+  "updatedAt": "2026-12-06T15:21:19.245258+00:00",
   "windowDays": 60,
   "singerSeeking": [
+    {
+      "id": "hudebnibazar:795002",
+      "title": "Hledám zpěvačku (≈Stromboli, Bára Basiková)",
+      "url": "https://hudebnibazar.cz/hledam-zpevacku-stromboli-bara-basikova/ID795002/",
+      "date": "2026-12-06T16:11:00+01:00",
+      "location": "Praha 2",
+      "author": "Roman.Cerny5",
+      "excerpt": "Ahoj, hledám zpěvačku, která by chtěla zpívat styl jako Bára Basiková ve Stromboli. Neni pro mě ani tak důležitý umět to perfektně a bez chyby, ale mít chuť a nadšení. Já jsem kytarista a i když jsem poznal Stromboli teprve nedávno a mám stylově trochu jiný hudební nápady, chtěl bych se ke Stromboli aspoň přiblížit. Budu hledat…",
+      "description": "Ahoj, hledám zpěvačku, která by chtěla zpívat styl jako Bára Basiková ve Stromboli. Neni pro mě ani tak důležitý umět to perfektně a bez chyby, ale mít chuť a nadšení. Já jsem kytarista a i když jsem poznal Stromboli teprve nedávno a mám stylově trochu jiný hudební nápady, chtěl bych se ke Stromboli aspoň přiblížit. Budu hledat i ostatní členy (basa, bicí, klávesy), ale v tuhle chvíli mě zajímá předevšim zpěvačka.",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=Z6uspekXeao"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 62,
+      "reasons": [
+        "kapela hledá zpěv",
+        "Praha 2"
+      ]
+    },
     {
       "id": "hudebnibazar:756063",
       "title": "Zpěv",
@@ -240,6 +262,57 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:797700",
+      "title": "NASYCEN hledá bubeníka",
+      "url": "https://hudebnibazar.cz/nasycen-hleda-bubenika/ID797700/",
+      "date": "2026-12-06T16:13:00+01:00",
+      "location": "Praha 9",
+      "author": "Raven4",
+      "excerpt": "Pražská progrocková kapela NASYCEN hledá bubeníka schopného hrát s clickem a s chutí pracovat. https://open.spotify.com/artist/7FoVPkCBmlKvEuB3HzJI80 ; https://www.youtube.com/watch?v=bOF2ik71Ml4&list=RDbOF2ik71Ml4&start_radio=1 ; https://www.youtube.com/watch?v=FkyxMzMTkg0&list=RDFkyxMzMTkg0&start_radio=1",
+      "description": "Pražská progrocková kapela NASYCEN hledá bubeníka schopného hrát s clickem a s chutí pracovat.\nhttps://open.spotify.com/artist/7FoVPkCBmlKvEuB3HzJI80 ; https://www.youtube.com/watch?v=bOF2ik71Ml4&list=RDbOF2ik71Ml4&start_radio=1 ; https://www.youtube.com/watch?v=FkyxMzMTkg0&list=RDFkyxMzMTkg0&start_radio=1",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=mIUhXWrgdPo&list=RDFkyxMzMTkg0&index=5",
+        "https://open.spotify.com/artist/7FoVPkCBmlKvEuB3HzJI80",
+        "https://www.youtube.com/watch?v=bOF2ik71Ml4&list=RDbOF2ik71Ml4&start_radio=1",
+        "https://www.youtube.com/watch?v=FkyxMzMTkg0&list=RDFkyxMzMTkg0&start_radio=1"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 83,
+      "reasons": [
+        "Praha 9",
+        "lokální networking",
+        "odkaz na profil / ukázku",
+        "podrobný inzerát"
+      ]
+    },
+    {
+      "id": "hudebnibazar:795002",
+      "title": "Hledám zpěvačku (≈Stromboli, Bára Basiková)",
+      "url": "https://hudebnibazar.cz/hledam-zpevacku-stromboli-bara-basikova/ID795002/",
+      "date": "2026-12-06T16:11:00+01:00",
+      "location": "Praha 2",
+      "author": "Roman.Cerny5",
+      "excerpt": "Ahoj, hledám zpěvačku, která by chtěla zpívat styl jako Bára Basiková ve Stromboli. Neni pro mě ani tak důležitý umět to perfektně a bez chyby, ale mít chuť a nadšení. Já jsem kytarista a i když jsem poznal Stromboli teprve nedávno a mám stylově trochu jiný hudební nápady, chtěl bych se ke Stromboli aspoň přiblížit. Budu hledat…",
+      "description": "Ahoj, hledám zpěvačku, která by chtěla zpívat styl jako Bára Basiková ve Stromboli. Neni pro mě ani tak důležitý umět to perfektně a bez chyby, ale mít chuť a nadšení. Já jsem kytarista a i když jsem poznal Stromboli teprve nedávno a mám stylově trochu jiný hudební nápady, chtěl bych se ke Stromboli aspoň přiblížit. Budu hledat i ostatní členy (basa, bicí, klávesy), ale v tuhle chvíli mě zajímá předevšim zpěvačka.",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=Z6uspekXeao"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 83,
+      "reasons": [
+        "Praha 2",
+        "lokální networking",
+        "odkaz na profil / ukázku",
+        "podrobný inzerát"
+      ]
+    },
     {
       "id": "hudebnibazar:780593",
       "title": "Hledáme bubeníka",
