@@ -1,7 +1,27 @@
 {
-  "updatedAt": "2026-12-06T19:31:50.495459+00:00",
+  "updatedAt": "2026-12-06T19:41:39.901691+00:00",
   "windowDays": 60,
   "singerSeeking": [
+    {
+      "id": "hudebnibazar:797788",
+      "title": "Hledáme zpěv do,, indie psychadelic projektu",
+      "url": "https://hudebnibazar.cz/hledame-zpev-do-indie-psychadelic-projektu/ID797788/",
+      "date": "2026-12-06T20:34:00+01:00",
+      "location": "Praha 10",
+      "author": "Lakostoln",
+      "excerpt": "Popis inzerátu Ahoj hledáme zpěvačku nebo zpěváka do psychadelick indie rock projektu. Mame za sebou pár koncertů a hrajeme převážně vlastní hudbu. Takže pokud mas odhodlání a chuť tvořit a nahrávat hudbu tak si s nami pojd někdy zajamovat. Jsme ve složení bicí basa kytara (22let) Budeme se těšit. piš rovnou do zpráv pls",
+      "description": "Popis inzerátu\nAhoj hledáme zpěvačku nebo zpěváka do psychadelick indie rock projektu. Mame za sebou pár koncertů a hrajeme převážně vlastní hudbu. Takže pokud mas odhodlání a chuť tvořit a nahrávat hudbu tak si s nami pojd někdy zajamovat.\nJsme ve složení bicí basa kytara (22let)\nBudeme se těšit.\npiš rovnou do zpráv pls",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 62,
+      "reasons": [
+        "kapela hledá zpěv",
+        "Praha 10"
+      ]
+    },
     {
       "id": "hudebnibazar:795002",
       "title": "Hledám zpěvačku (≈Stromboli, Bára Basiková)",
@@ -262,6 +282,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:797788",
+      "title": "Hledáme zpěv do,, indie psychadelic projektu",
+      "url": "https://hudebnibazar.cz/hledame-zpev-do-indie-psychadelic-projektu/ID797788/",
+      "date": "2026-12-06T20:34:00+01:00",
+      "location": "Praha 10",
+      "author": "Lakostoln",
+      "excerpt": "Popis inzerátu Ahoj hledáme zpěvačku nebo zpěváka do psychadelick indie rock projektu. Mame za sebou pár koncertů a hrajeme převážně vlastní hudbu. Takže pokud mas odhodlání a chuť tvořit a nahrávat hudbu tak si s nami pojd někdy zajamovat. Jsme ve složení bicí basa kytara (22let) Budeme se těšit. piš rovnou do zpráv pls",
+      "description": "Popis inzerátu\nAhoj hledáme zpěvačku nebo zpěváka do psychadelick indie rock projektu. Mame za sebou pár koncertů a hrajeme převážně vlastní hudbu. Takže pokud mas odhodlání a chuť tvořit a nahrávat hudbu tak si s nami pojd někdy zajamovat.\nJsme ve složení bicí basa kytara (22let)\nBudeme se těšit.\npiš rovnou do zpráv pls",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 75,
+      "reasons": [
+        "Praha 10",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:797765",
       "title": "Hledá se bubeník pro melodický metal (Hranice)",
