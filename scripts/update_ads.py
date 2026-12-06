@@ -82,7 +82,7 @@ HARD_EXCLUDES = [
 SINGER_EXCLUDES = HARD_EXCLUDES + ["čistě žensk", "ženskou kapelu", "jen muzikantky"]
 QUALITY = ["vlastní tvor", "autorsk", "nahráv", "koncert", "zkušeb", "projekt", "album", "singl", "ambice", "spolehliv", "dlouhodob"]
 SEEKER = [r"zpěvačk[ay]\s+(?:hled|shán)", r"zpěvák\s+(?:hled|shán)", r"vokalist(?:ka)?\s+(?:hled|shán)", r"jsem\s+(?:zpěvačka|zpěvák)", r"zpívám.*(?:hled|shán)", r"jako\s+zpěvačk[ae].*(?:přidat|hled|shán)"]
-WANTED = [r"hledáme\s+(?:zpěváka|zpěvačku|vokalist)", r"hledám\s+(?:zpěváka|zpěvačku|vokalist)", r"singer wanted"]
+WANTED = [r"sháníme\s+(?:zpěváka|zpěvačku|vokalist)", r"sháním\s+(?:zpěváka|zpěvačku|vokalist)", r"hledáme\s+(?:zpěváka|zpěvačku|vokalist)", r"hledám\s+(?:zpěváka|zpěvačku|vokalist)", r"singer wanted"]
 PRODUCTION_SEEKING = [
     r"(?:hledám|hledáme|sháním|sháníme|potřebuji|potřebujeme)\s+(?:někoho[^.!?]{0,80})?(?:producent|produkci|aranžér|skladatel|mix|master|studio)",
     r"(?:hledám|hledáme|sháním|sháníme|potřebuji|potřebujeme)[^.!?]{0,120}(?:aranž|sklád|složit|nahrát|nahrávání|zmixovat|mixing|mastering)",
@@ -354,19 +354,19 @@ def local(location: str, text: str) -> bool:
     return any(place in value for place in central)
 
 def singer_score(title: str, text: str, location: str) -> tuple[int, list[str]]:
-    value = plain(text)
-    if is_hard_excluded(value): return 0, []
-    if any(re.search(pattern, plain(title)) for pattern in WANTED): return 0, []
-    if not any(re.search(pattern, value) for pattern in SEEKER): return 0, []
-    if not local(location, value) or any(x in value for x in SINGER_EXCLUDES) or explicit_age_over_40(value): return 0, []
-    score, reasons = 62, ["zpěv hledá", location]
-    matched_genres = [g for g in GENRES if g in value]
-    influence_matches = matched_influences(value)
-    if influence_matches: score += 22; reasons.append(influence_matches[0])
-    if matched_genres: score += min(18, len(matched_genres) * 6); reasons.append(matched_genres[0])
-    if "vlastní tvor" in value or "autorsk" in value: score += 8; reasons.append("vlastní tvorba")
-    if len(value) > 500: score += 5; reasons.append("podrobný inzerát")
-    return min(99, score), reasons[:4]
+    value = plain(title + " " + text)
+    if is_hard_excluded(value) or not local(location, value): return 0, []
+    wanted = any(re.search(pattern, value) for pattern in WANTED)
+    seeker = any(re.search(pattern, value) for pattern in SEEKER)
+    if not wanted and not seeker: return 0, []
+    score = 62
+    reasons = ["kapela hledá zpěv" if wanted else "zpěvák hledá kapelu", location]
+    influences = matched_influences(value)
+    genres = matched_genre_labels(value)
+    if influences: score += 20; reasons.extend(influences[:2])
+    if genres: score += 15; reasons.extend(genres[:2])
+    if "vlastní tvor" in value or "autorsk" in value: score += 5
+    return min(100, score), reasons[:6]
 
 def interesting_score(text: str, location: str) -> tuple[int, list[str]]:
     value = plain(text)
@@ -453,7 +453,7 @@ def main() -> None:
         title = item["title"]; description = item["description"]; url = item["link"]
         ad_id = (re.search(r"ID(\d+)", url) or [None, ""])[1]
         text = plain(title + " " + description)
-        may_seek = any(re.search(p, text) for p in SEEKER)
+        may_seek = any(re.search(p, text) for p in SEEKER + WANTED)
         may_production = is_production_seeking(text)
         may_interest = bool(matched_influences(text)) or any(x in text for x in DISCOVERY_TERMS)
         quality_hits = sum(1 for marker in QUALITY if marker in text)
