@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:41:34.378141+00:00",
+  "updatedAt": "2026-12-06T18:51:34.496914+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -262,6 +262,30 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:797765",
+      "title": "Hledá se bubeník pro melodický metal (Hranice)",
+      "url": "https://hudebnibazar.cz/hleda-se-bubenik-pro-melodicky-metal-hranice/ID797765/",
+      "date": "2026-12-06T19:43:00+01:00",
+      "location": "Přerov",
+      "author": "Lenka.Fara.Jaskova",
+      "excerpt": "Melodic metalová kapela s vlastní tvorbou hledá do svých řad bubeníka. Jsme zavedená fungující skupina, koncertujeme (festivaly, kluby, Česko i blízké zahraničí) a připravujeme k vydání třetí CD (bicí už jsou nahrané). Máme jasnou vizi na další roky a sháníme spolehlivého spoluhráče, se kterým ji budeme moci realizovat. Hledáme…",
+      "description": "Melodic metalová kapela s vlastní tvorbou hledá do svých řad bubeníka. Jsme zavedená fungující skupina, koncertujeme (festivaly, kluby, Česko i blízké zahraničí) a připravujeme k vydání třetí CD (bicí už jsou nahrané). Máme jasnou vizi na další roky a sháníme spolehlivého spoluhráče, se kterým ji budeme moci realizovat.\nHledáme bubeníka, který zvládne dvoušlapku a hru podle metronomu. Na věku, pohlaví ani lokalitě nezáleží. Zkoušíme v Hranicích, nepravidelně, v průměru 1x měsíčně. Máme k dispozici vybavenou zkušebnu se základem bicích.\nSháníme především někoho, s kým si lidsky sedneme a kdo bude mít chuť společně s námi dále kapelu rozvíjet. Zásadní je zodpovědný přístup a fungující komunikace. Uvítáme také smysl pro absurdní humor a kladný vztah fantasy žánru 😊\nBudeme rádi, když se ozveš ve zprávě nebo telefonicky.",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=GhoYEWodGvU"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 90,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "odkaz na profil / ukázku",
+        "Přerov"
+      ]
+    },
     {
       "id": "hudebnibazar:797742",
       "title": "NORD nebo sampler",
