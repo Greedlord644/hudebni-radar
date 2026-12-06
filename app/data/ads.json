@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T12:51:32.329175+00:00",
+  "updatedAt": "2026-12-06T13:01:58.120869+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -240,6 +240,29 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:780593",
+      "title": "Hledáme bubeníka",
+      "url": "https://hudebnibazar.cz/hledame-bubenika/ID780593/",
+      "date": "2026-12-06T13:57:00+01:00",
+      "location": "Praha 9",
+      "author": "Tomas.Roucka2",
+      "excerpt": "Heavy metalová kapela Soul Keeper hledá bubeníka. Více info do zpráv nebo po telefonu.",
+      "description": "Heavy metalová kapela Soul Keeper hledá bubeníka. Více info do zpráv nebo po telefonu.",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=ytCfQFt7LJs"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 78,
+      "reasons": [
+        "Praha 9",
+        "lokální networking",
+        "odkaz na profil / ukázku"
+      ]
+    },
     {
       "id": "hudebnibazar:762845",
       "title": "Extreme vocalist is looking for a band",
@@ -1407,29 +1430,6 @@
       "reasons": [
         "Linkin Park",
         "České Budějovice"
-      ]
-    },
-    {
-      "id": "hudebnibazar:780593",
-      "title": "Hledáme bubeníka",
-      "url": "https://hudebnibazar.cz/hledame-bubenika/ID780593/",
-      "date": "2026-11-30T16:55:00+01:00",
-      "location": "Praha 9",
-      "author": "Tomas.Roucka2",
-      "excerpt": "Heavy metalová kapela Soul Keeper hledá bubeníka. Více info do zpráv nebo po telefonu.",
-      "description": "Heavy metalová kapela Soul Keeper hledá bubeníka. Více info do zpráv nebo po telefonu.",
-      "externalLinks": [
-        "https://www.youtube.com/watch?v=ytCfQFt7LJs"
-      ],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 78,
-      "reasons": [
-        "Praha 9",
-        "lokální networking",
-        "odkaz na profil / ukázku"
       ]
     },
     {
