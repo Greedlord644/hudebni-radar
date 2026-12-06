@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:31:38.385166+00:00",
+  "updatedAt": "2026-12-06T17:41:38.113345+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -262,6 +262,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:797742",
+      "title": "NORD nebo sampler",
+      "url": "https://hudebnibazar.cz/nord-nebo-sampler/ID797742/",
+      "date": "2026-12-06T18:31:00+01:00",
+      "location": "České Budějovice",
+      "author": "Viktor.Cech",
+      "excerpt": "Hledám zkušeného hráče na klávesy nebo spíše sampler typu NORD, který by byl ochotný dělat aranže a nahrávky k mým písním, samozřejmě i s Live vystupováním. Studio mám k dispozici.",
+      "description": "Hledám zkušeného hráče na klávesy nebo spíše sampler typu NORD, který by byl ochotný dělat aranže a nahrávky k mým písním, samozřejmě i s Live vystupováním. Studio mám k dispozici.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 100,
+      "reasons": [
+        "hledá produkci / pomoc se skladbami",
+        "České Budějovice"
+      ]
+    },
     {
       "id": "hudebnibazar:797735",
       "title": "Zkušený kytarista hledá metalovou kapelu",
