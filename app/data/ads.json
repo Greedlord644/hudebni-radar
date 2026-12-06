@@ -1,7 +1,27 @@
 {
-  "updatedAt": "2026-12-06T12:31:51.208504+00:00",
+  "updatedAt": "2026-12-06T12:43:17.762409+00:00",
   "windowDays": 60,
   "singerSeeking": [
+    {
+      "id": "hudebnibazar:756063",
+      "title": "Zpěv",
+      "url": "https://hudebnibazar.cz/zpev/ID756063/",
+      "date": "2026-12-05T21:52:00+01:00",
+      "location": "Praha 9",
+      "author": "Jan.Marek6",
+      "excerpt": "Hledám zpěvačku, která ráda zpívá funk, soul, disco, R'n'B...",
+      "description": "Hledám zpěvačku, která ráda zpívá funk, soul, disco, R'n'B...",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 62,
+      "reasons": [
+        "kapela hledá zpěv",
+        "Praha 9"
+      ]
+    },
     {
       "id": "hudebnibazar:761523",
       "title": "Zpěvačka hledá kapelu :)",
@@ -42,12 +62,12 @@
       ],
       "isPrague": true,
       "source": "Bandmate",
-      "score": 85,
+      "score": 77,
       "reasons": [
-        "zpěv hledá",
+        "zpěvák hledá kapelu",
         "Praha",
-        "alternativní rock",
-        "podrobný inzerát"
+        "Alt-rock",
+        "Elektronika"
       ]
     },
     {
@@ -108,7 +128,7 @@
       "source": "Bandmate",
       "score": 62,
       "reasons": [
-        "zpěv hledá",
+        "zpěvák hledá kapelu",
         "Praha"
       ]
     },
@@ -130,6 +150,26 @@
       "reasons": [
         "zpěv hledá",
         "Kladno"
+      ]
+    },
+    {
+      "id": "bandmate:6854b5ca-0f3c-4921-8b92-914d2c56bc0d",
+      "title": "Hledáme zpěváka/zpěvačku do pop punk / punk rock kapely (Praha a okolí)",
+      "url": "https://bandmate.cz/inzerat/hled-me-zp-v-ka-zp-va-ku-do-pop-punk-punk-rock-kapely-praha-BQ0MZO",
+      "date": "2026-10-26T14:58:28.290761+00:00",
+      "location": "Praha",
+      "author": "Petr",
+      "excerpt": "Hledáme zpěváka/zpěvačku do pop punk / punk rock kapely (Praha a okolí) Ahoj! Jsme parta z Prahy a okolí a hledáme frontmana nebo frontwoman do naší kapely. Hrajeme pop punk / punk rock ve složení 2× kytara, basa, bicí a děláme vlastní tvorbu. Chybí nám už jen hlas, který ji dotáhne do konce. Co nabízíme - vlastní studio a…",
+      "description": "Hledáme zpěváka/zpěvačku do pop punk / punk rock kapely (Praha a okolí) Ahoj! Jsme parta z Prahy a okolí a hledáme frontmana nebo frontwoman do naší kapely. Hrajeme pop punk / punk rock ve složení 2× kytara, basa, bicí a děláme vlastní tvorbu. Chybí nám už jen hlas, který ji dotáhne do konce.\nCo nabízíme\n- vlastní studio a zkušebnu v Klecanech\n- rozpracovaný vlastní materiál, na kterém můžeš tvořit s námi\n- prostor podílet se na melodiích, textech i směru kapely\n- lidskou partu, která to myslí vážně, ale pořád ji to baví\nKoho hledáme\n- někoho, kdo umí zazpívat melodicky a s energií (zkušenost s kapelou výhodou, ne nutností)\n- ideálně z Prahy nebo blízkého okolí, aby se dalo pravidelně zkoušet\n- spolehlivého člověka s chutí hrát i živě\n- bonus: zkušenost s psaním textů nebo melodií\nOzvi se nám a pošli krátkou ukázku zpěvu (video nebo audio), pár vě punk, pop zpěv",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Bandmate",
+      "score": 67,
+      "reasons": [
+        "kapela hledá zpěv",
+        "Praha"
       ]
     },
     {
@@ -194,7 +234,7 @@
       "source": "Bandmate",
       "score": 62,
       "reasons": [
-        "zpěv hledá",
+        "zpěvák hledá kapelu",
         "Praha"
       ]
     }
@@ -289,6 +329,26 @@
         "nu-metal",
         "odkaz na profil / ukázku",
         "Kroměříž"
+      ]
+    },
+    {
+      "id": "hudebnibazar:756063",
+      "title": "Zpěv",
+      "url": "https://hudebnibazar.cz/zpev/ID756063/",
+      "date": "2026-12-05T21:52:00+01:00",
+      "location": "Praha 9",
+      "author": "Jan.Marek6",
+      "excerpt": "Hledám zpěvačku, která ráda zpívá funk, soul, disco, R'n'B...",
+      "description": "Hledám zpěvačku, která ráda zpívá funk, soul, disco, R'n'B...",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 66,
+      "reasons": [
+        "Praha 9",
+        "lokální networking"
       ]
     },
     {
@@ -5944,27 +6004,6 @@
         "emo",
         "elektronika",
         "Hradec Králové"
-      ]
-    },
-    {
-      "id": "hudebnibazar:777996",
-      "title": "Trubka do kapely!",
-      "url": "https://hudebnibazar.cz/trubka-do-kapely/ID777996/",
-      "date": "2026-10-07T14:33:00+02:00",
-      "location": "Praha 7",
-      "author": "David.Kliz",
-      "excerpt": "Čau, do nové kapely hledáme trubku, žánrově soul/funk/pop, viz spotify odkaz níže. V plánu je hrát tvorbu typu Amy Winehouse, Stevie Wonder, Sharon Jones, ale i nějakou modernu, časem možná i autorskou tvorbu, až nacítíme feeling. Věkově jsme spíše mladší (20-35) let. Pokud nevíš co s volným časem a podobná hudba tě baví, dej…",
-      "description": "Čau,\ndo nové kapely hledáme trubku, žánrově soul/funk/pop, viz spotify odkaz níže. V plánu je hrát tvorbu typu Amy Winehouse, Stevie Wonder, Sharon Jones, ale i nějakou modernu, časem možná i autorskou tvorbu, až nacítíme feeling. Věkově jsme spíše mladší (20-35) let. Pokud nevíš co s volným časem a podobná hudba tě baví, dej určitě vědět!",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 81,
-      "reasons": [
-        "Praha 7",
-        "lokální networking",
-        "odkaz na profil / ukázku"
       ]
     },
     {
