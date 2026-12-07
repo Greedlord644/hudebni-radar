@@ -1,7 +1,27 @@
 {
-  "updatedAt": "2026-12-07T10:01:48.560568+00:00",
+  "updatedAt": "2026-12-07T10:11:34.752323+00:00",
   "windowDays": 60,
   "singerSeeking": [
+    {
+      "id": "hudebnibazar:787060",
+      "title": "Hledáme zpěváka (s kytarou)",
+      "url": "https://hudebnibazar.cz/hledame-zpevaka-s-kytarou/ID787060/",
+      "date": "2026-12-07T11:06:00+01:00",
+      "location": "Praha 4",
+      "author": "B.G",
+      "excerpt": "Basa, housle, el. kytara, harp, mandolina čekají na zpěváka do country, folku, blues a dalších stylů, s vlastním kytarovým doprovodem (akustickou kytarou). Stačí nám úroveň dobrá amatérská, podpoříme tě instrumentálně sólově - hlavně že rád zpíváš a bydlíš také v Praze (ideálně P4, P10, P11 a okolí ) a byl bys se svou účastí…",
+      "description": "Basa, housle, el. kytara, harp, mandolina čekají na zpěváka do country, folku, blues a dalších stylů, s vlastním kytarovým doprovodem (akustickou kytarou). Stačí nám úroveň dobrá amatérská, podpoříme tě instrumentálně sólově - hlavně že rád zpíváš a bydlíš také v Praze (ideálně P4, P10, P11 a okolí ) a byl bys se svou účastí většinou časově v pohodě (podle potřeby cca 2x až 4x měsíčně). Jde především o vlastní zábavu, nezkouší se - není třeba, máme něco už za sebou, jsme starší ročníky ... Praha",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 62,
+      "reasons": [
+        "kapela hledá zpěv",
+        "Praha 4"
+      ]
+    },
     {
       "id": "hudebnibazar:797788",
       "title": "Hledáme zpěv do,, indie psychadelic projektu",
@@ -282,6 +302,27 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:787060",
+      "title": "Hledáme zpěváka (s kytarou)",
+      "url": "https://hudebnibazar.cz/hledame-zpevaka-s-kytarou/ID787060/",
+      "date": "2026-12-07T11:06:00+01:00",
+      "location": "Praha 4",
+      "author": "B.G",
+      "excerpt": "Basa, housle, el. kytara, harp, mandolina čekají na zpěváka do country, folku, blues a dalších stylů, s vlastním kytarovým doprovodem (akustickou kytarou). Stačí nám úroveň dobrá amatérská, podpoříme tě instrumentálně sólově - hlavně že rád zpíváš a bydlíš také v Praze (ideálně P4, P10, P11 a okolí ) a byl bys se svou účastí…",
+      "description": "Basa, housle, el. kytara, harp, mandolina čekají na zpěváka do country, folku, blues a dalších stylů, s vlastním kytarovým doprovodem (akustickou kytarou). Stačí nám úroveň dobrá amatérská, podpoříme tě instrumentálně sólově - hlavně že rád zpíváš a bydlíš také v Praze (ideálně P4, P10, P11 a okolí ) a byl bys se svou účastí většinou časově v pohodě (podle potřeby cca 2x až 4x měsíčně). Jde především o vlastní zábavu, nezkouší se - není třeba, máme něco už za sebou, jsme starší ročníky ... Praha",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 71,
+      "reasons": [
+        "Praha 4",
+        "lokální networking",
+        "podrobný inzerát"
+      ]
+    },
     {
       "id": "hudebnibazar:797856",
       "title": "PRIMADONNAS - Hledáme bubeníka",
