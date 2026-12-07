@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:51:40.854790+00:00",
+  "updatedAt": "2026-12-07T11:02:09.897546+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -303,6 +303,28 @@
   ],
   "interesting": [
     {
+      "id": "hudebnibazar:796019",
+      "title": "Hledáme klávesy z UH",
+      "url": "https://hudebnibazar.cz/hledame-klavesy-z-uh/ID796019/",
+      "date": "2026-12-07T11:51:00+01:00",
+      "location": "Uherské Hradiště",
+      "author": "Risa.Kisa",
+      "excerpt": "a okolí, jsme kapela RENNY s okolí Uherského hradiště i zkušebna je v okolí nyní děláme rekonstrukci kapely hrajeme modern rock s atraktivním ženským zpěvem. Složení kytara, basa , buben, \"klávesy\" a zpěvačka. Skladby jako podklady děláme na PC. Nejsou složité, jsou melodické a líbivé. Na vlastní uši lze slyšet na živé zkoušce…",
+      "description": "a okolí, jsme kapela RENNY s okolí Uherského hradiště i zkušebna je v okolí nyní děláme rekonstrukci kapely hrajeme modern rock s atraktivním ženským zpěvem. Složení kytara, basa , buben, \"klávesy\" a zpěvačka. Skladby jako podklady děláme na PC. Nejsou složité, jsou melodické a líbivé. Na vlastní uši lze slyšet na živé zkoušce ve čtvrtek. Nesháníme virtuosa. Na věku nezáleží. Přijdi se podívat, poslechnout a zkusit to, jsme v pohodě.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Modern rock"
+      ],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 62,
+      "reasons": [
+        "modern rock",
+        "Uherské Hradiště"
+      ]
+    },
+    {
       "id": "hudebnibazar:787060",
       "title": "Hledáme zpěváka (s kytarou)",
       "url": "https://hudebnibazar.cz/hledame-zpevaka-s-kytarou/ID787060/",
@@ -321,6 +343,26 @@
         "Praha 4",
         "lokální networking",
         "podrobný inzerát"
+      ]
+    },
+    {
+      "id": "bandmate:eece5684-7cb9-4ae5-a4da-97068add8154",
+      "title": "Jak se začít živit hudbou?",
+      "url": "https://bandmate.cz/inzerat/jak-se-za-t-ivit-hudbou-F15xNE",
+      "date": "2026-12-07T10:56:13.631144+00:00",
+      "location": "Blansko",
+      "author": "Honza",
+      "excerpt": "Jak se začít živit hudbou? Čau, nevím jestli to sem patří, ale chtěl bych poprosit o pomoc. Jsem Honza je mi 23 let a 18 let hraji pravidelně na klavír. Mám vystudované 2 absolventské cykly. Chtěl bych se začít živit klavírem, asi 90% písniček co umím jsem se naučil podle sluchu, případně akordů a někdy i nějak doupravil. Hraji…",
+      "description": "Jak se začít živit hudbou? Čau, nevím jestli to sem patří, ale chtěl bych poprosit o pomoc.\nJsem Honza je mi 23 let a 18 let hraji pravidelně na klavír. Mám vystudované 2 absolventské cykly. Chtěl bych se začít živit klavírem, asi 90% písniček co umím jsem se naučil podle sluchu, případně akordů a někdy i nějak doupravil. Hraji převážně pop/rock, občas i táboračky nebo písně z filmů/pohádek. Pro začátek bych chtěl začít online učit na klavír písničky na přání.\nChtěl bych poprosit, jestli tu není někdo, kdo se začal živit hudbou a neměl by pro mě nějaké rady pro začátek.\nDěkuji pop, rock klávesy",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Bandmate",
+      "score": 66,
+      "reasons": [
+        "podrobný inzerát",
+        "Blansko"
       ]
     },
     {
