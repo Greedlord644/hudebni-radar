@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T14:41:43.801738+00:00",
+  "updatedAt": "2026-12-07T14:51:38.429575+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -302,6 +302,29 @@
     }
   ],
   "interesting": [
+    {
+      "id": "bandmate:d4ea42f1-d6d7-433b-86f0-44bb96a05b59",
+      "title": "Hledam bubenika, kytaristu, zpev",
+      "url": "https://bandmate.cz/inzerat/hledam-bubenika-kytaristu-zpev-z3mk3S",
+      "date": "2026-12-07T14:50:39.501648+00:00",
+      "location": "Praha",
+      "author": "terez",
+      "excerpt": "Hledam bubenika, kytaristu, zpev Zakladam side project, idealne v zanru metalu, rocku, obcas i nejake ceske veci - kabat, fixa, wanastovky je ale tezke se nekam pridat nebo neco najit, chci najit nekoho kdo se chce rozvijet a zkouset a nevadi mu zacinajici kapela idealne z prahy, vek 18-25 prosim idealne na ig: t4rezz metal…",
+      "description": "Hledam bubenika, kytaristu, zpev Zakladam side project, idealne v zanru metalu, rocku, obcas i nejake ceske veci - kabat, fixa, wanastovky\nje ale tezke se nekam pridat nebo neco najit, chci najit nekoho kdo se chce rozvijet a zkouset a nevadi mu zacinajici kapela\nidealne z prahy, vek 18-25\nprosim idealne na ig: t4rezz metal bicí,zpěv,kytara",
+      "externalLinks": [
+        "https://instagram.com/t4rezz"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Bandmate",
+      "score": 78,
+      "reasons": [
+        "Praha",
+        "lokální networking",
+        "odkaz na profil / ukázku"
+      ]
+    },
     {
       "id": "hudebnibazar:783227",
       "title": "HLEDÁM AUTORSKÝ BAND",
