@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:53:42.713927+00:00",
+  "updatedAt": "2026-12-07T20:02:01.524768+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -302,6 +302,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:765482",
+      "title": "Bubeník - Rhythm&Blues/Rock&Roll - Praha/Sedlčany",
+      "url": "https://hudebnibazar.cz/bubenik-rhythm-blues-rock-roll-praha-sedlcany/ID765482/",
+      "date": "2026-12-07T20:57:00+01:00",
+      "location": "Rakovník",
+      "author": "Jiri.Hamouz",
+      "excerpt": "Sháním bubeníka, nejlépe z okolí Prahy až Sedlčan, pro založení kapely. Myšlenka je hrát směsici blues a rock&rollu s agresivnějším zvukem alá Nick Curran. Bližší podrobnosti po zprávách.",
+      "description": "Sháním bubeníka, nejlépe z okolí Prahy až Sedlčan, pro založení kapely. Myšlenka je hrát směsici blues a rock&rollu s agresivnějším zvukem alá Nick Curran. Bližší podrobnosti po zprávách.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 66,
+      "reasons": [
+        "Rakovník",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:797981",
       "title": "Kapela MLOCK hledá zpěváka",
