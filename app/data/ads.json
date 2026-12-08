@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:21:39.614893+00:00",
+  "updatedAt": "2026-12-08T11:31:51.170284+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -302,6 +302,29 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:788736",
+      "title": "NOVĚ VZNIKAJÍCÍ KAPELA HLEDÁ KYTARU",
+      "url": "https://hudebnibazar.cz/nove-vznikajici-kapela-hleda-kytaru/ID788736/",
+      "date": "2026-12-08T12:21:00+01:00",
+      "location": "Praha 4",
+      "author": "Martin.Nemec4",
+      "excerpt": "Nově vzniklá skupina vyzrálých muzikantů, kteří po delší době oprašují své nádobíčko, hledá do svých řad kouzelníka s elektrickou kytarou. Hrajeme spíše pomalejší alternativní rock ve folkovém pojetí. Různorodá dynamika, melancholické melodie a české texty. Pomalu, rychle, potichu, nahlas. Praha, 35-55let zkoušky v Praze na…",
+      "description": "Nově vzniklá skupina vyzrálých muzikantů, kteří po delší době oprašují své nádobíčko, hledá do svých řad kouzelníka s elektrickou kytarou. Hrajeme spíše pomalejší alternativní rock ve folkovém pojetí. Různorodá dynamika, melancholické melodie a české texty. Pomalu, rychle, potichu, nahlas.\nPraha, 35-55let\nzkoušky v Praze na Kačerově\nNAŠE TVORBA VYCHÁZÍ Z DEMO NAHRÁVEK VIZ ODKAZ NÍŽE",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Alt-rock",
+        "Emo"
+      ],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 94,
+      "reasons": [
+        "alternativní rock",
+        "Praha 4"
+      ]
+    },
     {
       "id": "hudebnibazar:777985",
       "title": "Kapela ( heavy - thrash ) Vypadni! hledá zpěváka",
@@ -2110,28 +2133,6 @@
         "odkaz na profil / ukázku",
         "vlastní tvorba",
         "Hradec Králové"
-      ]
-    },
-    {
-      "id": "hudebnibazar:788736",
-      "title": "NOVĚ VZNIKAJÍCÍ KAPELA HLEDÁ KYTARU",
-      "url": "https://hudebnibazar.cz/nove-vznikajici-kapela-hleda-kytaru/ID788736/",
-      "date": "2026-11-30T08:28:00+01:00",
-      "location": "Praha 4",
-      "author": "Martin.Nemec4",
-      "excerpt": "Nově vzniklá skupina vyzrálých muzikantů, kteří po delší době oprašují své nádobíčko, hledá do svých řad amatérského kouzelníka s elektrickou kytarou. Hrajeme folkový základ s rockovou duší. Různorodá dynamika, melancholické melodie a české texty. Praha, 35-55let NAŠE TVORBA VYCHÁZÍ Z DEMO NAHRÁVEK VIZ ODKAZ NÍŽE",
-      "description": "Nově vzniklá skupina vyzrálých muzikantů, kteří po delší době oprašují své nádobíčko, hledá do svých řad amatérského kouzelníka s elektrickou kytarou. Hrajeme folkový základ s rockovou duší. Různorodá dynamika, melancholické melodie a české texty.\nPraha, 35-55let\nNAŠE TVORBA VYCHÁZÍ Z DEMO NAHRÁVEK VIZ ODKAZ NÍŽE",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [
-        "Emo"
-      ],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 63,
-      "reasons": [
-        "emo",
-        "Praha 4"
       ]
     },
     {
@@ -6435,27 +6436,6 @@
       "reasons": [
         "Praha",
         "lokální networking"
-      ]
-    },
-    {
-      "id": "hudebnibazar:786668",
-      "title": "Kapela hledá zpěváka, zpěvačku",
-      "url": "https://hudebnibazar.cz/kapela-hleda-zpevaka-zpevacku/ID786668/",
-      "date": "2026-10-09T13:30:00+02:00",
-      "location": "Příbram",
-      "author": "Martin.Lupac",
-      "excerpt": "Ahoj, hledáme zpěváka nebo zpěvačku pro naši nově vzniklou kapelu.Hrajeme rock-metal-vlastní tvorba.Nejsme začátečníci, už máme nějaké to hraní za sebou a ještě se nám nechce přestat hrát.Pokud by ses chtěl, chtěla podílet na vzniku songů od začátku a nevadilo by ti že jsme všichni už 50+? budeme rádi, když dáš naší kapele tvář…",
-      "description": "Ahoj, hledáme zpěváka nebo zpěvačku pro naši nově vzniklou kapelu.Hrajeme rock-metal-vlastní tvorba.Nejsme začátečníci, už máme nějaké to hraní za sebou a ještě se nám nechce přestat hrát.Pokud by ses chtěl, chtěla podílet na vzniku songů od začátku a nevadilo by ti že jsme všichni už 50+? budeme rádi, když dáš naší kapele tvář i hlas.Jsme ze Sedlčan, zkušebnu máme.\nTak neváhej a ozvi se.",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 66,
-      "reasons": [
-        "podrobný inzerát",
-        "jasný projekt / zkušenosti",
-        "Příbram"
       ]
     }
   ]
