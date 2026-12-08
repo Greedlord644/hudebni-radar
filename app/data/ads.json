@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:31:50.423629+00:00",
+  "updatedAt": "2026-12-08T21:41:31.779250+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -278,26 +278,6 @@
         "Praha-východ",
         "grunge",
         "podrobný inzerát"
-      ]
-    },
-    {
-      "id": "bandmate:55acdccf-975e-4198-a5d7-3aef2d1e236b",
-      "title": "Zpěvačka hledá kapelu",
-      "url": "https://bandmate.cz/inzerat/zp-va-ka-hled-kapelu-XsfujH",
-      "date": "2026-10-09T21:33:06.768879+00:00",
-      "location": "Praha",
-      "author": "Tereza",
-      "excerpt": "Zpěvačka hledá kapelu Ahoj! je mi 20 let a hledám nějakou fajnovou kapelu kde jsou členi ve věkové kategorii max 30 let😄, kde hledají zpěvačku. Věnuju se převážně popu, ale kromě metalu a dechovky zvládnu zazpívat jakýkoliv žánr 😅 Nejlépe se mi zpívá česky. pop, jazz, folk, blues zpěv",
-      "description": "Zpěvačka hledá kapelu Ahoj!\nje mi 20 let a hledám nějakou fajnovou kapelu kde jsou členi ve věkové kategorii max 30 let😄, kde hledají zpěvačku. Věnuju se převážně popu, ale kromě metalu a dechovky zvládnu zazpívat jakýkoliv žánr 😅 Nejlépe se mi zpívá česky. pop, jazz, folk, blues zpěv",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Bandmate",
-      "score": 62,
-      "reasons": [
-        "zpěvák hledá kapelu",
-        "Praha"
       ]
     }
   ],
@@ -6439,26 +6419,6 @@
         "jasný projekt / zkušenosti",
         "odkaz na profil / ukázku",
         "Vsetín"
-      ]
-    },
-    {
-      "id": "bandmate:55acdccf-975e-4198-a5d7-3aef2d1e236b",
-      "title": "Zpěvačka hledá kapelu",
-      "url": "https://bandmate.cz/inzerat/zp-va-ka-hled-kapelu-XsfujH",
-      "date": "2026-10-09T21:33:06.768879+00:00",
-      "location": "Praha",
-      "author": "Tereza",
-      "excerpt": "Zpěvačka hledá kapelu Ahoj! je mi 20 let a hledám nějakou fajnovou kapelu kde jsou členi ve věkové kategorii max 30 let😄, kde hledají zpěvačku. Věnuju se převážně popu, ale kromě metalu a dechovky zvládnu zazpívat jakýkoliv žánr 😅 Nejlépe se mi zpívá česky. pop, jazz, folk, blues zpěv",
-      "description": "Zpěvačka hledá kapelu Ahoj!\nje mi 20 let a hledám nějakou fajnovou kapelu kde jsou členi ve věkové kategorii max 30 let😄, kde hledají zpěvačku. Věnuju se převážně popu, ale kromě metalu a dechovky zvládnu zazpívat jakýkoliv žánr 😅 Nejlépe se mi zpívá česky. pop, jazz, folk, blues zpěv",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Bandmate",
-      "score": 66,
-      "reasons": [
-        "Praha",
-        "lokální networking"
       ]
     }
   ]
