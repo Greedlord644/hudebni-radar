@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:21:43.423635+00:00",
+  "updatedAt": "2026-12-08T01:31:50.855475+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -302,6 +302,29 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:798070",
+      "title": "Hledáme zpěv, alternativní něco",
+      "url": "https://hudebnibazar.cz/hledame-zpev-alternativni-neco/ID798070/",
+      "date": "2026-12-08T02:28:00+01:00",
+      "location": "Praha 10",
+      "author": "Josef.Lipcak",
+      "excerpt": "https://on.soundcloud.com/hZozfqHxGpR618D4Qn Ahoj, hledáme zpěv do kapely, vlastní zkušebna na Žižkově. Věk náš 30-40, tvůj 10-100. Kdyžtak pište na , nebo sem, nevolejte pls (sms ok).",
+      "description": "https://on.soundcloud.com/hZozfqHxGpR618D4Qn\nAhoj, hledáme zpěv do kapely, vlastní zkušebna na Žižkově. Věk náš 30-40, tvůj 10-100. Kdyžtak pište na , nebo sem, nevolejte pls (sms ok).",
+      "externalLinks": [
+        "https://on.soundcloud.com/hZozfqHxGpR618D4Qn"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 81,
+      "reasons": [
+        "Praha 10",
+        "lokální networking",
+        "odkaz na profil / ukázku"
+      ]
+    },
     {
       "id": "hudebnibazar:798068",
       "title": "Zakládání kapely",
