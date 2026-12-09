@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T08:02:10.068125+00:00",
+  "updatedAt": "2026-12-09T08:11:39.995357+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -282,6 +282,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:791100",
+      "title": "Do country party nabízím el. kytaru",
+      "url": "https://hudebnibazar.cz/do-country-party-nabizim-el-kytaru/ID791100/",
+      "date": "2026-12-09T09:04:00+01:00",
+      "location": "Praha 4",
+      "author": "B.G",
+      "excerpt": "Doplním partu starších muzikantů, kteří hrají především country music, ale i folk, blues, případně melodický rock a další ... Rád si zahraju sólově el. kytaru (nebo případně steelku) ... Ideálně mi jde o hru s pohodovými a již vyhranými hráči staršího věku, kteří neztrácí čas zkouškami a o to častěji hrají, třeba jen pro sebe…",
+      "description": "Doplním partu starších muzikantů, kteří hrají především country music, ale i folk, blues, případně melodický rock a další ... Rád si zahraju sólově el. kytaru (nebo případně steelku) ... Ideálně mi jde o hru s pohodovými a již vyhranými hráči staršího věku, kteří neztrácí čas zkouškami a o to častěji hrají, třeba jen pro sebe ......\nPraha ( i její bližší okolí s dobrým parkováním pro auto)",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 66,
+      "reasons": [
+        "Praha 4",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:798157",
       "title": "Jam / Kapela (Kyjovsko) modern metal",
