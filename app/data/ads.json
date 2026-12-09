@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T13:11:40.335848+00:00",
+  "updatedAt": "2026-12-09T13:21:39.373772+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -282,6 +282,31 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:754140",
+      "title": "Hledáme kytaristu do kapely",
+      "url": "https://hudebnibazar.cz/hledame-kytaristu-do-kapely/ID754140/",
+      "date": "2026-12-09T14:14:00+01:00",
+      "location": "Praha 9",
+      "author": "Nela.Sobotkova",
+      "excerpt": "Hledáme lead kytaristu do kapely. Hrajeme pop punk/alt rock. Jsme z Prahy, věk kolem 18 let. Tvoříme vlastní hudbu, náš instagram: @theunsilenced.official. Napiš!",
+      "description": "Hledáme lead kytaristu do kapely. Hrajeme pop punk/alt rock. Jsme z Prahy, věk kolem 18 let. Tvoříme vlastní hudbu, náš instagram: @theunsilenced.official.\nNapiš!",
+      "externalLinks": [
+        "https://instagram.com/theunsilenced.official"
+      ],
+      "influences": [],
+      "genres": [
+        "Alt-rock"
+      ],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 100,
+      "reasons": [
+        "alt rock",
+        "odkaz na profil / ukázku",
+        "Praha 9"
+      ]
+    },
     {
       "id": "hudebnibazar:770622",
       "title": "HLEDÁM AUTORSKÝ BAND",
