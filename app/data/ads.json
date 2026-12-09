@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:41:23.778495+00:00",
+  "updatedAt": "2026-12-09T11:51:46.943117+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -439,8 +439,8 @@
     },
     {
       "id": "hudebnibazar:798070",
-      "title": "Hledáme zpěv, alternativní něco",
-      "url": "https://hudebnibazar.cz/hledame-zpev-alternativni-neco/ID798070/",
+      "title": "Hledáme zpěv, alternativní rock",
+      "url": "https://hudebnibazar.cz/hledame-zpev-alternativni-rock/ID798070/",
       "date": "2026-12-08T02:28:00+01:00",
       "location": "Praha 10",
       "author": "Josef.Lipcak",
@@ -450,14 +450,16 @@
         "https://on.soundcloud.com/hZozfqHxGpR618D4Qn"
       ],
       "influences": [],
-      "genres": [],
+      "genres": [
+        "Alt-rock"
+      ],
       "isPrague": true,
       "source": "Hudební bazar",
-      "score": 81,
+      "score": 100,
       "reasons": [
-        "Praha 10",
-        "lokální networking",
-        "odkaz na profil / ukázku"
+        "alternativní rock",
+        "odkaz na profil / ukázku",
+        "Praha 10"
       ]
     },
     {
