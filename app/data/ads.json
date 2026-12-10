@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T12:41:36.705697+00:00",
+  "updatedAt": "2026-12-10T12:51:28.874827+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -282,6 +282,27 @@
     }
   ],
   "interesting": [
+    {
+      "id": "bandmate:c0c84177-7c49-4e22-a9ba-4391b635c508",
+      "title": "Klasický kytarista hledá spoluhráče/spoluhráčku ke cvičení duetů",
+      "url": "https://bandmate.cz/inzerat/klasick-kytarista-hled-spoluhr-e-spoluhr-ku-ke-cvi-en-duet-aWlWIf",
+      "date": "2026-12-10T12:46:45.156832+00:00",
+      "location": "Brno",
+      "author": "michal",
+      "excerpt": "Klasický kytarista hledá spoluhráče/spoluhráčku ke cvičení duetů Hledám středně pokročilého hráče/hráčku na klasickou kytaru pro společné cvičení duetů, příp. prostě jen k občasným vzájemným konzultacím pro inspiraci atd. Na konkrétním žánru mi nesejde, v rámci běžného repertoáru klasické kytary - cca renesance až 1. polovina…",
+      "description": "Klasický kytarista hledá spoluhráče/spoluhráčku ke cvičení duetů Hledám středně pokročilého hráče/hráčku na klasickou kytaru pro společné cvičení duetů, příp. prostě jen k občasným vzájemným konzultacím pro inspiraci atd. Na konkrétním žánru mi nesejde, v rámci běžného repertoáru klasické kytary - cca renesance až 1. polovina 20. stol.\nJe mi 41 let, mám formální základy z dětství, ovládám teorii a noty. Po letech (nevalného) hraní na elektriku a dalších letech pauzy jsem se nedávno vrátil ke klasice. Cvičím doma po večerech, nemám ambice veřejně vystupovat nebo nahrávat (ale třeba někdy ve vzdálené budoucnosti, kdo ví ... ?). Nehledám učitele ani žáka - prostě jen člověka, se kterým bych mohl sdílet svůj koníček. klasika kytara",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Bandmate",
+      "score": 72,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "Brno"
+      ]
+    },
     {
       "id": "hudebnibazar:769759",
       "title": "Hledám pohodové rockery...",
