@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:11:19.539213+00:00",
+  "updatedAt": "2026-12-10T07:22:17.084059+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -282,6 +282,27 @@
     }
   ],
   "interesting": [
+    {
+      "id": "bandmate:0c7dfca9-668f-4d03-9085-058fc60bec05",
+      "title": "Hledáme dva zpěváky do barbershopového kvartetu!",
+      "url": "https://bandmate.cz/inzerat/hled-me-dva-zp-v-ky-do-barbershopov-ho-kvartetu-fWnwQG",
+      "date": "2026-12-10T07:13:54.467562+00:00",
+      "location": "Velké Meziříčí",
+      "author": "Martin Pospetz Pospíšil",
+      "excerpt": "Hledáme dva zpěváky do barbershopového kvartetu! Hezký den všem zpěvákům! Pro nově vznikající velkomeziříčský barbershopový kvartet hledáme dva talentované kolegy s přirozeným projevem, dobrým hudebním sluchem a citem pro vícehlasý a cappella zpěv. Předchozí zkušenosti se zpěvem (sbor, a cappella) vítány, schopnost číst noty…",
+      "description": "Hledáme dva zpěváky do barbershopového kvartetu! Hezký den všem zpěvákům!\nPro nově vznikající velkomeziříčský barbershopový kvartet hledáme dva talentované kolegy s přirozeným projevem, dobrým hudebním sluchem a citem pro vícehlasý a cappella zpěv.\nPředchozí zkušenosti se zpěvem (sbor, a cappella) vítány, schopnost číst noty velkou výhodou. Nadstandardní „výbavou“ je pak smysl pro humor a schopnost bavit publikum i mluveným slovem.\nHlasové rozsahy: baryton–tenor / tenor–kontratenor (schopnost zpívat falzetem).\nZkoušky: pravidelně jednou týdně po vzájemné domluvě.\nKoncerty: po domluvě – ale čím více, tím lépe!\nPokud rádi a dobře zpíváte, hledáte prostor pro vlastní seberealizaci v originálním hudebním projektu a láká vás společně tvořit vtipnou a neotřelou show a předávat tak pozitivní energii publiku, ozvěte se! zpěv",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Bandmate",
+      "score": 72,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "Velké Meziříčí"
+      ]
+    },
     {
       "id": "hudebnibazar:790284",
       "title": "Hledáme bubeníka a baskytaristu!",
