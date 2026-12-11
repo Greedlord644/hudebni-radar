@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T14:42:16.460198+00:00",
+  "updatedAt": "2026-12-11T14:51:33.975936+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -324,6 +324,39 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:794691",
+      "title": "Hledáme Zpěváka/Zpěvačku do Modern Metal Kapely",
+      "url": "https://hudebnibazar.cz/hledame-zpevaka-zpevacku-do-modern-metal-kapely/ID794691/",
+      "date": "2026-12-11T15:43:00+01:00",
+      "location": "Ostrava",
+      "author": "Vitek.Krizek",
+      "excerpt": "Zdravím Kytarista (17) a bubeník (16) hledají zpěváka/zpěvačku do modern metalové kapely ve stylu: The Plot In You, Spiritbox, Bad Omens, A Day to Remember a Bring Me The Horizon. Hledáme někoho, kdo by zvládl čistý zpěv. Zpěv a texty bychom chtěli v angličtině. Věk okolo 14-21 let. Zkušebnu máme v Ostravě. Pokud bys měl/a…",
+      "description": "Zdravím\nKytarista (17) a bubeník (16) hledají zpěváka/zpěvačku do modern metalové kapely ve stylu: The Plot In You, Spiritbox, Bad Omens, A Day to Remember a Bring Me The Horizon.\nHledáme někoho, kdo by zvládl čistý zpěv.\nZpěv a texty bychom chtěli v angličtině.\nVěk okolo 14-21 let.\nZkušebnu máme v Ostravě.\nPokud bys měl/a zájem tak klidně napiš, nejlépe na Instagram\n@vitothecross nebo @damianstross\nNíže je odkaz na naší nahrávku:\nhttps://drive.google.com/file/d/1NurvJXZZgWt5Y3n_CCzHwQCZV9cu0Atx/view?usp=sharing",
+      "externalLinks": [
+        "https://drive.google.com/file/d/1NurvJXZZgWt5Y3n_CCzHwQCZV9cu0Atx/view?usp=sharing",
+        "https://instagram.com/vitothecross",
+        "https://instagram.com/damianstross"
+      ],
+      "influences": [
+        "Bring Me The Horizon",
+        "Bad Omens",
+        "Spiritbox",
+        "The Plot In You"
+      ],
+      "genres": [
+        "Modern metal"
+      ],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 100,
+      "reasons": [
+        "Bring Me The Horizon",
+        "Bad Omens",
+        "odkaz na profil / ukázku",
+        "Ostrava"
+      ]
+    },
     {
       "id": "hudebnibazar:785363",
       "title": "Melodic deathmetalová kapela z Prahy hledá bubeníka",
@@ -1615,39 +1648,6 @@
       "reasons": [
         "emo",
         "Praha 10"
-      ]
-    },
-    {
-      "id": "hudebnibazar:794691",
-      "title": "Hledáme Zpěváka/Zpěvačku do Modern Metal Kapely",
-      "url": "https://hudebnibazar.cz/hledame-zpevaka-zpevacku-do-modern-metal-kapely/ID794691/",
-      "date": "2026-12-05T19:26:00+01:00",
-      "location": "Ostrava",
-      "author": "Vitek.Krizek",
-      "excerpt": "Zdravím Kytarista (17) a bubeník (16) hledají zpěváka/zpěvačku do modern metalové kapely ve stylu: The Plot In You, Spiritbox, Bad Omens, A Day to Remember a Bring Me The Horizon. Hledáme někoho, kdo by zvládl čistý zpěv. Zpěv a texty bychom chtěli v angličtině. Věk okolo 14-21 let. Zkušebnu máme v Ostravě. Pokud bys měl/a…",
-      "description": "Zdravím\nKytarista (17) a bubeník (16) hledají zpěváka/zpěvačku do modern metalové kapely ve stylu: The Plot In You, Spiritbox, Bad Omens, A Day to Remember a Bring Me The Horizon.\nHledáme někoho, kdo by zvládl čistý zpěv.\nZpěv a texty bychom chtěli v angličtině.\nVěk okolo 14-21 let.\nZkušebnu máme v Ostravě.\nPokud bys měl/a zájem tak klidně napiš, nejlépe na Instagram\n@vitothecross nebo @damianstross\nNíže je odkaz na naší nahrávku:\nhttps://drive.google.com/file/d/1NurvJXZZgWt5Y3n_CCzHwQCZV9cu0Atx/view?usp=sharing",
-      "externalLinks": [
-        "https://drive.google.com/file/d/1NurvJXZZgWt5Y3n_CCzHwQCZV9cu0Atx/view?usp=sharing",
-        "https://instagram.com/vitothecross",
-        "https://instagram.com/damianstross"
-      ],
-      "influences": [
-        "Bring Me The Horizon",
-        "Bad Omens",
-        "Spiritbox",
-        "The Plot In You"
-      ],
-      "genres": [
-        "Modern metal"
-      ],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 100,
-      "reasons": [
-        "Bring Me The Horizon",
-        "Bad Omens",
-        "odkaz na profil / ukázku",
-        "Ostrava"
       ]
     },
     {
