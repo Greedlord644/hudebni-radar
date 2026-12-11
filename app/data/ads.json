@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:51:33.376789+00:00",
+  "updatedAt": "2026-12-11T08:02:04.210434+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -22,6 +22,26 @@
       "reasons": [
         "kapela hledá zpěv",
         "Praha 1"
+      ]
+    },
+    {
+      "id": "bandmate:4669c24b-9561-4a71-8745-cd6e7075fd76",
+      "title": "Hledáme zpěvačku - Praha",
+      "url": "https://bandmate.cz/inzerat/hled-me-zp-va-ku-praha-wphe0s",
+      "date": "2026-12-11T07:59:36.084331+00:00",
+      "location": "Praha",
+      "author": "Kukí",
+      "excerpt": "Hledáme zpěvačku - Praha Zakládáme novou kapelu ve složení kytara, basa, bicí. Inspirujeme se kapelou Blood Command. Taková energická směs punku, hardcoru a popu. Máme vlastní zkušebnu v Praze a každý pár let hraní v různých kapelách. Hledáme zpěvačku, která zvládne čistý zpěv, ideálně i scream. Důležitá je pro nás energie,…",
+      "description": "Hledáme zpěvačku - Praha Zakládáme novou kapelu ve složení kytara, basa, bicí. Inspirujeme se kapelou Blood Command. Taková energická směs punku, hardcoru a popu.\nMáme vlastní zkušebnu v Praze a každý pár let hraní v různých kapelách. Hledáme zpěvačku, která zvládne čistý zpěv, ideálně i scream. Důležitá je pro nás energie, osobnost a chuť aktivně tvořit vlastní věci.\nPokud tě to zaujalo, ozvi se. Rádi o sobě řekneme víc. punk, hardcore, pop zpěv",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Bandmate",
+      "score": 62,
+      "reasons": [
+        "kapela hledá zpěv",
+        "Praha"
       ]
     },
     {
@@ -346,6 +366,27 @@
       "reasons": [
         "Praha 9",
         "lokální networking"
+      ]
+    },
+    {
+      "id": "bandmate:4669c24b-9561-4a71-8745-cd6e7075fd76",
+      "title": "Hledáme zpěvačku - Praha",
+      "url": "https://bandmate.cz/inzerat/hled-me-zp-va-ku-praha-wphe0s",
+      "date": "2026-12-11T07:59:36.084331+00:00",
+      "location": "Praha",
+      "author": "Kukí",
+      "excerpt": "Hledáme zpěvačku - Praha Zakládáme novou kapelu ve složení kytara, basa, bicí. Inspirujeme se kapelou Blood Command. Taková energická směs punku, hardcoru a popu. Máme vlastní zkušebnu v Praze a každý pár let hraní v různých kapelách. Hledáme zpěvačku, která zvládne čistý zpěv, ideálně i scream. Důležitá je pro nás energie,…",
+      "description": "Hledáme zpěvačku - Praha Zakládáme novou kapelu ve složení kytara, basa, bicí. Inspirujeme se kapelou Blood Command. Taková energická směs punku, hardcoru a popu.\nMáme vlastní zkušebnu v Praze a každý pár let hraní v různých kapelách. Hledáme zpěvačku, která zvládne čistý zpěv, ideálně i scream. Důležitá je pro nás energie, osobnost a chuť aktivně tvořit vlastní věci.\nPokud tě to zaujalo, ozvi se. Rádi o sobě řekneme víc. punk, hardcore, pop zpěv",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Bandmate",
+      "score": 74,
+      "reasons": [
+        "Praha",
+        "lokální networking",
+        "podrobný inzerát"
       ]
     },
     {
