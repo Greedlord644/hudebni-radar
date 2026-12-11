@@ -1,7 +1,27 @@
 {
-  "updatedAt": "2026-12-11T17:02:01.524517+00:00",
+  "updatedAt": "2026-12-11T17:11:35.122646+00:00",
   "windowDays": 60,
   "singerSeeking": [
+    {
+      "id": "hudebnibazar:756063",
+      "title": "Zpěv",
+      "url": "https://hudebnibazar.cz/zpev/ID756063/",
+      "date": "2026-12-11T18:05:00+01:00",
+      "location": "Praha 9",
+      "author": "Jan.Marek6",
+      "excerpt": "Hledám zpěvačku, která ráda zpívá funk, soul, disco, R'n'B...",
+      "description": "Hledám zpěvačku, která ráda zpívá funk, soul, disco, R'n'B...",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 62,
+      "reasons": [
+        "kapela hledá zpěv",
+        "Praha 9"
+      ]
+    },
     {
       "id": "hudebnibazar:774411",
       "title": "Hledáme zpěvačku - Praha - HC/punk/pop",
@@ -104,26 +124,6 @@
       "reasons": [
         "kapela hledá zpěv",
         "Praha 2"
-      ]
-    },
-    {
-      "id": "hudebnibazar:756063",
-      "title": "Zpěv",
-      "url": "https://hudebnibazar.cz/zpev/ID756063/",
-      "date": "2026-12-05T21:52:00+01:00",
-      "location": "Praha 9",
-      "author": "Jan.Marek6",
-      "excerpt": "Hledám zpěvačku, která ráda zpívá funk, soul, disco, R'n'B...",
-      "description": "Hledám zpěvačku, která ráda zpívá funk, soul, disco, R'n'B...",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 62,
-      "reasons": [
-        "kapela hledá zpěv",
-        "Praha 9"
       ]
     },
     {
@@ -324,6 +324,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:756063",
+      "title": "Zpěv",
+      "url": "https://hudebnibazar.cz/zpev/ID756063/",
+      "date": "2026-12-11T18:05:00+01:00",
+      "location": "Praha 9",
+      "author": "Jan.Marek6",
+      "excerpt": "Hledám zpěvačku, která ráda zpívá funk, soul, disco, R'n'B...",
+      "description": "Hledám zpěvačku, která ráda zpívá funk, soul, disco, R'n'B...",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 66,
+      "reasons": [
+        "Praha 9",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:794691",
       "title": "Hledáme Zpěváka/Zpěvačku do Modern Metal Kapely",
@@ -1555,26 +1575,6 @@
         "jasný projekt / zkušenosti",
         "odkaz na profil / ukázku",
         "Uherské Hradiště"
-      ]
-    },
-    {
-      "id": "hudebnibazar:756063",
-      "title": "Zpěv",
-      "url": "https://hudebnibazar.cz/zpev/ID756063/",
-      "date": "2026-12-05T21:52:00+01:00",
-      "location": "Praha 9",
-      "author": "Jan.Marek6",
-      "excerpt": "Hledám zpěvačku, která ráda zpívá funk, soul, disco, R'n'B...",
-      "description": "Hledám zpěvačku, která ráda zpívá funk, soul, disco, R'n'B...",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 66,
-      "reasons": [
-        "Praha 9",
-        "lokální networking"
       ]
     },
     {
