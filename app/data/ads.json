@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:02:01.647117+00:00",
+  "updatedAt": "2026-12-11T07:11:31.913921+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -282,6 +282,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:681921",
+      "title": "Hledáme zpívajícího kytaristu",
+      "url": "https://hudebnibazar.cz/hledame-zpivajiciho-kytaristu/ID681921/",
+      "date": "2026-12-11T08:04:00+01:00",
+      "location": "Praha 9",
+      "author": "Milos.Vaculik",
+      "excerpt": "Rocková kapela hledá zpěváka nebo zpěvačku kteří umí hrát trochu na kytaru. Jsme starší ročníky.",
+      "description": "Rocková kapela hledá zpěváka nebo zpěvačku kteří umí hrát trochu na kytaru. Jsme starší ročníky.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 66,
+      "reasons": [
+        "Praha 9",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:797232",
       "title": "Najde se tu Zpívající Basák?",
