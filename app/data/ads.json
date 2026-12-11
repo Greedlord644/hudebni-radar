@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T19:41:28.506361+00:00",
+  "updatedAt": "2026-12-11T19:51:30.351205+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -324,6 +324,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:795805",
+      "title": "Housle - hledám country partu/kapelu",
+      "url": "https://hudebnibazar.cz/housle-hledam-country-partu-kapelu/ID795805/",
+      "date": "2026-12-11T20:45:00+01:00",
+      "location": "Praha 4",
+      "author": "B.G",
+      "excerpt": "S houslemi (nebo s el. kytarou) doplním pohodovou partu, nejraději ve stylu country music, country folk, country rock, honky tonk .... ale i blues, folk, bluegrass, případně další .... Hledám partu staršího věku, kde se už neztrácí čas zkouškami a o to častěji se hraje, především pro vlastní zábavu ... Praha (ideálně blízko…",
+      "description": "S houslemi (nebo s el. kytarou) doplním pohodovou partu, nejraději ve stylu country music, country folk, country rock, honky tonk .... ale i blues, folk, bluegrass, případně další .... Hledám partu staršího věku, kde se už neztrácí čas zkouškami a o to častěji se hraje, především pro vlastní zábavu ... Praha (ideálně blízko MHD), případně i její okolí (ideálně s dobrým parkováním pro auto)",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 66,
+      "reasons": [
+        "Praha 4",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:793419",
       "title": "Hledáme zpěv a druhou kytaru",
@@ -1478,26 +1498,6 @@
         "jasný projekt / zkušenosti",
         "odkaz na profil / ukázku",
         "České Budějovice"
-      ]
-    },
-    {
-      "id": "hudebnibazar:795805",
-      "title": "Housle - hledám country partu/kapelu",
-      "url": "https://hudebnibazar.cz/housle-hledam-country-partu-kapelu/ID795805/",
-      "date": "2026-12-06T18:04:00+01:00",
-      "location": "Praha 4",
-      "author": "B.G",
-      "excerpt": "S houslemi (nebo s el. kytarou) doplním pohodovou partu, nejraději ve stylu country music, country folk, country rock, honky tonk .... ale i blues, folk, bluegrass, případně další .... Hledám partu staršího věku, kde se už neztrácí čas zkouškami a o to častěji se hraje, především pro vlastní zábavu ... Praha (ideálně blízko…",
-      "description": "S houslemi (nebo s el. kytarou) doplním pohodovou partu, nejraději ve stylu country music, country folk, country rock, honky tonk .... ale i blues, folk, bluegrass, případně další .... Hledám partu staršího věku, kde se už neztrácí čas zkouškami a o to častěji se hraje, především pro vlastní zábavu ... Praha (ideálně blízko MHD), případně i její okolí (ideálně s dobrým parkováním pro auto)",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 66,
-      "reasons": [
-        "Praha 4",
-        "lokální networking"
       ]
     },
     {
