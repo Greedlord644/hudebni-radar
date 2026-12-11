@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:41:29.361284+00:00",
+  "updatedAt": "2026-12-11T17:51:10.160197+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -324,6 +324,27 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:793419",
+      "title": "Hledáme zpěv a druhou kytaru",
+      "url": "https://hudebnibazar.cz/hledame-zpev-a-druhou-kytaru/ID793419/",
+      "date": "2026-12-11T18:44:00+01:00",
+      "location": "Olomouc",
+      "author": "Nydeckyjen",
+      "excerpt": "Ahoj, jsme nově vznikající kapela ve složení bicí, kytara a baskytara. Hrajeme vlastní tvorbu a hledáme zpěváka/čku, který zvládá growl. Zároveň by se hodila i druhá kytara. Na věku a pohlaví nám nesejde, nám je do 35let. Zkušebnu máme vlastní. Hrajeme lazení drop A#, stylově těžko říci (modernější core zvuk, rychlá dvojšlapka…",
+      "description": "Ahoj, jsme nově vznikající kapela ve složení bicí, kytara a baskytara. Hrajeme vlastní tvorbu a hledáme zpěváka/čku, který zvládá growl. Zároveň by se hodila i druhá kytara. Na věku a pohlaví nám nesejde, nám je do 35let. Zkušebnu máme vlastní. Hrajeme lazení drop A#, stylově těžko říci (modernější core zvuk, rychlá dvojšlapka a droplé kytary). Pokud máš zájem o tvoření vlastní hudby, určitě se ozvi. Bližší info do zpráv.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 66,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "Olomouc"
+      ]
+    },
     {
       "id": "hudebnibazar:756063",
       "title": "Zpěv",
