@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T09:21:27.132597+00:00",
+  "updatedAt": "2026-12-11T09:31:51.925771+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -324,6 +324,31 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:739594",
+      "title": "Texty pro tvoji muziku",
+      "url": "https://hudebnibazar.cz/texty-pro-tvoji-muziku/ID739594/",
+      "date": "2026-12-11T10:25:00+01:00",
+      "location": "Praha-západ",
+      "author": "Pavel.Sobek",
+      "excerpt": "Máš fajn muziku a chybí ti texty? Tak se ozvi a něco vymyslíme. Moje texty můžeš slyšet třeba na albu Kayapa / Když se zeptáš. Nebo mrkni na některou z mých sbírek. Najdeš je na http://sobekpoetry.com/ https://open.spotify.com/artist/4gbOXfKnSenymF5twQWtCy",
+      "description": "Máš fajn muziku a chybí ti texty? Tak se ozvi a něco vymyslíme. Moje texty můžeš slyšet třeba na albu Kayapa / Když se zeptáš. Nebo mrkni na některou z mých sbírek. Najdeš je na http://sobekpoetry.com/\nhttps://open.spotify.com/artist/4gbOXfKnSenymF5twQWtCy",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=VZB59IxVw_4",
+        "http://sobekpoetry.com/",
+        "https://open.spotify.com/artist/4gbOXfKnSenymF5twQWtCy"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 78,
+      "reasons": [
+        "Praha-západ",
+        "lokální networking",
+        "odkaz na profil / ukázku"
+      ]
+    },
     {
       "id": "hudebnibazar:727629",
       "title": "Kytarista / kytaristka do kapely Rousing Numbers",
@@ -3493,31 +3518,6 @@
         "emo",
         "vlastní tvorba",
         "Ústí nad Orlicí"
-      ]
-    },
-    {
-      "id": "hudebnibazar:739594",
-      "title": "Texty pro tvoji muziku",
-      "url": "https://hudebnibazar.cz/texty-pro-tvoji-muziku/ID739594/",
-      "date": "2026-11-19T09:18:00+01:00",
-      "location": "Praha-západ",
-      "author": "Pavel.Sobek",
-      "excerpt": "Máš fajn muziku a chybí ti texty? Tak se ozvi a něco vymyslíme. Moje texty můžeš slyšet třeba na albu Kayapa / Když se zeptáš. Nebo mrkni na některou z mých sbírek. Najdeš je na http://sobekpoetry.com/ https://open.spotify.com/artist/4gbOXfKnSenymF5twQWtCy",
-      "description": "Máš fajn muziku a chybí ti texty? Tak se ozvi a něco vymyslíme. Moje texty můžeš slyšet třeba na albu Kayapa / Když se zeptáš. Nebo mrkni na některou z mých sbírek. Najdeš je na http://sobekpoetry.com/\nhttps://open.spotify.com/artist/4gbOXfKnSenymF5twQWtCy",
-      "externalLinks": [
-        "https://www.youtube.com/watch?v=VZB59IxVw_4",
-        "http://sobekpoetry.com/",
-        "https://open.spotify.com/artist/4gbOXfKnSenymF5twQWtCy"
-      ],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 78,
-      "reasons": [
-        "Praha-západ",
-        "lokální networking",
-        "odkaz na profil / ukázku"
       ]
     },
     {
