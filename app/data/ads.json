@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:51:06.523329+00:00",
+  "updatedAt": "2026-12-12T08:02:06.144532+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -324,6 +324,28 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:798766",
+      "title": "Hledáme bubenika MAWATAKI",
+      "url": "https://hudebnibazar.cz/hledame-bubenika-mawataki/ID798766/",
+      "date": "2026-12-12T08:51:00+01:00",
+      "location": "Žďár nad Sázavou",
+      "author": "Lukas.Dockal",
+      "excerpt": "Chceš hrát metal, koncertovat a být součástí kapely? Tak možná hledáme právě tebe! Kapela MAWATAKI působí na scéně od roku 2002. Máme za sebou spoustu koncertů po celé České republice i v zahraničí a na kontě 3 studiová alba. Pokud máš chuť hrát, zavolej. Kazky tvorby na bandzone. Zkoušíme ve Velkém Meziříčí a okolí.",
+      "description": "Chceš hrát metal, koncertovat a být součástí kapely? Tak možná hledáme právě tebe! Kapela MAWATAKI působí na scéně od roku 2002. Máme za sebou spoustu koncertů po celé České republice i v zahraničí a na kontě 3 studiová alba. Pokud máš chuť hrát, zavolej. Kazky tvorby na bandzone. Zkoušíme ve Velkém Meziříčí a okolí.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 75,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "odkaz na profil / ukázku",
+        "Žďár nad Sázavou"
+      ]
+    },
     {
       "id": "hudebnibazar:797735",
       "title": "Zkušený kytarista hledá metalovou kapelu",
