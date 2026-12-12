@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T13:11:31.590182+00:00",
+  "updatedAt": "2026-12-12T13:21:37.385405+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -325,6 +325,28 @@
   ],
   "interesting": [
     {
+      "id": "bandmate:3c5b490a-6436-40e0-a78a-eccf12443cbe",
+      "title": "🎸 RAVENHARD hledá druhého kytaristu – Brno a okolí",
+      "url": "https://bandmate.cz/inzerat/ravenhard-hled-druh-ho-kytaristu-brno-a-okol-kf94gP",
+      "date": "2026-12-12T13:14:33.757842+00:00",
+      "location": "Brno",
+      "author": "Rafael Dvořák",
+      "excerpt": "🎸 RAVENHARD hledá druhého kytaristu – Brno a okolí Zavedená hardrocková a metalová kapela RAVENHARD s ženským zpěvem a hledáme do své sestavy zkušeného kytaristu pro dlouhodobou spolupráci. Hledáme kytaristu především pro doprovodnou hru, který zvládne také melodické vyhrávky, kytarové dvojhlasy a příležitostně i sóla.…",
+      "description": "🎸 RAVENHARD hledá druhého kytaristu – Brno a okolí Zavedená hardrocková a metalová kapela RAVENHARD s ženským zpěvem a hledáme do své sestavy zkušeného kytaristu pro dlouhodobou spolupráci.\nHledáme kytaristu především pro doprovodnou hru, který zvládne také melodické vyhrávky, kytarové dvojhlasy a příležitostně i sóla.\nZkušeného hráče s dobrou rytmikou a citem pro rockovou muziku.\nNabízíme\n- Fungující a sehranou kapelu.\n- Připravený koncertní repertoár.\n- Kvalitní technické zázemí, vlastního zvukaře a in-ear monitoring.\n- Domluvená vystoupení na rok 2027.\n- Pohodovou partu muzikantů.\n📍 Zkušebna – Veverské Knínice (Brno-venkov)\n📅 Zkoušky – 1× týdně\n🌐 www.ravenhard.cz\n📧\n📞 – Rafael rock kytara",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Bandmate",
+      "score": 87,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "odkaz na profil / ukázku",
+        "Brno"
+      ]
+    },
+    {
       "id": "hudebnibazar:783295",
       "title": "Hledáme bas/kytaristu do punk-rock kapely D.B.H!",
       "url": "https://hudebnibazar.cz/hledame-bas-kytaristu-do-punk-rock-kapely-d-b-h/ID783295/",
@@ -373,8 +395,8 @@
     },
     {
       "id": "hudebnibazar:798796",
-      "title": "Zpěvák z Prahy hledá kapelu (Starší rock a poprock)",
-      "url": "https://hudebnibazar.cz/zpevak-z-prahy-hleda-kapelu-starsi-rock-a-poprock/ID798796/",
+      "title": "Zpěvák z Prahy hledá kapelu (Rock a poprock)",
+      "url": "https://hudebnibazar.cz/zpevak-z-prahy-hleda-kapelu-rock-a-poprock/ID798796/",
       "date": "2026-12-12T11:57:00+01:00",
       "location": "Praha 8",
       "author": "Filip.Matrka",
