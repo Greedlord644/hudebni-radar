@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T20:31:30.669724+00:00",
+  "updatedAt": "2026-12-12T20:41:29.798251+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -324,6 +324,29 @@
     }
   ],
   "interesting": [
+    {
+      "id": "bandmate:fc446594-85c9-4edd-b099-04ba2de670a4",
+      "title": "Kytarista hledá zpěvačku pro autorské duo (J-rock / alternativa)",
+      "url": "https://bandmate.cz/inzerat/kytarista-hled-zp-va-ku-pro-autorsk-duo-j-rock-alternativa-D3KJO1",
+      "date": "2026-12-12T20:32:35.72288+00:00",
+      "location": "Turnov",
+      "author": "Filip Zikmunda",
+      "excerpt": "Kytarista hledá zpěvačku pro autorské duo (J-rock / alternativa) Ahoj! Jsem kytarista a skladatel se zkušenostmi z kapely, koncertů i studia. Hledám zpěvačku, se kterou bychom od prvních nápadů společně psali vlastní písničky. Nejblíž mám k ASIAN KUNG-FU GENERATION, ale láká mě přidat i elektroniku a dramatičtější aranže po…",
+      "description": "Kytarista hledá zpěvačku pro autorské duo (J-rock / alternativa) Ahoj! Jsem kytarista a skladatel se zkušenostmi z kapely, koncertů i studia. Hledám zpěvačku, se kterou bychom od prvních nápadů společně psali vlastní písničky. Nejblíž mám k ASIAN KUNG-FU GENERATION, ale láká mě přidat i elektroniku a dramatičtější aranže po vzoru MYTH & ROID a GARNiDELiA. Nemusíš ty kapely znát, důležitější je chuť tvořit po svém.\nJá přinesu kytary a nápady na skladby, ty klidně vlastní melodie, texty nebo úplně jiný pohled. Můžeme začít na dálku, vyměnit si pár oblíbených songů a zkusit něco krátkého společně. Zpěv si představuju hlavně anglicky, ale není to podmínka. Časem bych rád vydával vlastní hudbu a taky si ji zahrál naživo. Pokud tě to láká, napiš mi, co tě teď hudebně baví. rock, alternative, elektronika zpěv",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Elektronika"
+      ],
+      "isPrague": false,
+      "source": "Bandmate",
+      "score": 65,
+      "reasons": [
+        "elektronika",
+        "vlastní tvorba",
+        "Turnov"
+      ]
+    },
     {
       "id": "hudebnibazar:796019",
       "title": "Hledáme klávesy z UH",
