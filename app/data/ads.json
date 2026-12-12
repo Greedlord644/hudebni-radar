@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T10:51:34.427833+00:00",
+  "updatedAt": "2026-12-12T11:02:04.136861+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -324,6 +324,27 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:798796",
+      "title": "Zpěvák z Prahy hledá kapelu (Starší rock a poprock)",
+      "url": "https://hudebnibazar.cz/zpevak-z-prahy-hleda-kapelu-starsi-rock-a-poprock/ID798796/",
+      "date": "2026-12-12T11:57:00+01:00",
+      "location": "Praha 8",
+      "author": "Filip.Matrka",
+      "excerpt": "Ahoj, jsem Filip, je mi 25 let a hledám kapelu v Praze, která by chtěla tvořit vlastní hudbu. Mám složené čtyři písně, ale doufám, že by naše tvorba byla především společná. Mám rád rock (např. Queen), ale blízká je mi také česká hudební tvorba, především ta starší. Mezi mé oblíbené interprety patří například Václav Neckář a…",
+      "description": "Ahoj, jsem Filip, je mi 25 let a hledám kapelu v Praze, která by chtěla tvořit vlastní hudbu.\nMám složené čtyři písně, ale doufám, že by naše tvorba byla především společná.\nMám rád rock (např. Queen), ale blízká je mi také česká hudební tvorba, především ta starší. Mezi mé oblíbené interprety patří například Václav Neckář a jeho album Planetárium z roku 1977 (písně Meteor, Klaun a tanečnice nebo Pět světelných let) či kapela Blue Effect.\nV hudbě mám 13 let praxe v rámci sborového zpívání.\nJe na čase, abychom se poznali a dali dohromady něco neskutečného!\nDoufám, že se zde najdou dobří muzikanti, kteří mají stejný zápal pro hudbu a chuť vydat se podobnou cestou.\nMým snem je také vrátit do české hudby něco z jejích kořenů, navázat na odkaz její zlaté éry a zároveň vytvořit něco nového, co bude mít vlastní tvář, duši a co osloví i dnešní posluchače.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 74,
+      "reasons": [
+        "Praha 8",
+        "lokální networking",
+        "podrobný inzerát"
+      ]
+    },
     {
       "id": "hudebnibazar:797600",
       "title": "ALTERACT - searchin' for singer",
