@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-13T14:11:34.239600+00:00",
+  "updatedAt": "2026-12-13T14:21:37.222628+00:00",
   "windowDays": 60,
   "singerSeeking": [
+    {
+      "id": "bandmate:889b896e-8538-43a5-ae20-1fe09fd52d46",
+      "title": "Zpěvačka hledá spoluhráče v Praze | jazz, soul a pop",
+      "url": "https://bandmate.cz/inzerat/zp-va-ka-hled-spoluhr-e-v-praze-jazz-soul-a-pop-4wTZG7",
+      "date": "2026-12-13T14:18:58.589574+00:00",
+      "location": "Praha",
+      "author": "Kateryna Pakhomova",
+      "excerpt": "Zpěvačka hledá spoluhráče v Praze | jazz, soul a pop Jsem Kateryna Pakhomova, zpěvačka se zkušenostmi z pódia i ze studia a zakladatelka Prague Music Club. Zpívám jazz, soul a pop. Hledám muzikanty pro živá vystoupení v Praze a studiové projekty. Ráda se přidám k fungující kapele nebo společně sestavíme nový projekt. Ukázka…",
+      "description": "Zpěvačka hledá spoluhráče v Praze | jazz, soul a pop Jsem Kateryna Pakhomova, zpěvačka se zkušenostmi z pódia i ze studia a zakladatelka Prague Music Club. Zpívám jazz, soul a pop. Hledám muzikanty pro živá vystoupení v Praze a studiové projekty. Ráda se přidám k fungující kapele nebo společně sestavíme nový projekt.\nUkázka mého zpěvu: https://youtube.com/shorts/j1A2zKKABog\nPokud vás spolupráce zajímá, napište mi, na co hrajete a jakému stylu se věnujete. Pokud máte nahrávku nebo video, připojte prosím odkaz. jazz, soul, pop zpěv",
+      "externalLinks": [
+        "https://youtube.com/shorts/j1A2zKKABog"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Bandmate",
+      "score": 62,
+      "reasons": [
+        "zpěvák hledá kapelu",
+        "Praha"
+      ]
+    },
     {
       "id": "hudebnibazar:787060",
       "title": "Hledáme zpěváka (s kytarou)",
@@ -324,6 +346,30 @@
     }
   ],
   "interesting": [
+    {
+      "id": "bandmate:889b896e-8538-43a5-ae20-1fe09fd52d46",
+      "title": "Zpěvačka hledá spoluhráče v Praze | jazz, soul a pop",
+      "url": "https://bandmate.cz/inzerat/zp-va-ka-hled-spoluhr-e-v-praze-jazz-soul-a-pop-4wTZG7",
+      "date": "2026-12-13T14:18:58.589574+00:00",
+      "location": "Praha",
+      "author": "Kateryna Pakhomova",
+      "excerpt": "Zpěvačka hledá spoluhráče v Praze | jazz, soul a pop Jsem Kateryna Pakhomova, zpěvačka se zkušenostmi z pódia i ze studia a zakladatelka Prague Music Club. Zpívám jazz, soul a pop. Hledám muzikanty pro živá vystoupení v Praze a studiové projekty. Ráda se přidám k fungující kapele nebo společně sestavíme nový projekt. Ukázka…",
+      "description": "Zpěvačka hledá spoluhráče v Praze | jazz, soul a pop Jsem Kateryna Pakhomova, zpěvačka se zkušenostmi z pódia i ze studia a zakladatelka Prague Music Club. Zpívám jazz, soul a pop. Hledám muzikanty pro živá vystoupení v Praze a studiové projekty. Ráda se přidám k fungující kapele nebo společně sestavíme nový projekt.\nUkázka mého zpěvu: https://youtube.com/shorts/j1A2zKKABog\nPokud vás spolupráce zajímá, napište mi, na co hrajete a jakému stylu se věnujete. Pokud máte nahrávku nebo video, připojte prosím odkaz. jazz, soul, pop zpěv",
+      "externalLinks": [
+        "https://youtube.com/shorts/j1A2zKKABog"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Bandmate",
+      "score": 89,
+      "reasons": [
+        "Praha",
+        "lokální networking",
+        "odkaz na profil / ukázku",
+        "podrobný inzerát"
+      ]
+    },
     {
       "id": "hudebnibazar:798070",
       "title": "Hledáme zpěv, alternativní rock/shoegaze",
