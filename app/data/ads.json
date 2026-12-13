@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:11:38.537931+00:00",
+  "updatedAt": "2026-12-13T16:21:37.463106+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -346,6 +346,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:786529",
+      "title": "HLEDÁM SPOLUHRÁČE",
+      "url": "https://hudebnibazar.cz/hledam-spoluhrace/ID786529/",
+      "date": "2026-12-13T17:20:00+01:00",
+      "location": "Praha 4",
+      "author": "Gogen.77",
+      "excerpt": "Jsem kytarista a hledám spoluhráče... ( tím myslím, hotovou kapelu.) Mám solidní zkušenosti, vybavení a hlavně chuť dělat kvalitní, autorskou muziku. (Hard Rock / Sofistikovaný Metal) Jen Praha",
+      "description": "Jsem kytarista a hledám spoluhráče...\n( tím myslím, hotovou kapelu.)\nMám solidní zkušenosti, vybavení a hlavně chuť dělat kvalitní, autorskou muziku. (Hard Rock / Sofistikovaný Metal)\nJen Praha",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 69,
+      "reasons": [
+        "Praha 4",
+        "lokální networking"
+      ]
+    },
     {
       "id": "bandmate:889b896e-8538-43a5-ae20-1fe09fd52d46",
       "title": "Zpěvačka hledá spoluhráče v Praze | jazz, soul a pop",
@@ -1425,26 +1445,6 @@
         "jasný projekt / zkušenosti",
         "odkaz na profil / ukázku",
         "Jindřichův Hradec"
-      ]
-    },
-    {
-      "id": "hudebnibazar:786529",
-      "title": "HLEDÁM SPOLUHRÁČE",
-      "url": "https://hudebnibazar.cz/hledam-spoluhrace/ID786529/",
-      "date": "2026-12-08T10:43:00+01:00",
-      "location": "Praha 4",
-      "author": "Gogen.77",
-      "excerpt": "Jsem kytarista a hledám spoluhráče... ( tím myslím, hotovou kapelu.) Mám solidní zkušenosti, vybavení a hlavně chuť dělat kvalitní, autorskou muziku. (Hard Rock / Sofistikovaný Metal) Jen Praha",
-      "description": "Jsem kytarista a hledám spoluhráče...\n( tím myslím, hotovou kapelu.)\nMám solidní zkušenosti, vybavení a hlavně chuť dělat kvalitní, autorskou muziku. (Hard Rock / Sofistikovaný Metal)\nJen Praha",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 69,
-      "reasons": [
-        "Praha 4",
-        "lokální networking"
       ]
     },
     {
