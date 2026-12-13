@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:51:32.619589+00:00",
+  "updatedAt": "2026-12-13T21:01:55.830433+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -317,30 +317,6 @@
         "zpěv hledá",
         "Praha 4",
         "vlastní tvorba",
-        "podrobný inzerát"
-      ]
-    },
-    {
-      "id": "hudebnibazar:787736",
-      "title": "Zpěvák hledá KAPELU/MUIKANTY",
-      "url": "https://hudebnibazar.cz/zpevak-hleda-kapelu-muikanty/ID787736/",
-      "date": "2026-10-14T23:01:00+02:00",
-      "location": "Praha-východ",
-      "author": "Ddav.La",
-      "excerpt": "Je to docela jednoduché. Už asi půl roku se snažím sehnat rockovou nebo metalovou grunge kapelu, ale pořád se mi to nedaří. Nechci nutně hledat nějaké profíky (sám úplně nejsem), klidně jsem otevřený i začínajícím muzikantům, se kterými bychom mohli něco společně vybudovat a postupně to rozjet. Mám rád Soundgarden, Alice in…",
-      "description": "Je to docela jednoduché. Už asi půl roku se snažím sehnat rockovou nebo metalovou grunge kapelu, ale pořád se mi to nedaří. Nechci nutně hledat nějaké profíky (sám úplně nejsem), klidně jsem otevřený i začínajícím muzikantům, se kterými bychom mohli něco společně vybudovat a postupně to rozjet. Mám rád Soundgarden, Alice in Chains a podobné kapely.\nNemůžu říct, že bych byl nějaký Karel Gott nebo Chris Cornell, ale hudební sluch mám, slyším, co mi ujíždí, a vím, co je potřeba zlepšit nikdy jsem nechodil na lekce zpěvu, ale zkušenosti s hraním a zpěvem mám dlouholeté. Chraplák mám taky a nějaké výšky zvládnu.\nJe mi 22 let a jsem dost časově vytížený, protože pracuju a zároveň studuju. Hudbu ale miluju, takže když se domluvíme, věřím, že to nějak zvládneme a společně něco rozjedeme!",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [
-        "Grunge"
-      ],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 73,
-      "reasons": [
-        "zpěv hledá",
-        "Praha-východ",
-        "grunge",
         "podrobný inzerát"
       ]
     }
@@ -6484,28 +6460,6 @@
         "Praha 10",
         "lokální networking",
         "odkaz na profil / ukázku"
-      ]
-    },
-    {
-      "id": "hudebnibazar:787736",
-      "title": "Zpěvák hledá KAPELU/MUIKANTY",
-      "url": "https://hudebnibazar.cz/zpevak-hleda-kapelu-muikanty/ID787736/",
-      "date": "2026-10-14T23:01:00+02:00",
-      "location": "Praha-východ",
-      "author": "Ddav.La",
-      "excerpt": "Je to docela jednoduché. Už asi půl roku se snažím sehnat rockovou nebo metalovou grunge kapelu, ale pořád se mi to nedaří. Nechci nutně hledat nějaké profíky (sám úplně nejsem), klidně jsem otevřený i začínajícím muzikantům, se kterými bychom mohli něco společně vybudovat a postupně to rozjet. Mám rád Soundgarden, Alice in…",
-      "description": "Je to docela jednoduché. Už asi půl roku se snažím sehnat rockovou nebo metalovou grunge kapelu, ale pořád se mi to nedaří. Nechci nutně hledat nějaké profíky (sám úplně nejsem), klidně jsem otevřený i začínajícím muzikantům, se kterými bychom mohli něco společně vybudovat a postupně to rozjet. Mám rád Soundgarden, Alice in Chains a podobné kapely.\nNemůžu říct, že bych byl nějaký Karel Gott nebo Chris Cornell, ale hudební sluch mám, slyším, co mi ujíždí, a vím, co je potřeba zlepšit nikdy jsem nechodil na lekce zpěvu, ale zkušenosti s hraním a zpěvem mám dlouholeté. Chraplák mám taky a nějaké výšky zvládnu.\nJe mi 22 let a jsem dost časově vytížený, protože pracuju a zároveň studuju. Hudbu ale miluju, takže když se domluvíme, věřím, že to nějak zvládneme a společně něco rozjedeme!",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [
-        "Grunge"
-      ],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 67,
-      "reasons": [
-        "grunge",
-        "Praha-východ"
       ]
     }
   ]
