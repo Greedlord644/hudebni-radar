@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:11:12.923295+00:00",
+  "updatedAt": "2026-12-13T21:21:33.575795+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -322,6 +322,30 @@
     }
   ],
   "interesting": [
+    {
+      "id": "bandmate:ccca59d6-54f1-4291-aba2-986b263163ea",
+      "title": "Hledáme basáka do Tetris Core",
+      "url": "https://bandmate.cz/inzerat/hled-me-bas-ka-do-tetris-core-zDmyJh",
+      "date": "2026-12-13T21:11:37.724764+00:00",
+      "location": "Prostějov",
+      "author": "Lukas Pirek",
+      "excerpt": "Hledáme basáka do Tetris Core Čau hledáme vyhraného basáka né začátečníka do prostějovské kapely Tetris Core.Hrajeme ve stylu punk Rock s prvky metalu zkoužky 3x týdně dle domluvi Materiál na cd Dobráparta lidí Koncerty zajištěný Kontakt: FB:Lukas Pirek punk basa",
+      "description": "Hledáme basáka do Tetris Core Čau hledáme vyhraného basáka né začátečníka do prostějovské kapely Tetris Core.Hrajeme ve stylu punk Rock s prvky metalu zkoužky 3x týdně dle domluvi\nMateriál na cd\nDobráparta lidí\nKoncerty zajištěný\nKontakt:\nFB:Lukas Pirek punk basa",
+      "externalLinks": [
+        "https://facebook.com/Lukas"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Bandmate",
+      "score": 75,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "odkaz na profil / ukázku",
+        "Prostějov"
+      ]
+    },
     {
       "id": "hudebnibazar:782314",
       "title": "Hledáme bubeníka do Metalcore/Alternative metal kapely",
