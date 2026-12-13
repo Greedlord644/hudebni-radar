@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T22:31:46.280882+00:00",
+  "updatedAt": "2026-12-13T22:41:35.299113+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -322,6 +322,27 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:758823",
+      "title": "Kytara do celtic kapely",
+      "url": "https://hudebnibazar.cz/kytara-do-celtic-kapely/ID758823/",
+      "date": "2026-12-13T23:31:00+01:00",
+      "location": "Praha 8",
+      "author": "Jecmen.Barley",
+      "excerpt": "Irsko-skotsko-bretaňsko-autorská kapela Ječmen (viz Bandzone) uvítá šikovnou muzikální bytost s kytarou! Věkově jsme (zatím) 50+. Ty libovolně. :-)",
+      "description": "Irsko-skotsko-bretaňsko-autorská kapela Ječmen (viz Bandzone) uvítá šikovnou muzikální bytost s kytarou! Věkově jsme (zatím) 50+. Ty libovolně. :-)",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 81,
+      "reasons": [
+        "Praha 8",
+        "lokální networking",
+        "odkaz na profil / ukázku"
+      ]
+    },
     {
       "id": "bandmate:ccca59d6-54f1-4291-aba2-986b263163ea",
       "title": "Hledáme basáka do Tetris Core",
@@ -3146,27 +3167,6 @@
         "Praha 5",
         "lokální networking",
         "podrobný inzerát"
-      ]
-    },
-    {
-      "id": "hudebnibazar:758823",
-      "title": "Kytara do celtic kapely",
-      "url": "https://hudebnibazar.cz/kytara-do-celtic-kapely/ID758823/",
-      "date": "2026-11-25T13:37:00+01:00",
-      "location": "Praha 8",
-      "author": "Jecmen.Barley",
-      "excerpt": "Irsko-skotsko-bretaňsko-autorská kapela Ječmen (viz Bandzone) uvítá šikovnou muzikální bytost s kytarou! :-) Věkově jsme 50-70... Ty libovolně... :-)",
-      "description": "Irsko-skotsko-bretaňsko-autorská kapela Ječmen (viz Bandzone) uvítá šikovnou muzikální bytost s kytarou! :-)\nVěkově jsme 50-70... Ty libovolně... :-)",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 81,
-      "reasons": [
-        "Praha 8",
-        "lokální networking",
-        "odkaz na profil / ukázku"
       ]
     },
     {
