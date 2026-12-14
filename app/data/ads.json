@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:02:04.903964+00:00",
+  "updatedAt": "2026-12-14T19:11:35.388707+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -322,6 +322,31 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:778876",
+      "title": "MySpace Deathcore kapela tě hledá!",
+      "url": "https://hudebnibazar.cz/myspace-deathcore-kapela-te-hleda/ID778876/",
+      "date": "2026-12-14T20:02:00+01:00",
+      "location": "Tábor",
+      "author": "Hd.Hdhd",
+      "excerpt": "Ahojky, sme myspace deathcore kapela která hledá bicí s baskytaru. Hrajeme podobný styl jako old era Bmth 2004/2006 Takže hledáme tě! Piš na whatsap, telegram, email:3 Tg:@KOMNUNDRETTEMICH",
+      "description": "Ahojky, sme myspace deathcore kapela která hledá bicí s baskytaru.\nHrajeme podobný styl jako old era Bmth 2004/2006\nTakže hledáme tě!\nPiš na whatsap, telegram, email:3\nTg:@KOMNUNDRETTEMICH",
+      "externalLinks": [
+        "https://instagram.com/KOMNUNDRETTEMICH"
+      ],
+      "influences": [
+        "Bring Me The Horizon"
+      ],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 100,
+      "reasons": [
+        "Bring Me The Horizon",
+        "odkaz na profil / ukázku",
+        "Tábor"
+      ]
+    },
     {
       "id": "hudebnibazar:775914",
       "title": "Hledáme Baskytaristu/Baskytaristku do Modern Metal Kapely",
@@ -5026,31 +5051,6 @@
       "reasons": [
         "emo",
         "Praha 10"
-      ]
-    },
-    {
-      "id": "hudebnibazar:778876",
-      "title": "MySpace Deathcore kapela tě hledá!",
-      "url": "https://hudebnibazar.cz/myspace-deathcore-kapela-te-hleda/ID778876/",
-      "date": "2026-11-05T15:22:00+01:00",
-      "location": "Tábor",
-      "author": "Hd.Hdhd",
-      "excerpt": "Ahojky, sme myspace deathcore kapela která hledá bicí s baskytaru. Hrajeme podobný styl jako old era Bmth 2004/2006 Takže hledáme tě! Piš na whatsap, telegram, email:3 Tg:@KOMNUNDRETTEMICH",
-      "description": "Ahojky, sme myspace deathcore kapela která hledá bicí s baskytaru.\nHrajeme podobný styl jako old era Bmth 2004/2006\nTakže hledáme tě!\nPiš na whatsap, telegram, email:3\nTg:@KOMNUNDRETTEMICH",
-      "externalLinks": [
-        "https://instagram.com/KOMNUNDRETTEMICH"
-      ],
-      "influences": [
-        "Bring Me The Horizon"
-      ],
-      "genres": [],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 100,
-      "reasons": [
-        "Bring Me The Horizon",
-        "odkaz na profil / ukázku",
-        "Tábor"
       ]
     },
     {
