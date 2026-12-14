@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T21:52:08.421327+00:00",
+  "updatedAt": "2026-12-14T22:01:54.775480+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -322,6 +322,28 @@
     }
   ],
   "interesting": [
+    {
+      "id": "bandmate:016c7359-2da0-4e92-ae8c-96bbc8660fba",
+      "title": "Hledám bubeníka a baskytaristu do své nové grunge kapely",
+      "url": "https://bandmate.cz/inzerat/hled-m-buben-ka-a-baskytaristu-do-sv-nov-grunge-kapely-zvHG4n",
+      "date": "2026-12-14T21:55:47.78538+00:00",
+      "location": "České Budějovice",
+      "author": "Jake",
+      "excerpt": "Hledám bubeníka a baskytaristu do své nové grunge kapely Ahoj hledám baskytaristu a bubeníka do své nové kapely. Chci hrát grunge takže bych byl rád za někoho kdo ma grunge rád. Rad bych to rozšířil ne jen na grunge ale také na něco z metalu a punku takže pokud bude mít kdokoliv zájem staví se ozvat. Driv jsem uz jednu kapelu…",
+      "description": "Hledám bubeníka a baskytaristu do své nové grunge kapely Ahoj hledám baskytaristu a bubeníka do své nové kapely. Chci hrát grunge takže bych byl rád za někoho kdo ma grunge rád. Rad bych to rozšířil ne jen na grunge ale také na něco z metalu a punku takže pokud bude mít kdokoliv zájem staví se ozvat. Driv jsem uz jednu kapelu mel ale nevyšlo nám to. Nejlepší ný bylo z okolí Budějovic a jihočeského kraje grunge, punk, rock basa,bicí",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Grunge"
+      ],
+      "isPrague": false,
+      "source": "Bandmate",
+      "score": 59,
+      "reasons": [
+        "grunge",
+        "České Budějovice"
+      ]
+    },
     {
       "id": "bandmate:822ae770-3fc1-4cc8-aa14-0fb3bc3f9e39",
       "title": "Kapela Asentra hledá kytaristu a zpěváka",
