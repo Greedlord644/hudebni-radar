@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T21:01:58.580465+00:00",
+  "updatedAt": "2026-12-14T21:11:37.582927+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -322,6 +322,28 @@
     }
   ],
   "interesting": [
+    {
+      "id": "bandmate:822ae770-3fc1-4cc8-aa14-0fb3bc3f9e39",
+      "title": "Kapela Asentra hledá kytaristu a zpěváka",
+      "url": "https://bandmate.cz/inzerat/kapela-asentra-hled-kytaristu-a-zp-v-ka-oT6ipV",
+      "date": "2026-12-14T21:10:33.01283+00:00",
+      "location": "Cheb",
+      "author": "Scott",
+      "excerpt": "Kapela Asentra hledá kytaristu a zpěváka Ahoj. Jsme kapela z Chebu a potřebujeme kytaristu a zpěváka a aby vám bylo alespoň 14 až 18 let. Hrajeme nu metal s death a black metalovými prvky. Jo a nejsme úplně profesionálové jsme spíš začátečníci. Tak jestli máte zájem nestyďte se a ozvěte se. metal kytara,zpěv",
+      "description": "Kapela Asentra hledá kytaristu a zpěváka Ahoj. Jsme kapela z Chebu a potřebujeme kytaristu a zpěváka a aby vám bylo alespoň 14 až 18 let. Hrajeme nu metal s death a black metalovými prvky. Jo a nejsme úplně profesionálové jsme spíš začátečníci. Tak jestli máte zájem nestyďte se a ozvěte se. metal kytara,zpěv",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Nu-metal"
+      ],
+      "isPrague": false,
+      "source": "Bandmate",
+      "score": 88,
+      "reasons": [
+        "nu metal",
+        "Cheb"
+      ]
+    },
     {
       "id": "hudebnibazar:765482",
       "title": "Bubeník - Rhythm&Blues/Rock&Roll - Praha/Sedlčany",
