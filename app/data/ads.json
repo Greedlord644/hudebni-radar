@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T09:21:14.001052+00:00",
+  "updatedAt": "2026-12-15T09:31:23.233645+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -6456,26 +6456,6 @@
         "Praha 6",
         "lokální networking",
         "podrobný inzerát"
-      ]
-    },
-    {
-      "id": "hudebnibazar:787979",
-      "title": "Hledáme zpěv",
-      "url": "https://hudebnibazar.cz/hledame-zpev/ID787979/",
-      "date": "2026-10-16T11:29:00+02:00",
-      "location": "Praha-východ",
-      "author": "Pepino.Bubenicek",
-      "excerpt": "Ahoj, hledáme zpěv pro naší kapelu. Kytara, basa,bicí a hrajeme vlastní tvorbu rock s trochou jižanského rocku. Máme vlastní zkušebnu v Brandýse nad Labem.",
-      "description": "Ahoj, hledáme zpěv pro naší kapelu. Kytara, basa,bicí a hrajeme vlastní tvorbu rock s trochou jižanského rocku. Máme vlastní zkušebnu v Brandýse nad Labem.",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 72,
-      "reasons": [
-        "Praha-východ",
-        "lokální networking"
       ]
     }
   ]
