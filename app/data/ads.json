@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T08:31:52.987130+00:00",
+  "updatedAt": "2026-12-15T08:41:05.241051+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -322,6 +322,35 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:799373",
+      "title": "Sháníme metalového BUBENÍKA z Liberce!",
+      "url": "https://hudebnibazar.cz/shanime-metaloveho-bubenika-z-liberce/ID799373/",
+      "date": "2026-12-15T09:37:00+01:00",
+      "location": "Liberec",
+      "author": "Borivoj.Netusil",
+      "excerpt": "Jsme relativně čerstvé složená matalová kapela a potřebujem bubeníka. Hrajeme mix různých metalových žánrů, spíš agresivní, ale není to vždycky stejný. Stačí mít základy za sebou a umět double kick. V případě zájmu pište na: e-mail: Ig: https://www.instagram.com/vo8um?dmpr=MXI1bjdieGYxMHY1cw== Tady ještě odkaz na demo nahrávky…",
+      "description": "Jsme relativně čerstvé složená matalová kapela a potřebujem bubeníka. Hrajeme mix různých metalových žánrů, spíš agresivní, ale není to vždycky stejný. Stačí mít základy za sebou a umět double kick.\nV případě zájmu pište na:\ne-mail:\nIg: https://www.instagram.com/vo8um?dmpr=MXI1bjdieGYxMHY1cw==\nTady ještě odkaz na demo nahrávky a noty.\nhttps://www.bandlab.com/vosum_blud/albums/af38af88-413b-f111-8ef3-6045bd2d91c7\nhttps://www.songsterr.com/a/wsa/vo8um-tabs-a463829",
+      "externalLinks": [
+        "https://www.instagram.com/vo8um?dmpr=MXI1bjdieGYxMHY1cw==",
+        "https://www.bandlab.com/vosum_blud/albums/af38af88-413b-f111-8ef3-6045bd2d91c7",
+        "https://www.songsterr.com/a/wsa/vo8um-tabs-a463829",
+        "https://instagram.com/https",
+        "https://instagram.com/.com"
+      ],
+      "influences": [],
+      "genres": [
+        "Emo"
+      ],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 77,
+      "reasons": [
+        "emo",
+        "odkaz na profil / ukázku",
+        "Liberec"
+      ]
+    },
     {
       "id": "bandmate:016c7359-2da0-4e92-ae8c-96bbc8660fba",
       "title": "Hledám bubeníka a baskytaristu do své nové grunge kapely",
@@ -6447,27 +6476,6 @@
       "reasons": [
         "Praha-východ",
         "lokální networking"
-      ]
-    },
-    {
-      "id": "hudebnibazar:787962",
-      "title": "Kapela Assembly Point hledá bicí!",
-      "url": "https://hudebnibazar.cz/kapela-assembly-point-hleda-bici/ID787962/",
-      "date": "2026-10-16T10:41:00+02:00",
-      "location": "Brno",
-      "author": "Vojtech.Dvorak7",
-      "excerpt": "Čau, jsme kapela Assembly Point z Brna a hledáme náhradu za bubeníka, věkově ideálně kolem 20 let. Aktuální složení 2 kytary, zpěv a basa. Žánrově hrajeme od rocku po metal (RHCP, Nirvana, Kabát, Metallica, Megadeth,...), ale jsme otevřeni návrhům, popřípadě později i vlastní tvorbě. Zkoušíme zhruba jednou za 2 týdny ve…",
-      "description": "Čau, jsme kapela Assembly Point z Brna a hledáme náhradu za bubeníka, věkově ideálně kolem 20 let. Aktuální složení 2 kytary, zpěv a basa. Žánrově hrajeme od rocku po metal (RHCP, Nirvana, Kabát, Metallica, Megadeth,...), ale jsme otevřeni návrhům, popřípadě později i vlastní tvorbě. Zkoušíme zhruba jednou za 2 týdny ve veřejných zkušebnách v Brně a s živým hraním jsme otevřeni každé příležitosti.\nJestli máš zájem a chuť, tak se neváhej ozvat!",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 66,
-      "reasons": [
-        "podrobný inzerát",
-        "jasný projekt / zkušenosti",
-        "Brno"
       ]
     }
   ]
