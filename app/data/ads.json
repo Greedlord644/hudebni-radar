@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:11:09.512844+00:00",
+  "updatedAt": "2026-12-15T16:21:21.854494+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -342,6 +342,28 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:773145",
+      "title": "Basák v Praze",
+      "url": "https://hudebnibazar.cz/basak-v-praze/ID773145/",
+      "date": "2026-12-15T17:11:00+01:00",
+      "location": "Praha 4",
+      "author": "Petr.P",
+      "excerpt": "Basák z Prahy pokukuje po kapele nebo projektu na méně časté hraní (Nedávám zkoušní 1x týdně, ale hraju, cvičím a je na mě spoleh;) Baví mě melodické věci (rock, pop, soul, jazz), ale nebráním se ani alternativě (post-rock, grunge, hip-hop, blues). P.S. Nedávám zkoušní 1x týdně, ale hraju, cvičím a je na mě spoleh;)",
+      "description": "Basák z Prahy pokukuje po kapele nebo projektu na méně časté hraní (Nedávám zkoušní 1x týdně, ale hraju, cvičím a je na mě spoleh;)\nBaví mě melodické věci (rock, pop, soul, jazz), ale nebráním se ani alternativě (post-rock, grunge, hip-hop, blues).\nP.S. Nedávám zkoušní 1x týdně, ale hraju, cvičím a je na mě spoleh;)",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Grunge"
+      ],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 63,
+      "reasons": [
+        "grunge",
+        "Praha 4"
+      ]
+    },
     {
       "id": "hudebnibazar:780196",
       "title": "Black'n'roll ze studia shání bubenici, bubeníka na stage",
@@ -1597,28 +1619,6 @@
         "podrobný inzerát",
         "jasný projekt / zkušenosti",
         "Benešov"
-      ]
-    },
-    {
-      "id": "hudebnibazar:773145",
-      "title": "Basák v Praze",
-      "url": "https://hudebnibazar.cz/basak-v-praze/ID773145/",
-      "date": "2026-12-10T16:03:00+01:00",
-      "location": "Praha 4",
-      "author": "Petr.P",
-      "excerpt": "Basák z Prahy pokukuje po kapele nebo projektu na méně časté hraní (Nedávám zkoušní 1x týdně, ale hraju, cvičím a je na mě spoleh;) Baví mě melodické věci (rock, pop, soul, jazz), ale nebráním se ani alternativě (post-rock, grunge, hip-hop, blues). P.S. Nedávám zkoušní 1x týdně, ale hraju, cvičím a je na mě spoleh;)",
-      "description": "Basák z Prahy pokukuje po kapele nebo projektu na méně časté hraní (Nedávám zkoušní 1x týdně, ale hraju, cvičím a je na mě spoleh;)\nBaví mě melodické věci (rock, pop, soul, jazz), ale nebráním se ani alternativě (post-rock, grunge, hip-hop, blues).\nP.S. Nedávám zkoušní 1x týdně, ale hraju, cvičím a je na mě spoleh;)",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [
-        "Grunge"
-      ],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 63,
-      "reasons": [
-        "grunge",
-        "Praha 4"
       ]
     },
     {
