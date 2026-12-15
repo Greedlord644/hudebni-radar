@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T20:01:34.518892+00:00",
+  "updatedAt": "2026-12-15T20:11:07.255263+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -342,6 +342,54 @@
     }
   ],
   "interesting": [
+    {
+      "id": "bandmate:71323bc3-a778-4ab0-b870-6840f2431528",
+      "title": "LOOKING FOR A VOICE. AND A MIND.",
+      "url": "https://bandmate.cz/inzerat/looking-for-a-voice-and-a-mind-m4dpo9",
+      "date": "2026-12-15T20:08:25.200343+00:00",
+      "location": "Praha",
+      "author": "Michal Lang",
+      "excerpt": "LOOKING FOR A VOICE. AND A MIND. Prague-based original music project looking for a distinctive lead vocalist. Our music moves between alternative rock, grunge, psychedelic rock, soul, jazz, funk and hip hop. Our lyrics explore human relationships, identity, alienation, desire, loneliness, virtual worlds and the absurdities of…",
+      "description": "LOOKING FOR A VOICE. AND A MIND. Prague-based original music project looking for a distinctive lead vocalist.\nOur music moves between alternative rock, grunge, psychedelic rock, soul, jazz, funk and hip hop.\nOur lyrics explore human relationships, identity, alienation, desire, loneliness, virtual worlds and the absurdities of contemporary life.\nWe're looking for someone who understands irony, metaphor and emotional ambiguity. Someone who can inhabit a song rather than simply sing it.\nA distinctive voice, artistic intelligence, emotional range and excellent English matter more to us than vocal gymnastics.\nWe have original material, recording facilities and ambitions to release an album and music videos.\nIf music and lyrics are equally important to you, we'd like to hear from you.\nBased in Prague. alternative zpěv",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Alt-rock",
+        "Emo",
+        "Grunge"
+      ],
+      "isPrague": true,
+      "source": "Bandmate",
+      "score": 94,
+      "reasons": [
+        "alternative rock",
+        "Praha"
+      ]
+    },
+    {
+      "id": "bandmate:aa7e6634-dc3b-47a4-b1d2-35776ee3e3b1",
+      "title": "Voice and a mind",
+      "url": "https://bandmate.cz/inzerat/voice-and-a-mind-tLyOYc",
+      "date": "2026-12-15T20:05:03.848992+00:00",
+      "location": "Praha",
+      "author": "Michal Lang",
+      "excerpt": "Voice and a mind Prague-based original music project looking for a distinctive lead vocalist. Our music moves between alternative rock, grunge, psychedelic rock, soul, jazz, funk and hip hop. Our lyrics explore human relationships, identity, alienation, desire, loneliness, virtual worlds and the absurdities of contemporary…",
+      "description": "Voice and a mind Prague-based original music project looking for a distinctive lead vocalist.\nOur music moves between alternative rock, grunge, psychedelic rock, soul, jazz, funk and hip hop.\nOur lyrics explore human relationships, identity, alienation, desire, loneliness, virtual worlds and the absurdities of contemporary life.\nWe're looking for someone who understands irony, metaphor and emotional ambiguity. Someone who can inhabit a song rather than simply sing it.\nA distinctive voice, artistic intelligence, emotional range and excellent English matter more to us than vocal gymnastics.\nWe have original material, recording facilities and ambitions to release an album and music videos.\nIf music and lyrics are equally important to you, we'd like to hear from you.\nBased in Prague. alternative zpěv",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Alt-rock",
+        "Emo",
+        "Grunge"
+      ],
+      "isPrague": true,
+      "source": "Bandmate",
+      "score": 94,
+      "reasons": [
+        "alternative rock",
+        "Praha"
+      ]
+    },
     {
       "id": "hudebnibazar:769759",
       "title": "Hledám pohodové rockery...",
