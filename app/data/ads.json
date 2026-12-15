@@ -1,7 +1,27 @@
 {
-  "updatedAt": "2026-12-15T11:51:06.547095+00:00",
+  "updatedAt": "2026-12-15T12:01:34.888181+00:00",
   "windowDays": 60,
   "singerSeeking": [
+    {
+      "id": "hudebnibazar:501977",
+      "title": "hledám zpěvačku",
+      "url": "https://hudebnibazar.cz/hledam-zpevacku/ID501977/",
+      "date": "2026-12-15T12:57:00+01:00",
+      "location": "Praha 5",
+      "author": "J.M5",
+      "excerpt": "Jsi zpěvačka, co umí zpívat a chtěla by spoluzpívat mé autorské písně a přinést do nich zajímavé nápady? Nebojíš se vystupovat a máš chuť tvořit společně nové písně? Je na nás, jestli tomu dáme kabát jen akusticky kytarový, nebo zabrousíme od lidovky a folku k blues, šansonu. Nechci mainstream ani pop. Hlavně aby nás to bavilo.…",
+      "description": "Jsi zpěvačka, co umí zpívat a chtěla by spoluzpívat mé autorské písně a přinést do nich zajímavé nápady? Nebojíš se vystupovat a máš chuť tvořit společně nové písně?\nJe na nás, jestli tomu dáme kabát jen akusticky kytarový, nebo zabrousíme od lidovky a folku k blues, šansonu.\nNechci mainstream ani pop. Hlavně aby nás to bavilo.\nZkouška je 1x týdně + vystoupení.\nZáklad je zazpívat sólo i dvojhlasy, umět na něco zahrát.\nVěk 25-40 let.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 67,
+      "reasons": [
+        "kapela hledá zpěv",
+        "Praha 5"
+      ]
+    },
     {
       "id": "bandmate:889b896e-8538-43a5-ae20-1fe09fd52d46",
       "title": "Zpěvačka hledá spoluhráče v Praze | jazz, soul a pop",
@@ -322,6 +342,27 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:501977",
+      "title": "hledám zpěvačku",
+      "url": "https://hudebnibazar.cz/hledam-zpevacku/ID501977/",
+      "date": "2026-12-15T12:57:00+01:00",
+      "location": "Praha 5",
+      "author": "J.M5",
+      "excerpt": "Jsi zpěvačka, co umí zpívat a chtěla by spoluzpívat mé autorské písně a přinést do nich zajímavé nápady? Nebojíš se vystupovat a máš chuť tvořit společně nové písně? Je na nás, jestli tomu dáme kabát jen akusticky kytarový, nebo zabrousíme od lidovky a folku k blues, šansonu. Nechci mainstream ani pop. Hlavně aby nás to bavilo.…",
+      "description": "Jsi zpěvačka, co umí zpívat a chtěla by spoluzpívat mé autorské písně a přinést do nich zajímavé nápady? Nebojíš se vystupovat a máš chuť tvořit společně nové písně?\nJe na nás, jestli tomu dáme kabát jen akusticky kytarový, nebo zabrousíme od lidovky a folku k blues, šansonu.\nNechci mainstream ani pop. Hlavně aby nás to bavilo.\nZkouška je 1x týdně + vystoupení.\nZáklad je zazpívat sólo i dvojhlasy, umět na něco zahrát.\nVěk 25-40 let.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 74,
+      "reasons": [
+        "Praha 5",
+        "lokální networking",
+        "podrobný inzerát"
+      ]
+    },
     {
       "id": "hudebnibazar:785747",
       "title": "HLEDÁM SPOLUHRÁČE",
