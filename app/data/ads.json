@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T10:32:08.443880+00:00",
+  "updatedAt": "2026-12-15T10:41:05.244871+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -322,6 +322,28 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:799391",
+      "title": "Zlín - zpěvák do kapely",
+      "url": "https://hudebnibazar.cz/zlin-zpevak-do-kapely/ID799391/",
+      "date": "2026-12-15T11:33:00+01:00",
+      "location": "Zlín",
+      "author": "O.M",
+      "excerpt": "Hledám kapelu, jsem stylově nevyhraněný, nicméně na pomezí rocku a metalu/nu metalu by to nebylo špatný. Pop/rock trošku energičtější není problém. Zpívám pár let, je mi 39, nyní po delší pauze, takže se hodnotím jako lehce pokročilý začátečník. Je spousta práce přede mnou, nicméně základy mám. Kapela se zkušebnou a zpěvovým…",
+      "description": "Hledám kapelu, jsem stylově nevyhraněný, nicméně na pomezí rocku a metalu/nu metalu by to nebylo špatný. Pop/rock trošku energičtější není problém.\nZpívám pár let, je mi 39, nyní po delší pauze, takže se hodnotím jako lehce pokročilý začátečník. Je spousta práce přede mnou, nicméně základy mám.\nKapela se zkušebnou a zpěvovým apcem vítana. Místo ideálně pouze Zlín.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Nu-metal"
+      ],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 88,
+      "reasons": [
+        "nu metal",
+        "Zlín"
+      ]
+    },
     {
       "id": "hudebnibazar:799373",
       "title": "Sháníme metalového BUBENÍKA z Liberce!",
