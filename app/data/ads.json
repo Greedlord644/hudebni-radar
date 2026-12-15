@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T18:11:01.084124+00:00",
+  "updatedAt": "2026-12-15T18:22:02.285534+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -342,6 +342,28 @@
     }
   ],
   "interesting": [
+    {
+      "id": "bandmate:0a07816d-fcca-4773-a80e-572a68ec8ae9",
+      "title": "HLASITEJ A AGRESIVNÍ KYTARISTA HLEDÁ KAPELU",
+      "url": "https://bandmate.cz/inzerat/hlasitej-a-agresivn-kytarista-hled-kapelu-nA0t9y",
+      "date": "2026-12-15T18:15:56.595538+00:00",
+      "location": "Vrchlabí",
+      "author": "Theo10",
+      "excerpt": "HLASITEJ A AGRESIVNÍ KYTARISTA HLEDÁ KAPELU Čau, jsem kytarista a hledám kapelu nebo hudební projekt, ve kterém bych mohl dál hudebně růst a tvořit vlastní hudbu. Na elektrickou kytaru hraju přes 3 roky. Mám zkušenosti s hraním v kapele, živým vystupováním i tvorbou a skládáním vlastní autorské hudby. Gear na live vystoupení…",
+      "description": "HLASITEJ A AGRESIVNÍ KYTARISTA HLEDÁ KAPELU Čau, jsem kytarista a hledám kapelu nebo hudební projekt, ve kterém bych mohl dál hudebně růst a tvořit vlastní hudbu.\nNa elektrickou kytaru hraju přes 3 roky. Mám zkušenosti s hraním v kapele, živým vystupováním i tvorbou a skládáním vlastní autorské hudby. Gear na live vystoupení mám. Nejbližší je mi metal, ať už death metal, groove metal, nu metal nebo jiné podobné žánry.\nHledám lidi, kteří to s hudbou myslí vážně, chtějí aktivně tvořit a koncertovat.\nOzvěte se. metal kytara",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Nu-metal"
+      ],
+      "isPrague": false,
+      "source": "Bandmate",
+      "score": 88,
+      "reasons": [
+        "nu metal",
+        "Vrchlabí"
+      ]
+    },
     {
       "id": "hudebnibazar:773145",
       "title": "Basák v Praze",
