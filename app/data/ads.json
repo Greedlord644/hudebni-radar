@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-16T08:01:39.031949+00:00",
+  "updatedAt": "2026-12-16T08:11:02.955991+00:00",
   "windowDays": 60,
   "singerSeeking": [
+    {
+      "id": "hudebnibazar:774411",
+      "title": "Hledáme zpěvačku - Praha - HC/punk/pop",
+      "url": "https://hudebnibazar.cz/hledame-zpevacku-praha-hc-punk-pop/ID774411/",
+      "date": "2026-12-16T09:05:00+01:00",
+      "location": "Praha 1",
+      "author": "Lukas.Triska2",
+      "excerpt": "Zakládáme novou kapelu ve složení kytara, basa, bicí. Inspirujeme se kapelou Blood Command. Taková energická směs punku, hardcoru a popu. Máme vlastní zkušebnu v Praze a každý pár let hraní v různých kapelách. Hledáme zpěvačku, která zvládne čistý zpěv, ideálně i scream. Důležitá je pro nás energie, osobnost a chuť aktivně…",
+      "description": "Zakládáme novou kapelu ve složení kytara, basa, bicí. Inspirujeme se kapelou Blood Command. Taková energická směs punku, hardcoru a popu.\nMáme vlastní zkušebnu v Praze a každý pár let hraní v různých kapelách. Hledáme zpěvačku, která zvládne čistý zpěv, ideálně i scream. Důležitá je pro nás energie, osobnost a chuť aktivně tvořit vlastní věci.\nPokud tě to zaujalo, ozvi se. Rádi o sobě řekneme víc.",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=f8cutevXNho"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 62,
+      "reasons": [
+        "kapela hledá zpěv",
+        "Praha 1"
+      ]
+    },
     {
       "id": "hudebnibazar:501977",
       "title": "hledám zpěvačku",
@@ -82,28 +104,6 @@
       "reasons": [
         "kapela hledá zpěv",
         "Praha 9"
-      ]
-    },
-    {
-      "id": "hudebnibazar:774411",
-      "title": "Hledáme zpěvačku - Praha - HC/punk/pop",
-      "url": "https://hudebnibazar.cz/hledame-zpevacku-praha-hc-punk-pop/ID774411/",
-      "date": "2026-12-11T08:35:00+01:00",
-      "location": "Praha 1",
-      "author": "Lukas.Triska2",
-      "excerpt": "Zakládáme novou kapelu ve složení kytara, basa, bicí. Inspirujeme se kapelou Blood Command. Taková energická směs punku, hardcoru a popu. Máme vlastní zkušebnu v Praze a každý pár let hraní v různých kapelách. Hledáme zpěvačku, která zvládne čistý zpěv, ideálně i scream. Důležitá je pro nás energie, osobnost a chuť aktivně…",
-      "description": "Zakládáme novou kapelu ve složení kytara, basa, bicí. Inspirujeme se kapelou Blood Command. Taková energická směs punku, hardcoru a popu.\nMáme vlastní zkušebnu v Praze a každý pár let hraní v různých kapelách. Hledáme zpěvačku, která zvládne čistý zpěv, ideálně i scream. Důležitá je pro nás energie, osobnost a chuť aktivně tvořit vlastní věci.\nPokud tě to zaujalo, ozvi se. Rádi o sobě řekneme víc.",
-      "externalLinks": [
-        "https://www.youtube.com/watch?v=f8cutevXNho"
-      ],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 62,
-      "reasons": [
-        "kapela hledá zpěv",
-        "Praha 1"
       ]
     },
     {
@@ -342,6 +342,30 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:774411",
+      "title": "Hledáme zpěvačku - Praha - HC/punk/pop",
+      "url": "https://hudebnibazar.cz/hledame-zpevacku-praha-hc-punk-pop/ID774411/",
+      "date": "2026-12-16T09:05:00+01:00",
+      "location": "Praha 1",
+      "author": "Lukas.Triska2",
+      "excerpt": "Zakládáme novou kapelu ve složení kytara, basa, bicí. Inspirujeme se kapelou Blood Command. Taková energická směs punku, hardcoru a popu. Máme vlastní zkušebnu v Praze a každý pár let hraní v různých kapelách. Hledáme zpěvačku, která zvládne čistý zpěv, ideálně i scream. Důležitá je pro nás energie, osobnost a chuť aktivně…",
+      "description": "Zakládáme novou kapelu ve složení kytara, basa, bicí. Inspirujeme se kapelou Blood Command. Taková energická směs punku, hardcoru a popu.\nMáme vlastní zkušebnu v Praze a každý pár let hraní v různých kapelách. Hledáme zpěvačku, která zvládne čistý zpěv, ideálně i scream. Důležitá je pro nás energie, osobnost a chuť aktivně tvořit vlastní věci.\nPokud tě to zaujalo, ozvi se. Rádi o sobě řekneme víc.",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=f8cutevXNho"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 86,
+      "reasons": [
+        "Praha 1",
+        "lokální networking",
+        "odkaz na profil / ukázku",
+        "podrobný inzerát"
+      ]
+    },
     {
       "id": "hudebnibazar:795974",
       "title": "!!! Zpěvák!!!",
@@ -1692,30 +1716,6 @@
         "nu-metal",
         "odkaz na profil / ukázku",
         "Kroměříž"
-      ]
-    },
-    {
-      "id": "hudebnibazar:774411",
-      "title": "Hledáme zpěvačku - Praha - HC/punk/pop",
-      "url": "https://hudebnibazar.cz/hledame-zpevacku-praha-hc-punk-pop/ID774411/",
-      "date": "2026-12-11T08:35:00+01:00",
-      "location": "Praha 1",
-      "author": "Lukas.Triska2",
-      "excerpt": "Zakládáme novou kapelu ve složení kytara, basa, bicí. Inspirujeme se kapelou Blood Command. Taková energická směs punku, hardcoru a popu. Máme vlastní zkušebnu v Praze a každý pár let hraní v různých kapelách. Hledáme zpěvačku, která zvládne čistý zpěv, ideálně i scream. Důležitá je pro nás energie, osobnost a chuť aktivně…",
-      "description": "Zakládáme novou kapelu ve složení kytara, basa, bicí. Inspirujeme se kapelou Blood Command. Taková energická směs punku, hardcoru a popu.\nMáme vlastní zkušebnu v Praze a každý pár let hraní v různých kapelách. Hledáme zpěvačku, která zvládne čistý zpěv, ideálně i scream. Důležitá je pro nás energie, osobnost a chuť aktivně tvořit vlastní věci.\nPokud tě to zaujalo, ozvi se. Rádi o sobě řekneme víc.",
-      "externalLinks": [
-        "https://www.youtube.com/watch?v=f8cutevXNho"
-      ],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 86,
-      "reasons": [
-        "Praha 1",
-        "lokální networking",
-        "odkaz na profil / ukázku",
-        "podrobný inzerát"
       ]
     },
     {
