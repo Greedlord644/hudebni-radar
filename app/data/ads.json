@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:11:13.258982+00:00",
+  "updatedAt": "2026-12-16T20:21:07.498475+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -342,6 +342,30 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:799680",
+      "title": "pop, dance projekt - spojit síly",
+      "url": "https://hudebnibazar.cz/pop-dance-projekt-spojit-sily/ID799680/",
+      "date": "2026-12-16T21:19:00+01:00",
+      "location": "Praha 9",
+      "author": "V.G",
+      "excerpt": "ahoj, někdo popíkový, taneční.... spojit síly - jen vlastní tvorba, +- jako erasure, pet shop boys... :-) https://www.youtube.com/@allthevogue1992/videos",
+      "description": "ahoj,\nněkdo popíkový, taneční.... spojit síly - jen vlastní tvorba, +- jako erasure, pet shop boys... :-)\nhttps://www.youtube.com/@allthevogue1992/videos",
+      "externalLinks": [
+        "https://www.youtube.com/@allthevogue1992/videos",
+        "https://instagram.com/allthevogue1992"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 84,
+      "reasons": [
+        "Praha 9",
+        "lokální networking",
+        "odkaz na profil / ukázku"
+      ]
+    },
     {
       "id": "hudebnibazar:799675",
       "title": "hledame spoluhrace do slam/brutal death metal kapely(Praha)",
