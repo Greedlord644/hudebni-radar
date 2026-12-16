@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T13:21:04.617635+00:00",
+  "updatedAt": "2026-12-16T13:31:19.060765+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -342,6 +342,49 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:784806",
+      "title": "HLEDÁM AUTORSKÝ BAND",
+      "url": "https://hudebnibazar.cz/hledam-autorsky-band/ID784806/",
+      "date": "2026-12-16T14:26:00+01:00",
+      "location": "Praha 4",
+      "author": "Gogen.77",
+      "excerpt": "Pokud vám chybí nebo naopak překáží kytarista ve zkušeném ROCK-bandu, tak ho ochotně nahradím. Jen aktivní kapely z Prahy.",
+      "description": "Pokud vám chybí nebo naopak překáží kytarista ve zkušeném ROCK-bandu, tak ho ochotně nahradím.\nJen aktivní kapely z Prahy.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 69,
+      "reasons": [
+        "Praha 4",
+        "lokální networking"
+      ]
+    },
+    {
+      "id": "hudebnibazar:788736",
+      "title": "NOVĚ VZNIKAJÍCÍ KAPELA HLEDÁ KYTARU",
+      "url": "https://hudebnibazar.cz/nove-vznikajici-kapela-hleda-kytaru/ID788736/",
+      "date": "2026-12-16T14:21:00+01:00",
+      "location": "Praha 4",
+      "author": "Martin.Nemec4",
+      "excerpt": "Nově vzniklá skupina vyzrálých muzikantů, kteří po delší době oprašují své nádobíčko, hledá do svých řad kouzelníka s elektrickou kytarou. Hrajeme spíše pomalejší alternativní rock ve folkovém pojetí. Různorodá dynamika, melancholické melodie a české texty. Pomalu, rychle, potichu, nahlas. Praha, 35-55let zkoušky v Praze na…",
+      "description": "Nově vzniklá skupina vyzrálých muzikantů, kteří po delší době oprašují své nádobíčko, hledá do svých řad kouzelníka s elektrickou kytarou. Hrajeme spíše pomalejší alternativní rock ve folkovém pojetí. Různorodá dynamika, melancholické melodie a české texty. Pomalu, rychle, potichu, nahlas.\nPraha, 35-55let\nzkoušky v Praze na Kačerově\nNAŠE TVORBA VYCHÁZÍ Z DEMO NAHRÁVEK VIZ ODKAZ NÍŽE",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Alt-rock",
+        "Emo"
+      ],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 94,
+      "reasons": [
+        "alternativní rock",
+        "Praha 4"
+      ]
+    },
     {
       "id": "hudebnibazar:765094",
       "title": "Baskytara wanted!",
@@ -1650,26 +1693,6 @@
       ]
     },
     {
-      "id": "hudebnibazar:784806",
-      "title": "HLEDÁM AUTORSKÝ BAND",
-      "url": "https://hudebnibazar.cz/hledam-autorsky-band/ID784806/",
-      "date": "2026-12-11T14:05:00+01:00",
-      "location": "Praha 4",
-      "author": "Gogen.77",
-      "excerpt": "Pokud vám chybí nebo naopak překáží kytarista ve zkušeném ROCK-bandu, tak ho ochotně nahradím. Jen aktivní kapely z Prahy.",
-      "description": "Pokud vám chybí nebo naopak překáží kytarista ve zkušeném ROCK-bandu, tak ho ochotně nahradím.\nJen aktivní kapely z Prahy.",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 69,
-      "reasons": [
-        "Praha 4",
-        "lokální networking"
-      ]
-    },
-    {
       "id": "hudebnibazar:762845",
       "title": "Extreme vocalist is looking for a band",
       "url": "https://hudebnibazar.cz/extreme-vocalist-is-looking-for-a-band/ID762845/",
@@ -1988,29 +2011,6 @@
       "reasons": [
         "nu-metal",
         "Hodonín"
-      ]
-    },
-    {
-      "id": "hudebnibazar:788736",
-      "title": "NOVĚ VZNIKAJÍCÍ KAPELA HLEDÁ KYTARU",
-      "url": "https://hudebnibazar.cz/nove-vznikajici-kapela-hleda-kytaru/ID788736/",
-      "date": "2026-12-08T12:21:00+01:00",
-      "location": "Praha 4",
-      "author": "Martin.Nemec4",
-      "excerpt": "Nově vzniklá skupina vyzrálých muzikantů, kteří po delší době oprašují své nádobíčko, hledá do svých řad kouzelníka s elektrickou kytarou. Hrajeme spíše pomalejší alternativní rock ve folkovém pojetí. Různorodá dynamika, melancholické melodie a české texty. Pomalu, rychle, potichu, nahlas. Praha, 35-55let zkoušky v Praze na…",
-      "description": "Nově vzniklá skupina vyzrálých muzikantů, kteří po delší době oprašují své nádobíčko, hledá do svých řad kouzelníka s elektrickou kytarou. Hrajeme spíše pomalejší alternativní rock ve folkovém pojetí. Různorodá dynamika, melancholické melodie a české texty. Pomalu, rychle, potichu, nahlas.\nPraha, 35-55let\nzkoušky v Praze na Kačerově\nNAŠE TVORBA VYCHÁZÍ Z DEMO NAHRÁVEK VIZ ODKAZ NÍŽE",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [
-        "Alt-rock",
-        "Emo"
-      ],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 94,
-      "reasons": [
-        "alternativní rock",
-        "Praha 4"
       ]
     },
     {
