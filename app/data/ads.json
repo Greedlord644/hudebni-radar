@@ -1,27 +1,7 @@
 {
-  "updatedAt": "2026-12-16T05:21:12.322534+00:00",
+  "updatedAt": "2026-12-16T05:39:09.604889+00:00",
   "windowDays": 60,
   "singerSeeking": [
-    {
-      "id": "hudebnibazar:501977",
-      "title": "hledám zpěvačku",
-      "url": "https://hudebnibazar.cz/hledam-zpevacku/ID501977/",
-      "date": "2026-12-15T12:57:00+01:00",
-      "location": "Praha 5",
-      "author": "J.M5",
-      "excerpt": "Jsi zpěvačka, co umí zpívat a chtěla by spoluzpívat mé autorské písně a přinést do nich zajímavé nápady? Nebojíš se vystupovat a máš chuť tvořit společně nové písně? Je na nás, jestli tomu dáme kabát jen akusticky kytarový, nebo zabrousíme od lidovky a folku k blues, šansonu. Nechci mainstream ani pop. Hlavně aby nás to bavilo.…",
-      "description": "Jsi zpěvačka, co umí zpívat a chtěla by spoluzpívat mé autorské písně a přinést do nich zajímavé nápady? Nebojíš se vystupovat a máš chuť tvořit společně nové písně?\nJe na nás, jestli tomu dáme kabát jen akusticky kytarový, nebo zabrousíme od lidovky a folku k blues, šansonu.\nNechci mainstream ani pop. Hlavně aby nás to bavilo.\nZkouška je 1x týdně + vystoupení.\nZáklad je zazpívat sólo i dvojhlasy, umět na něco zahrát.\nVěk 25-40 let.",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 67,
-      "reasons": [
-        "kapela hledá zpěv",
-        "Praha 5"
-      ]
-    },
     {
       "id": "bandmate:889b896e-8538-43a5-ae20-1fe09fd52d46",
       "title": "Zpěvačka hledá spoluhráče v Praze | jazz, soul a pop",
@@ -391,27 +371,6 @@
       ]
     },
     {
-      "id": "hudebnibazar:769759",
-      "title": "Hledám pohodové rockery...",
-      "url": "https://hudebnibazar.cz/hledam-pohodove-rockery/ID769759/",
-      "date": "2026-12-15T20:00:00+01:00",
-      "location": "Uherské Hradiště",
-      "author": "Rob.Do",
-      "excerpt": "Amatérský kytarista hledá druhou kytaru,zpěv,bas.kytaru,bicí,,rock-metal .. .. zatím jako záliba a poté i snad menší vystoupení na podiu..Preferuji vlastní tvorbu a společné hudební nápady, nechci hrát ,,karaoke ,\"..na věku nezáleží.+-40..Zkušebna k dispozici ..Napajedla-okolí Zlín-UH.flexibilita,. -mám již dokončeno několik…",
-      "description": "Amatérský kytarista hledá druhou kytaru,zpěv,bas.kytaru,bicí,,rock-metal ..\n.. zatím jako záliba a poté i snad menší vystoupení na podiu..Preferuji vlastní tvorbu a společné hudební nápady, nechci hrát ,,karaoke ,\"..na věku nezáleží.+-40..Zkušebna k dispozici ..Napajedla-okolí Zlín-UH.flexibilita,.\n-mám již dokončeno několik skladeb =vlastní texty,.viz.videa=není nutno vše toto hrát,jen se inspirovat...\n= vše společně dopilovat , možno i přitvrdit...\nstylově něco kolem- JUDAS..,..SABAT,..IRON...,MEGAD..UDO,ale i DOGA atd...\nmalá ukázka náznaku stylu hudby,..\npokud ti bude vyhovovat ,tak volej ,piš,...\nVíce videí na odkazu..Zdůůř Ruda,..",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 72,
-      "reasons": [
-        "podrobný inzerát",
-        "jasný projekt / zkušenosti",
-        "Uherské Hradiště"
-      ]
-    },
-    {
       "id": "bandmate:704ca91d-1543-4eec-8b5f-3c85bc6a890a",
       "title": "Experienced Guitarist Looking for a Melodic Metal, Metal / Rock Band in Prague",
       "url": "https://bandmate.cz/inzerat/experienced-guitarist-looking-for-a-melodic-metal-metal-rock-Yzuudo",
@@ -456,28 +415,6 @@
       "reasons": [
         "nu metal",
         "Vrchlabí"
-      ]
-    },
-    {
-      "id": "hudebnibazar:773145",
-      "title": "Basák v Praze",
-      "url": "https://hudebnibazar.cz/basak-v-praze/ID773145/",
-      "date": "2026-12-15T17:11:00+01:00",
-      "location": "Praha 4",
-      "author": "Petr.P",
-      "excerpt": "Basák z Prahy pokukuje po kapele nebo projektu na méně časté hraní (Nedávám zkoušní 1x týdně, ale hraju, cvičím a je na mě spoleh;) Baví mě melodické věci (rock, pop, soul, jazz), ale nebráním se ani alternativě (post-rock, grunge, hip-hop, blues). P.S. Nedávám zkoušní 1x týdně, ale hraju, cvičím a je na mě spoleh;)",
-      "description": "Basák z Prahy pokukuje po kapele nebo projektu na méně časté hraní (Nedávám zkoušní 1x týdně, ale hraju, cvičím a je na mě spoleh;)\nBaví mě melodické věci (rock, pop, soul, jazz), ale nebráním se ani alternativě (post-rock, grunge, hip-hop, blues).\nP.S. Nedávám zkoušní 1x týdně, ale hraju, cvičím a je na mě spoleh;)",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [
-        "Grunge"
-      ],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 63,
-      "reasons": [
-        "grunge",
-        "Praha 4"
       ]
     },
     {
@@ -528,47 +465,6 @@
       ]
     },
     {
-      "id": "hudebnibazar:501977",
-      "title": "hledám zpěvačku",
-      "url": "https://hudebnibazar.cz/hledam-zpevacku/ID501977/",
-      "date": "2026-12-15T12:57:00+01:00",
-      "location": "Praha 5",
-      "author": "J.M5",
-      "excerpt": "Jsi zpěvačka, co umí zpívat a chtěla by spoluzpívat mé autorské písně a přinést do nich zajímavé nápady? Nebojíš se vystupovat a máš chuť tvořit společně nové písně? Je na nás, jestli tomu dáme kabát jen akusticky kytarový, nebo zabrousíme od lidovky a folku k blues, šansonu. Nechci mainstream ani pop. Hlavně aby nás to bavilo.…",
-      "description": "Jsi zpěvačka, co umí zpívat a chtěla by spoluzpívat mé autorské písně a přinést do nich zajímavé nápady? Nebojíš se vystupovat a máš chuť tvořit společně nové písně?\nJe na nás, jestli tomu dáme kabát jen akusticky kytarový, nebo zabrousíme od lidovky a folku k blues, šansonu.\nNechci mainstream ani pop. Hlavně aby nás to bavilo.\nZkouška je 1x týdně + vystoupení.\nZáklad je zazpívat sólo i dvojhlasy, umět na něco zahrát.\nVěk 25-40 let.",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 74,
-      "reasons": [
-        "Praha 5",
-        "lokální networking",
-        "podrobný inzerát"
-      ]
-    },
-    {
-      "id": "hudebnibazar:785747",
-      "title": "HLEDÁM SPOLUHRÁČE",
-      "url": "https://hudebnibazar.cz/hledam-spoluhrace/ID785747/",
-      "date": "2026-12-15T12:05:00+01:00",
-      "location": "Praha 4",
-      "author": "Gogen.77",
-      "excerpt": "Jsem kytarista a hledám spoluhráče... ( tím myslím, hotovou kapelu.) Mám solidní zkušenosti, vybavení a hlavně chuť dělat kvalitní, autorskou muziku. (ROCK/HARD) Lokalita Praha",
-      "description": "Jsem kytarista a hledám spoluhráče...\n( tím myslím, hotovou kapelu.)\nMám solidní zkušenosti, vybavení a hlavně chuť dělat kvalitní, autorskou muziku. (ROCK/HARD)\nLokalita Praha",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 69,
-      "reasons": [
-        "Praha 4",
-        "lokální networking"
-      ]
-    },
-    {
       "id": "hudebnibazar:799391",
       "title": "Zlín - zpěvák do kapely",
       "url": "https://hudebnibazar.cz/zlin-zpevak-do-kapely/ID799391/",
@@ -588,35 +484,6 @@
       "reasons": [
         "nu metal",
         "Zlín"
-      ]
-    },
-    {
-      "id": "hudebnibazar:799373",
-      "title": "Sháníme metalového BUBENÍKA z Liberce!",
-      "url": "https://hudebnibazar.cz/shanime-metaloveho-bubenika-z-liberce/ID799373/",
-      "date": "2026-12-15T09:37:00+01:00",
-      "location": "Liberec",
-      "author": "Borivoj.Netusil",
-      "excerpt": "Jsme relativně čerstvé složená matalová kapela a potřebujem bubeníka. Hrajeme mix různých metalových žánrů, spíš agresivní, ale není to vždycky stejný. Stačí mít základy za sebou a umět double kick. V případě zájmu pište na: e-mail: Ig: https://www.instagram.com/vo8um?dmpr=MXI1bjdieGYxMHY1cw== Tady ještě odkaz na demo nahrávky…",
-      "description": "Jsme relativně čerstvé složená matalová kapela a potřebujem bubeníka. Hrajeme mix různých metalových žánrů, spíš agresivní, ale není to vždycky stejný. Stačí mít základy za sebou a umět double kick.\nV případě zájmu pište na:\ne-mail:\nIg: https://www.instagram.com/vo8um?dmpr=MXI1bjdieGYxMHY1cw==\nTady ještě odkaz na demo nahrávky a noty.\nhttps://www.bandlab.com/vosum_blud/albums/af38af88-413b-f111-8ef3-6045bd2d91c7\nhttps://www.songsterr.com/a/wsa/vo8um-tabs-a463829",
-      "externalLinks": [
-        "https://www.instagram.com/vo8um?dmpr=MXI1bjdieGYxMHY1cw==",
-        "https://www.bandlab.com/vosum_blud/albums/af38af88-413b-f111-8ef3-6045bd2d91c7",
-        "https://www.songsterr.com/a/wsa/vo8um-tabs-a463829",
-        "https://instagram.com/https",
-        "https://instagram.com/.com"
-      ],
-      "influences": [],
-      "genres": [
-        "Emo"
-      ],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 77,
-      "reasons": [
-        "emo",
-        "odkaz na profil / ukázku",
-        "Liberec"
       ]
     },
     {
