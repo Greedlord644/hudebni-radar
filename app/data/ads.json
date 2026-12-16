@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T09:32:47.102908+00:00",
+  "updatedAt": "2026-12-16T09:41:06.889986+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -342,6 +342,31 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:799534",
+      "title": "Hledáme zpěv, baskytaru a klávesy do alt. rockové kapely !",
+      "url": "https://hudebnibazar.cz/hledame-zpev-baskytaru-a-klavesy-do-alt-rockove-kapely/ID799534/",
+      "date": "2026-12-16T10:32:00+01:00",
+      "location": "Praha 10",
+      "author": "Filip.Beranek",
+      "excerpt": "Ahoj! Jsme začínající muzikanti a do nově vznikající kapely v Praze hledáme muzikanty ve věku přibližně 15–16 let. Chceme hrát rock a alternativní rock. V sestavě máme místo pro elektrickou kytaru, baskytaru a klávesy nebo zpěv. Pokud tě některá z těchto pozic zajímá, napiš nám, na co hraješ, jak dlouho se hudbě věnuješ. Pak se…",
+      "description": "Ahoj! Jsme začínající muzikanti a do nově vznikající kapely v Praze hledáme muzikanty ve věku přibližně 15–16 let. Chceme hrát rock a alternativní rock. V sestavě máme místo pro elektrickou kytaru, baskytaru a klávesy nebo zpěv.\nPokud tě některá z těchto pozic zajímá, napiš nám, na co hraješ, jak dlouho se hudbě věnuješ. Pak se můžeme dohodnout na první společné zkoušce…\nDole najdeš odkaz na můj drum cover…",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=sRvUWAXtaqI"
+      ],
+      "influences": [],
+      "genres": [
+        "Alt-rock"
+      ],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 100,
+      "reasons": [
+        "alternativní rock",
+        "odkaz na profil / ukázku",
+        "Praha 10"
+      ]
+    },
     {
       "id": "hudebnibazar:727629",
       "title": "Kytarista / kytaristka do kapely Rousing Numbers",
