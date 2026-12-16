@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:31:57.689578+00:00",
+  "updatedAt": "2026-12-16T19:41:02.775244+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -342,6 +342,46 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:799675",
+      "title": "hledame spoluhrace do slam/brutal death metal kapely(Praha)",
+      "url": "https://hudebnibazar.cz/hledame-spoluhrace-do-slam-brutal-death-metal-kapely-praha/ID799675/",
+      "date": "2026-12-16T20:36:00+01:00",
+      "location": "Praha 7",
+      "author": "Max.Iii",
+      "excerpt": "kytara a vokal, hledame druhou kyratu, basu a bici. pravidelne zkousky v praze, a tvoreni vlastniho materialu",
+      "description": "kytara a vokal, hledame druhou kyratu, basu a bici. pravidelne zkousky v praze, a tvoreni vlastniho materialu",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 66,
+      "reasons": [
+        "Praha 7",
+        "lokální networking"
+      ]
+    },
+    {
+      "id": "bandmate:64b099e5-d098-4b37-ac9e-5ed6e555c9cb",
+      "title": "hledame spoluhrace do slam/brutal death metal kapely (Praha)",
+      "url": "https://bandmate.cz/inzerat/hledame-spoluhrace-do-slam-brutal-death-metal-kapely-praha-olBOf8",
+      "date": "2026-12-16T19:35:47.20209+00:00",
+      "location": "Praha",
+      "author": "max",
+      "excerpt": "hledame spoluhrace do slam/brutal death metal kapely (Praha) kytara a vokal, hledame druhou kyratu, basu a bici. pravidelne zkousky v praze, a tvoreni vlastniho materialu. metal",
+      "description": "hledame spoluhrace do slam/brutal death metal kapely (Praha) kytara a vokal, hledame druhou kyratu, basu a bici. pravidelne zkousky v praze, a tvoreni vlastniho materialu. metal",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Bandmate",
+      "score": 66,
+      "reasons": [
+        "Praha",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:784023",
       "title": "Hledám kapelu. Hard Rock!",
