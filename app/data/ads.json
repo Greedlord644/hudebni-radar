@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:21:01.922806+00:00",
+  "updatedAt": "2026-12-16T17:31:22.707225+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -342,6 +342,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:784023",
+      "title": "Hledám kapelu. Hard Rock!",
+      "url": "https://hudebnibazar.cz/hledam-kapelu-hard-rock/ID784023/",
+      "date": "2026-12-16T18:21:00+01:00",
+      "location": "Praha 4",
+      "author": "Allen.Novak",
+      "excerpt": "Cuss Jsem kytarista, je mi 19, hraju cca 2 roky. Chci založit kapelu a za měsíc jet na celosvětovou turné. Žánrově jsem zaměřen na 70-80s Hard Rock. Nejvíc mě inspirují: Guns N’ Roses, Mötley Crüe, Led Zeppelin, Def Leppard, KISS apod. cekam na vase odpovedi",
+      "description": "Cuss\nJsem kytarista, je mi 19, hraju cca 2 roky.\nChci založit kapelu a za měsíc jet na celosvětovou turné.\nŽánrově jsem zaměřen na 70-80s Hard Rock. Nejvíc mě inspirují: Guns N’ Roses, Mötley Crüe, Led Zeppelin, Def Leppard, KISS apod.\ncekam na vase odpovedi",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 66,
+      "reasons": [
+        "Praha 4",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:784806",
       "title": "HLEDÁM AUTORSKÝ BAND",
@@ -2062,26 +2082,6 @@
       "reasons": [
         "hledá produkci / pomoc se skladbami",
         "Chomutov"
-      ]
-    },
-    {
-      "id": "hudebnibazar:784023",
-      "title": "Hledám kapelu. Hard Rock!",
-      "url": "https://hudebnibazar.cz/hledam-kapelu-hard-rock/ID784023/",
-      "date": "2026-12-07T21:55:00+01:00",
-      "location": "Praha 4",
-      "author": "Allen.Novak",
-      "excerpt": "Cuss Jsem kytarista, je mi 19, hraju cca 2 roky. Chci založit kapelu a za měsíc jet na celosvětovou turné. Žánrově jsem zaměřen na 70-80s Hard Rock. Nejvíc mě inspirují: Guns N’ Roses, Mötley Crüe, Led Zeppelin, Def Leppard, KISS apod. cekam na vase odpovedi",
-      "description": "Cuss\nJsem kytarista, je mi 19, hraju cca 2 roky.\nChci založit kapelu a za měsíc jet na celosvětovou turné.\nŽánrově jsem zaměřen na 70-80s Hard Rock. Nejvíc mě inspirují: Guns N’ Roses, Mötley Crüe, Led Zeppelin, Def Leppard, KISS apod.\ncekam na vase odpovedi",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 66,
-      "reasons": [
-        "Praha 4",
-        "lokální networking"
       ]
     },
     {
