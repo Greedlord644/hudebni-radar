@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:21:16.699736+00:00",
+  "updatedAt": "2026-12-17T21:31:21.862158+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -365,6 +365,33 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:799849",
+      "title": "Hledá se bubeník",
+      "url": "https://hudebnibazar.cz/hleda-se-bubenik/ID799849/",
+      "date": "2026-12-17T22:25:00+01:00",
+      "location": "České Budějovice",
+      "author": "Daniel.Blahout",
+      "excerpt": "Popis inzerátu Hledám bubeníka do kapely s mou vlastní tvorbou. Žánr je spíš rock - crossover, trochu i pop/rock. V případě zájmu mi prosím volejte na Tady je odkaz na mou hudbu. https://m.youtube.com/@danielblahout2708/video…",
+      "description": "Popis inzerátu\nHledám bubeníka do kapely s mou vlastní tvorbou. Žánr je spíš rock - crossover, trochu i pop/rock. V případě zájmu mi prosím volejte na Tady je odkaz na mou hudbu.\nhttps://m.youtube.com/@danielblahout2708/video\nhttps://open.spotify.com/album/0mpXtELL8nwRZe7r5Tj1ms?si=nvlZvyxET7iMX-t5zoL1Xw&utm_source=copy-link&sci=spotify%3Acard-config%3A5Q5VTitA9JXWNp7ZuLHM1r",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=wVt1r7q12Oc",
+        "https://m.youtube.com/@danielblahout2708/video",
+        "https://open.spotify.com/album/0mpXtELL8nwRZe7r5Tj1ms?si=nvlZvyxET7iMX-t5zoL1Xw&utm_source=copy-link&sci=spotify%3Acard-config%3A5Q5VTitA9JXWNp7ZuLHM1r",
+        "https://instagram.com/danielblahout2708"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 84,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "odkaz na profil / ukázku",
+        "České Budějovice"
+      ]
+    },
     {
       "id": "hudebnibazar:792501",
       "title": "KAPELA HLEDÁ BUBENÍKA/BASÁKA",
