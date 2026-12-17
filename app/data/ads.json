@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:21:16.115145+00:00",
+  "updatedAt": "2026-12-17T11:31:24.664611+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -367,6 +367,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:785807",
+      "title": "VOLNÝ KYTARISTA",
+      "url": "https://hudebnibazar.cz/volny-kytarista/ID785807/",
+      "date": "2026-12-17T12:22:00+01:00",
+      "location": "Praha 4",
+      "author": "Gogen.77",
+      "excerpt": "Hledám schopné muzikanty (kapelu) co tvoří nebo chtějí tvořit, pouze vlastní muziku... (Hard Rock / Sofistikovaný Metal) Jen Praha.",
+      "description": "Hledám schopné muzikanty (kapelu) co tvoří nebo chtějí tvořit, pouze vlastní muziku...\n(Hard Rock / Sofistikovaný Metal)\nJen Praha.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 66,
+      "reasons": [
+        "Praha 4",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:772011",
       "title": "Hledám zpěváka/zpěvačku - Praha",
@@ -1763,26 +1783,6 @@
         "lokální networking",
         "odkaz na profil / ukázku",
         "podrobný inzerát"
-      ]
-    },
-    {
-      "id": "hudebnibazar:785807",
-      "title": "VOLNÝ KYTARISTA",
-      "url": "https://hudebnibazar.cz/volny-kytarista/ID785807/",
-      "date": "2026-12-12T09:16:00+01:00",
-      "location": "Praha 4",
-      "author": "Gogen.77",
-      "excerpt": "Hledám schopné muzikanty (kapelu) co tvoří nebo chtějí tvořit, pouze vlastní muziku... (Hard Rock / Sofistikovaný Metal) Jen Praha.",
-      "description": "Hledám schopné muzikanty (kapelu) co tvoří nebo chtějí tvořit, pouze vlastní muziku...\n(Hard Rock / Sofistikovaný Metal)\nJen Praha.",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 66,
-      "reasons": [
-        "Praha 4",
-        "lokální networking"
       ]
     },
     {
