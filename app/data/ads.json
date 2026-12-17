@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:01:31.564158+00:00",
+  "updatedAt": "2026-12-17T12:11:03.943875+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -543,8 +543,8 @@
       "date": "2026-12-16T21:19:00+01:00",
       "location": "Praha 9",
       "author": "V.G",
-      "excerpt": "ahoj, někdo popíkový, taneční.... spojit síly - jen vlastní tvorba, +- jako erasure, pet shop boys... :-) https://www.youtube.com/@allthevogue1992/videos",
-      "description": "ahoj,\nněkdo popíkový, taneční.... spojit síly - jen vlastní tvorba, +- jako erasure, pet shop boys... :-)\nhttps://www.youtube.com/@allthevogue1992/videos",
+      "excerpt": "ahoj, někdo popíkový, taneční.... spojit síly - jen vlastní tvorba, +- jako erasure, pet shop boys, roxette... :-) https://www.youtube.com/@allthevogue1992/videos",
+      "description": "ahoj,\nněkdo popíkový, taneční.... spojit síly - jen vlastní tvorba, +- jako erasure, pet shop boys, roxette... :-)\nhttps://www.youtube.com/@allthevogue1992/videos",
       "externalLinks": [
         "https://www.youtube.com/@allthevogue1992/videos",
         "https://instagram.com/allthevogue1992"
@@ -6685,30 +6685,6 @@
         "grunge",
         "odkaz na profil / ukázku",
         "Praha 3"
-      ]
-    },
-    {
-      "id": "hudebnibazar:788351",
-      "title": "Hledáme zpěv",
-      "url": "https://hudebnibazar.cz/hledame-zpev/ID788351/",
-      "date": "2026-10-18T14:08:00+02:00",
-      "location": "Brno",
-      "author": "Lumir.Krampl",
-      "excerpt": "? KRAHOŠ HLEDÁ ZPĚVÁKA / ZPĚVAČKU! ? Jsme rocková kapela Krahoš z Rajhradu, na scéně už 25 let. Věnujeme se převážně vlastní tvorbě. Do svých řad hledáme zpěváka nebo zpěvačku. ? Lokalita: Brno-venkov",
-      "description": "? KRAHOŠ HLEDÁ ZPĚVÁKA / ZPĚVAČKU! ?\nJsme rocková kapela Krahoš z Rajhradu, na scéně už 25 let. Věnujeme se převážně vlastní tvorbě.\nDo svých řad hledáme zpěváka nebo zpěvačku.\n? Lokalita: Brno-venkov",
-      "externalLinks": [
-        "https://www.youtube.com/watch?v=r_AQAZKutZE&list=RDr_AQAZKutZE&start_radio=1&pp=ygUHa3JhaG_FoaAHAQ%3D%3D"
-      ],
-      "influences": [],
-      "genres": [],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 75,
-      "reasons": [
-        "podrobný inzerát",
-        "jasný projekt / zkušenosti",
-        "odkaz na profil / ukázku",
-        "Brno"
       ]
     }
   ]
