@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:41:07.281659+00:00",
+  "updatedAt": "2026-12-17T19:51:09.093859+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -365,6 +365,32 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:798640",
+      "title": "Hledáme bubeníka",
+      "url": "https://hudebnibazar.cz/hledame-bubenika/ID798640/",
+      "date": "2026-12-17T20:45:00+01:00",
+      "location": "Praha 4",
+      "author": "Lukas.Sustr2",
+      "excerpt": "Ahoj, jsme dva dobří kytaristi (18,20 let) a chtěli bychom založit kapelu. Chtěli bychom hrát autorskou tvorbu, žánru jsme docela otevření, v okruhu třeba punk, grunge, punkrock, psychadelic, klidně i noiserock... Máme plně vybavenou zkušebnu na Vyšehradě pár kroků od metra. Na baskytaristu bychom pár kontaktů měli. Jestli to…",
+      "description": "Ahoj, jsme dva dobří kytaristi (18,20 let) a chtěli bychom založit kapelu. Chtěli bychom hrát autorskou tvorbu, žánru jsme docela otevření, v okruhu třeba punk, grunge, punkrock, psychadelic, klidně i noiserock... Máme plně vybavenou zkušebnu na Vyšehradě pár kroků od metra. Na baskytaristu bychom pár kontaktů měli. Jestli to chceš zkusit tak určo napiš.\nČíslo:\nInsta: tk0hl3r18",
+      "externalLinks": [
+        "https://instagram.com/tk0hl3r18"
+      ],
+      "influences": [],
+      "genres": [
+        "Grunge"
+      ],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 78,
+      "reasons": [
+        "grunge",
+        "odkaz na profil / ukázku",
+        "vlastní tvorba",
+        "Praha 4"
+      ]
+    },
     {
       "id": "hudebnibazar:761523",
       "title": "Zpěvačka hledá kapelu :)",
@@ -2001,32 +2027,6 @@
         "odkaz na profil / ukázku",
         "vlastní tvorba",
         "Hradec Králové"
-      ]
-    },
-    {
-      "id": "hudebnibazar:798640",
-      "title": "Hledáme bubeníka",
-      "url": "https://hudebnibazar.cz/hledame-bubenika/ID798640/",
-      "date": "2026-12-11T11:54:00+01:00",
-      "location": "Praha 4",
-      "author": "Lukas.Sustr2",
-      "excerpt": "Ahoj, jsme dva dobří kytaristi (18,20 let) a chtěli bychom založit kapelu. Chtěli bychom hrát autorskou tvorbu, žánru jsme docela otevření, v okruhu třeba punk, grunge, punkrock, psychadelic, klidně i noiserock... Máme plně vybavenou zkušebnu na Vyšehradě pár kroků od metra. Na baskytaristu bychom pár kontaktů měli. Jestli to…",
-      "description": "Ahoj, jsme dva dobří kytaristi (18,20 let) a chtěli bychom založit kapelu. Chtěli bychom hrát autorskou tvorbu, žánru jsme docela otevření, v okruhu třeba punk, grunge, punkrock, psychadelic, klidně i noiserock... Máme plně vybavenou zkušebnu na Vyšehradě pár kroků od metra. Na baskytaristu bychom pár kontaktů měli. Jestli to chceš zkusit tak určo napiš.\nČíslo:\nInsta: tk0hl3r18",
-      "externalLinks": [
-        "https://instagram.com/tk0hl3r18"
-      ],
-      "influences": [],
-      "genres": [
-        "Grunge"
-      ],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 78,
-      "reasons": [
-        "grunge",
-        "odkaz na profil / ukázku",
-        "vlastní tvorba",
-        "Praha 4"
       ]
     },
     {
