@@ -1,7 +1,27 @@
 {
-  "updatedAt": "2026-12-17T12:31:42.201899+00:00",
+  "updatedAt": "2026-12-17T12:41:31.306634+00:00",
   "windowDays": 60,
   "singerSeeking": [
+    {
+      "id": "hudebnibazar:787060",
+      "title": "Hledáme zpěváka (s kytarou)",
+      "url": "https://hudebnibazar.cz/hledame-zpevaka-s-kytarou/ID787060/",
+      "date": "2026-12-17T13:34:00+01:00",
+      "location": "Praha 4",
+      "author": "B.G",
+      "excerpt": "Basa, housle, el. kytara, harp, mandolina čekají na zpěváka do country, folku, blues a dalších stylů, s vlastním kytarovým doprovodem (akustickou kytarou). Stačí nám úroveň dobrá amatérská, podpoříme tě instrumentálně sólově - hlavně že rád zpíváš a bydlíš také v Praze (ideálně P4, P10, P11 a okolí ) a byl bys se svou účastí…",
+      "description": "Basa, housle, el. kytara, harp, mandolina čekají na zpěváka do country, folku, blues a dalších stylů, s vlastním kytarovým doprovodem (akustickou kytarou). Stačí nám úroveň dobrá amatérská, podpoříme tě instrumentálně sólově - hlavně že rád zpíváš a bydlíš také v Praze (ideálně P4, P10, P11 a okolí ) a byl bys se svou účastí většinou časově v pohodě (podle potřeby cca 2x až 4x měsíčně). Jde především o vlastní zábavu, nezkouší se - není třeba, máme něco už za sebou, jsme starší ročníky ... Praha",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 62,
+      "reasons": [
+        "kapela hledá zpěv",
+        "Praha 4"
+      ]
+    },
     {
       "id": "hudebnibazar:772011",
       "title": "Hledám zpěváka/zpěvačku - Praha",
@@ -89,26 +109,6 @@
       "reasons": [
         "zpěvák hledá kapelu",
         "Praha"
-      ]
-    },
-    {
-      "id": "hudebnibazar:787060",
-      "title": "Hledáme zpěváka (s kytarou)",
-      "url": "https://hudebnibazar.cz/hledame-zpevaka-s-kytarou/ID787060/",
-      "date": "2026-12-12T12:18:00+01:00",
-      "location": "Praha 4",
-      "author": "B.G",
-      "excerpt": "Basa, housle, el. kytara, harp, mandolina čekají na zpěváka do country, folku, blues a dalších stylů, s vlastním kytarovým doprovodem (akustickou kytarou). Stačí nám úroveň dobrá amatérská, podpoříme tě instrumentálně sólově - hlavně že rád zpíváš a bydlíš také v Praze (ideálně P4, P10, P11 a okolí ) a byl bys se svou účastí…",
-      "description": "Basa, housle, el. kytara, harp, mandolina čekají na zpěváka do country, folku, blues a dalších stylů, s vlastním kytarovým doprovodem (akustickou kytarou). Stačí nám úroveň dobrá amatérská, podpoříme tě instrumentálně sólově - hlavně že rád zpíváš a bydlíš také v Praze (ideálně P4, P10, P11 a okolí ) a byl bys se svou účastí většinou časově v pohodě (podle potřeby cca 2x až 4x měsíčně). Jde především o vlastní zábavu, nezkouší se - není třeba, máme něco už za sebou, jsme starší ročníky ... Praha",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 62,
-      "reasons": [
-        "kapela hledá zpěv",
-        "Praha 4"
       ]
     },
     {
@@ -367,6 +367,27 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:787060",
+      "title": "Hledáme zpěváka (s kytarou)",
+      "url": "https://hudebnibazar.cz/hledame-zpevaka-s-kytarou/ID787060/",
+      "date": "2026-12-17T13:34:00+01:00",
+      "location": "Praha 4",
+      "author": "B.G",
+      "excerpt": "Basa, housle, el. kytara, harp, mandolina čekají na zpěváka do country, folku, blues a dalších stylů, s vlastním kytarovým doprovodem (akustickou kytarou). Stačí nám úroveň dobrá amatérská, podpoříme tě instrumentálně sólově - hlavně že rád zpíváš a bydlíš také v Praze (ideálně P4, P10, P11 a okolí ) a byl bys se svou účastí…",
+      "description": "Basa, housle, el. kytara, harp, mandolina čekají na zpěváka do country, folku, blues a dalších stylů, s vlastním kytarovým doprovodem (akustickou kytarou). Stačí nám úroveň dobrá amatérská, podpoříme tě instrumentálně sólově - hlavně že rád zpíváš a bydlíš také v Praze (ideálně P4, P10, P11 a okolí ) a byl bys se svou účastí většinou časově v pohodě (podle potřeby cca 2x až 4x měsíčně). Jde především o vlastní zábavu, nezkouší se - není třeba, máme něco už za sebou, jsme starší ročníky ... Praha",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 71,
+      "reasons": [
+        "Praha 4",
+        "lokální networking",
+        "podrobný inzerát"
+      ]
+    },
     {
       "id": "hudebnibazar:785807",
       "title": "VOLNÝ KYTARISTA",
@@ -1715,27 +1736,6 @@
         "jasný projekt / zkušenosti",
         "odkaz na profil / ukázku",
         "Plzeň"
-      ]
-    },
-    {
-      "id": "hudebnibazar:787060",
-      "title": "Hledáme zpěváka (s kytarou)",
-      "url": "https://hudebnibazar.cz/hledame-zpevaka-s-kytarou/ID787060/",
-      "date": "2026-12-12T12:18:00+01:00",
-      "location": "Praha 4",
-      "author": "B.G",
-      "excerpt": "Basa, housle, el. kytara, harp, mandolina čekají na zpěváka do country, folku, blues a dalších stylů, s vlastním kytarovým doprovodem (akustickou kytarou). Stačí nám úroveň dobrá amatérská, podpoříme tě instrumentálně sólově - hlavně že rád zpíváš a bydlíš také v Praze (ideálně P4, P10, P11 a okolí ) a byl bys se svou účastí…",
-      "description": "Basa, housle, el. kytara, harp, mandolina čekají na zpěváka do country, folku, blues a dalších stylů, s vlastním kytarovým doprovodem (akustickou kytarou). Stačí nám úroveň dobrá amatérská, podpoříme tě instrumentálně sólově - hlavně že rád zpíváš a bydlíš také v Praze (ideálně P4, P10, P11 a okolí ) a byl bys se svou účastí většinou časově v pohodě (podle potřeby cca 2x až 4x měsíčně). Jde především o vlastní zábavu, nezkouší se - není třeba, máme něco už za sebou, jsme starší ročníky ... Praha",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 71,
-      "reasons": [
-        "Praha 4",
-        "lokální networking",
-        "podrobný inzerát"
       ]
     },
     {
