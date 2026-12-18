@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:41:09.319820+00:00",
+  "updatedAt": "2026-12-18T12:51:19.287109+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -365,6 +365,30 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:794031",
+      "title": "Pop-punk Xanax hledaji zpev!",
+      "url": "https://hudebnibazar.cz/pop-punk-xanax-hledaji-zpev/ID794031/",
+      "date": "2026-12-18T13:50:00+01:00",
+      "location": "Praha 5",
+      "author": "Martin.Fialka",
+      "excerpt": "Hledame zpěváka do pop-punk kapely XanaX XanaX, https://youtu.be/TxAT2NWh49o?si=yUYXdUFvhisstPn1 XanaX — Live & Loud · Česká pop-punková kapela https://share.google/6gUZ0wCQItHtaPRZf",
+      "description": "Hledame zpěváka do pop-punk kapely XanaX\nXanaX, https://youtu.be/TxAT2NWh49o?si=yUYXdUFvhisstPn1\nXanaX — Live & Loud · Česká pop-punková kapela https://share.google/6gUZ0wCQItHtaPRZf",
+      "externalLinks": [
+        "https://youtu.be/TxAT2NWh49o?si=yUYXdUFvhisstPn1",
+        "https://share.google/6gUZ0wCQItHtaPRZf"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 78,
+      "reasons": [
+        "Praha 5",
+        "lokální networking",
+        "odkaz na profil / ukázku"
+      ]
+    },
     {
       "id": "hudebnibazar:762845",
       "title": "Extreme vocalist is looking for a band",
@@ -4467,30 +4491,6 @@
         "lokální networking",
         "odkaz na profil / ukázku",
         "podrobný inzerát"
-      ]
-    },
-    {
-      "id": "hudebnibazar:794031",
-      "title": "Pop-punk Xanax hledaji zpev!",
-      "url": "https://hudebnibazar.cz/pop-punk-xanax-hledaji-zpev/ID794031/",
-      "date": "2026-11-17T17:22:00+01:00",
-      "location": "Praha 5",
-      "author": "Martin.Fialka",
-      "excerpt": "Hledame zpěváka do pop-punk kapely XanaX XanaX, https://youtu.be/TxAT2NWh49o?si=yUYXdUFvhisstPn1 XanaX — Live & Loud · Česká pop-punková kapela https://share.google/6gUZ0wCQItHtaPRZf",
-      "description": "Hledame zpěváka do pop-punk kapely XanaX\nXanaX, https://youtu.be/TxAT2NWh49o?si=yUYXdUFvhisstPn1\nXanaX — Live & Loud · Česká pop-punková kapela https://share.google/6gUZ0wCQItHtaPRZf",
-      "externalLinks": [
-        "https://youtu.be/TxAT2NWh49o?si=yUYXdUFvhisstPn1",
-        "https://share.google/6gUZ0wCQItHtaPRZf"
-      ],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 78,
-      "reasons": [
-        "Praha 5",
-        "lokální networking",
-        "odkaz na profil / ukázku"
       ]
     },
     {
