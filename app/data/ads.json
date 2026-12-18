@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T06:51:14.455749+00:00",
+  "updatedAt": "2026-12-18T07:01:37.653544+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -365,6 +365,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:799877",
+      "title": "Hledáme bubeníka do hard-rock kapely",
+      "url": "https://hudebnibazar.cz/hledame-bubenika-do-hard-rock-kapely/ID799877/",
+      "date": "2026-12-18T07:59:00+01:00",
+      "location": "Ostrava",
+      "author": "Silvie.Sariskova2",
+      "excerpt": "Jsme kapela Echtlema-bývala kapela motor Sháníme bubeníka do naší hard-rockove kapely Skládáme se z Bas kytaristy-kytaristy a zpěvačky. Ostrava a okolí. Napiš,zkusebnu máme.",
+      "description": "Jsme kapela Echtlema-bývala kapela motor\nSháníme bubeníka do naší hard-rockove kapely\nSkládáme se z Bas kytaristy-kytaristy a zpěvačky. Ostrava a okolí. Napiš,zkusebnu máme.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 100,
+      "reasons": [
+        "hledá produkci / pomoc se skladbami",
+        "Ostrava"
+      ]
+    },
     {
       "id": "hudebnibazar:799875",
       "title": "Zpěvačka hleda kapelu .",
