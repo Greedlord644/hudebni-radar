@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T16:11:20.448071+00:00",
+  "updatedAt": "2026-12-18T16:21:11.060915+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -365,6 +365,31 @@
     }
   ],
   "interesting": [
+    {
+      "id": "bandmate:bd26daeb-7580-454f-97aa-024d2fcfd8ef",
+      "title": "Kytarista hledá kapelu, Žatec - Ústecký Kraj!",
+      "url": "https://bandmate.cz/inzerat/kytarista-hled-kapelu-atec-steck-kraj-vSq8vx",
+      "date": "2026-12-18T16:19:20.693238+00:00",
+      "location": "Žatec",
+      "author": "Kristián",
+      "excerpt": "Kytarista hledá kapelu, Žatec - Ústecký Kraj! Ahoj, jsem 19 letý kytarista ze Žatce, Ústecký Kraj a rád bych se připojil do kapely! Dokážu hrát všechny žánry, ale moje nejvíc oblíbené jsou rock, indie, punk a alt. Už pár let hraji na kytaru a klávesy a řekl bych, že nejsem nejhorší. Kdyby někdo měl zájem napište mi tady nebo na…",
+      "description": "Kytarista hledá kapelu, Žatec - Ústecký Kraj! Ahoj, jsem 19 letý kytarista ze Žatce, Ústecký Kraj a rád bych se připojil do kapely! Dokážu hrát všechny žánry, ale moje nejvíc oblíbené jsou rock, indie, punk a alt. Už pár let hraji na kytaru a klávesy a řekl bych, že nejsem nejhorší. Kdyby někdo měl zájem napište mi tady nebo na Instagramu: @kristian.botek rock, indie, pop, metal, punk, post-rock, alternative, grunge, psychedelic kytara,klávesy",
+      "externalLinks": [
+        "https://instagram.com/kristian.botek"
+      ],
+      "influences": [],
+      "genres": [
+        "Grunge"
+      ],
+      "isPrague": false,
+      "source": "Bandmate",
+      "score": 71,
+      "reasons": [
+        "grunge",
+        "odkaz na profil / ukázku",
+        "Žatec"
+      ]
+    },
     {
       "id": "hudebnibazar:795805",
       "title": "Housle - hledám country partu/kapelu",
