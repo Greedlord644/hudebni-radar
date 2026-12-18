@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:01:27.519552+00:00",
+  "updatedAt": "2026-12-18T05:11:16.450559+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -365,6 +365,28 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:799875",
+      "title": "Zpěvačka hleda kapelu .",
+      "url": "https://hudebnibazar.cz/zpevacka-hleda-kapelu/ID799875/",
+      "date": "2026-12-18T06:10:00+01:00",
+      "location": "Ostrava",
+      "author": "Silvie.Sariskova2",
+      "excerpt": "Ahoj. Jsem 25 léta zpěvačka z Havířova. Hledám konečně kapelu,na kterou bude spoleh a se kterou se budeme posouvat dál. Co nabízím? Dokážu zazpívat jakýkoliv zanr(ano,čteš spravne) Co hledám? Kapelu v žánru pop-rock(klidně i hard) převážně české písně (ale nebráním se ani anglictine) Predstavuji si klidně i zábavovou kapelu.…",
+      "description": "Ahoj. Jsem 25 léta zpěvačka z Havířova.\nHledám konečně kapelu,na kterou bude spoleh a se kterou se budeme posouvat dál.\nCo nabízím? Dokážu zazpívat jakýkoliv zanr(ano,čteš spravne)\nCo hledám? Kapelu v žánru pop-rock(klidně i hard) převážně české písně (ale nebráním se ani anglictine)\nPredstavuji si klidně i zábavovou kapelu.\nMezi mé oblíbené interprety patří bezpodmínečně Věra Špinarová,ne jen podobou hlasu, ale emocemi a lidskosti ,kterou měla. Ozvi se,pokud bys měl zájem o zpěvačku! Nezklamu!",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Emo"
+      ],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 59,
+      "reasons": [
+        "emo",
+        "Ostrava"
+      ]
+    },
     {
       "id": "hudebnibazar:783227",
       "title": "HLEDÁM AUTORSKÝ BAND",
