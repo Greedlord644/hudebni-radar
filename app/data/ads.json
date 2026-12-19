@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:41:03.952040+00:00",
+  "updatedAt": "2026-12-19T09:51:07.718507+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -365,6 +365,31 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:798070",
+      "title": "Hledáme zpěv, alternativní rock/shoegaze",
+      "url": "https://hudebnibazar.cz/hledame-zpev-alternativni-rock-shoegaze/ID798070/",
+      "date": "2026-12-19T10:48:00+01:00",
+      "location": "Praha 10",
+      "author": "Josef.Lipcak",
+      "excerpt": "https://on.soundcloud.com/hZozfqHxGpR618D4Qn Ahoj, hledáme zpěv do kapely, vlastní zkušebna na Žižkově (Palachova kolej). Věk náš 30-40, tvůj 20-200. Kdyžtak pište na , nebo sem, nevolejte pls (sms ok).",
+      "description": "https://on.soundcloud.com/hZozfqHxGpR618D4Qn\nAhoj, hledáme zpěv do kapely, vlastní zkušebna na Žižkově (Palachova kolej). Věk náš 30-40, tvůj 20-200. Kdyžtak pište na , nebo sem, nevolejte pls (sms ok).",
+      "externalLinks": [
+        "https://on.soundcloud.com/hZozfqHxGpR618D4Qn"
+      ],
+      "influences": [],
+      "genres": [
+        "Alt-rock"
+      ],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 100,
+      "reasons": [
+        "alternativní rock",
+        "odkaz na profil / ukázku",
+        "Praha 10"
+      ]
+    },
     {
       "id": "hudebnibazar:799207",
       "title": "Hledá se zpěvák do rockové kapely Megaega 🎤🎸",
@@ -1992,31 +2017,6 @@
         "lokální networking",
         "odkaz na profil / ukázku",
         "podrobný inzerát"
-      ]
-    },
-    {
-      "id": "hudebnibazar:798070",
-      "title": "Hledáme zpěv, alternativní rock/shoegaze",
-      "url": "https://hudebnibazar.cz/hledame-zpev-alternativni-rock-shoegaze/ID798070/",
-      "date": "2026-12-13T11:09:00+01:00",
-      "location": "Praha 10",
-      "author": "Josef.Lipcak",
-      "excerpt": "https://on.soundcloud.com/hZozfqHxGpR618D4Qn Ahoj, hledáme zpěv do kapely, vlastní zkušebna na Žižkově (Palachova kolej). Věk náš 30-40, tvůj 20-200. Kdyžtak pište na , nebo sem, nevolejte pls (sms ok).",
-      "description": "https://on.soundcloud.com/hZozfqHxGpR618D4Qn\nAhoj, hledáme zpěv do kapely, vlastní zkušebna na Žižkově (Palachova kolej). Věk náš 30-40, tvůj 20-200. Kdyžtak pište na , nebo sem, nevolejte pls (sms ok).",
-      "externalLinks": [
-        "https://on.soundcloud.com/hZozfqHxGpR618D4Qn"
-      ],
-      "influences": [],
-      "genres": [
-        "Alt-rock"
-      ],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 100,
-      "reasons": [
-        "alternativní rock",
-        "odkaz na profil / ukázku",
-        "Praha 10"
       ]
     },
     {
