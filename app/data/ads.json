@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:51:08.390201+00:00",
+  "updatedAt": "2026-12-19T12:01:38.392706+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -365,6 +365,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:800052",
+      "title": "Guitarist looking for a band in Prague",
+      "url": "https://hudebnibazar.cz/guitarist-looking-for-a-band-in-prague/ID800052/",
+      "date": "2026-12-19T12:56:00+01:00",
+      "location": "Praha 1",
+      "author": "K.Park",
+      "excerpt": "Hi! :) I am an expat guitarist from South Korea currently living in Prague. I am looking for a Blues/R&B/Rock band to join and have fun with. If you’re interested please comment below and we will see what we can do together! Thank you, have a nice day :) KP",
+      "description": "Hi! :)\nI am an expat guitarist from South Korea currently living in Prague. I am looking for a Blues/R&B/Rock band to join and have fun with. If you’re interested please comment below and we will see what we can do together!\nThank you, have a nice day :)\nKP",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 66,
+      "reasons": [
+        "Praha 1",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:770622",
       "title": "HLEDÁM AUTORSKÝ BAND",
