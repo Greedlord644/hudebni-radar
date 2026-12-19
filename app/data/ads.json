@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:41:14.354035+00:00",
+  "updatedAt": "2026-12-19T19:51:07.801145+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -365,6 +365,28 @@
     }
   ],
   "interesting": [
+    {
+      "id": "bandmate:9e7dd54b-8f34-4fda-bb36-ef95c24b4536",
+      "title": "Kytarista zacatecnik hleda garazovou kapelu \"na rozkoukani se\"",
+      "url": "https://bandmate.cz/inzerat/kytarista-zacatecnik-hleda-garazovou-kapelu-na-rozkoukani-se-K1PPgs",
+      "date": "2026-12-19T19:45:48.325347+00:00",
+      "location": "Brno",
+      "author": "Martin",
+      "excerpt": "Kytarista zacatecnik hleda garazovou kapelu \"na rozkoukani se\" Cau, Martin, 33 let. Par let doma hraju na kytaru, ale zacinam mit pocit, ze jsem uvizl v kategorii \"vecny zacatecnik\", tak bych chtel zkusit hrat s nekym. Oblibeny kapely cca Queens of the Stone Age, All Them Witches, Alice in Chains, Mogwai, Interpol, System of a…",
+      "description": "Kytarista zacatecnik hleda garazovou kapelu \"na rozkoukani se\" Cau, Martin, 33 let. Par let doma hraju na kytaru, ale zacinam mit pocit, ze jsem uvizl v kategorii \"vecny zacatecnik\", tak bych chtel zkusit hrat s nekym.\nOblibeny kapely cca Queens of the Stone Age, All Them Witches, Alice in Chains, Mogwai, Interpol, System of a Down, Pink Floyd, Black Sabbath.\nKrome 2 levnych kytar a obyvakovyho komba nemam zadnej gear ani auto (gear muzu dokoupit). Citim se spis na lead nez rhythm, ale realne mi moc nejde ani jedno, takze pokud hledate nekoho schopnyho, jste tady spatne :D.\nPredstavuju si spis garazovou kapelu slozenou klidne z uplnych zacatecniku, nemit od toho velky ocekavani a nechat se prekvapit, jestli z toho casem neco vyleze. rock, grunge, psychedelic, post-rock kytara",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Grunge"
+      ],
+      "isPrague": false,
+      "source": "Bandmate",
+      "score": 59,
+      "reasons": [
+        "grunge",
+        "Brno"
+      ]
+    },
     {
       "id": "hudebnibazar:800144",
       "title": "Warm Audio WA-14",
