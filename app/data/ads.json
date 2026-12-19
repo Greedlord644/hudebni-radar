@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:21:09.505384+00:00",
+  "updatedAt": "2026-12-19T09:31:24.134254+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -365,6 +365,27 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:799207",
+      "title": "Hledá se zpěvák do rockové kapely Megaega 🎤🎸",
+      "url": "https://hudebnibazar.cz/hleda-se-zpevak-do-rockove-kapely-megaega/ID799207/",
+      "date": "2026-12-19T10:21:00+01:00",
+      "location": "Praha 8",
+      "author": "L.Kovar",
+      "excerpt": "Po roce společného hraní se naše cesty s dosavadním zpěvákem rozešly a my teď hledáme nový hlas, který nás posune zase o kus dál. Hrajeme vlastní autorskou tvorbu s důrazem na energii, poctivé riffy a melodie, které se lidem dostanou pod kůži. Základy i zkušebnu (v Líbeznicích) máme pevně postavené – chybíš už jen ty. Jinak…",
+      "description": "Po roce společného hraní se naše cesty s dosavadním zpěvákem rozešly a my teď hledáme nový hlas, který nás posune zase o kus dál.\nHrajeme vlastní autorskou tvorbu s důrazem na energii, poctivé riffy a melodie, které se lidem dostanou pod kůži. Základy i zkušebnu (v Líbeznicích) máme pevně postavené – chybíš už jen ty. Jinak jsme z Prahy.\nKoho hledáme?\n- Zpěváka s pevným hlasem, dobrým frázováním a citem pro rockovou muziku,\n- Frontmana s přirozeným charismatem, který dokáže na pódiu komunikovat s publikem,\n- Někoho, kdo má chuť zapojit se do tvorby vlastních textů a vokálních linek (a dodá našemu repertoáru svou tvář),\n- Spolehlivého parťáka.\nCo nabízíme?\n- Rozjetý vlak autorského materiálu připraveného k uchopení a chuť tvořit další věci,\n- Vybavenou zkušebnu a pravidelné zkoušení v pohodové atmosféře,\n- Sehranou partu muzikantů, kteří berou hudbu vážně, ale sami sebe s nadhledem,\n- Plány na koncertování a nahrávání (zatím to děláme hlavně pro radost a pivo na baru, ale cíle máme vysoké).\nMáš zájem?\nNapiš nám pár slov o sobě, svých zkušenostech a pošli krátkou ukázku svého zpěvu. Domluvíme se na nezávazné zkoušce a uvidíme, jak nám to spolu sedne. 🤘",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 83,
+      "reasons": [
+        "Praha 8",
+        "lokální networking",
+        "podrobný inzerát"
+      ]
+    },
     {
       "id": "hudebnibazar:794164",
       "title": "Zpěv rock/punk/metal",
@@ -1815,27 +1836,6 @@
       "reasons": [
         "alt rock",
         "Praha 4"
-      ]
-    },
-    {
-      "id": "hudebnibazar:799207",
-      "title": "Hledá se zpěvák do rockové kapely Megaega 🎤🎸",
-      "url": "https://hudebnibazar.cz/hleda-se-zpevak-do-rockove-kapely-megaega/ID799207/",
-      "date": "2026-12-14T11:01:00+01:00",
-      "location": "Praha 8",
-      "author": "L.Kovar",
-      "excerpt": "Po roce společného hraní se naše cesty s dosavadním zpěvákem rozešly a my teď hledáme nový hlas, který nás posune zase o kus dál. Hrajeme vlastní autorskou tvorbu s důrazem na energii, poctivé riffy a melodie, které se lidem dostanou pod kůži. Základy i zkušebnu (v Líbeznicích) máme pevně postavené – chybíš už jen ty. Jinak…",
-      "description": "Po roce společného hraní se naše cesty s dosavadním zpěvákem rozešly a my teď hledáme nový hlas, který nás posune zase o kus dál.\nHrajeme vlastní autorskou tvorbu s důrazem na energii, poctivé riffy a melodie, které se lidem dostanou pod kůži. Základy i zkušebnu (v Líbeznicích) máme pevně postavené – chybíš už jen ty. Jinak jsme z Prahy.\nKoho hledáme?\n- Zpěváka s pevným hlasem, dobrým frázováním a citem pro rockovou muziku,\n- Frontmana s přirozeným charismatem, který dokáže na pódiu komunikovat s publikem,\n- Někoho, kdo má chuť zapojit se do tvorby vlastních textů a vokálních linek (a dodá našemu repertoáru svou tvář),\n- Spolehlivého parťáka.\nCo nabízíme?\n- Rozjetý vagón autorského materiálu připraveného k uchopení a chuť tvořit další věci,\n- Vybavenou zkušebnu a pravidelné zkoušení v pohodové atmosféře,\n- Sehranou partu muzikantů, kteří berou hudbu vážně, ale sami sebe s nadhledem,\n- Plány na koncertování a nahrávání (zatím to děláme hlavně pro radost a pivo na baru, ale cíle máme vysoké).\nMáš zájem?\nNapiš nám pár slov o sobě, svých zkušenostech a pošli krátkou ukázku svého zpěvu. Domluvíme se na nezávazné zkoušce a uvidíme, jak nám to spolu sedne. 🤘",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 83,
-      "reasons": [
-        "Praha 8",
-        "lokální networking",
-        "podrobný inzerát"
       ]
     },
     {
