@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:11:47.689234+00:00",
+  "updatedAt": "2026-12-19T21:22:05.974876+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -339,28 +339,6 @@
       "reasons": [
         "kapela hledá zpěv",
         "Praha"
-      ]
-    },
-    {
-      "id": "hudebnibazar:772272",
-      "title": "Kytarista pro založení kapely - gothic rock",
-      "url": "https://hudebnibazar.cz/kytarista-pro-zalozeni-kapely-gothic-rock/ID772272/",
-      "date": "2026-10-20T23:19:00+02:00",
-      "location": "Praha 4",
-      "author": "Gothic.Rock",
-      "excerpt": "Ahoj, jsem zpěvák s vlastní tvorbou. Rád bych založil kapelu ve stylu melodického rocku s přesahy do dalších žánrů a romanticky-temným nádechem. Tvrdší kytary, čistý vokál, výrazné (popovější) melodie, hlubší texty. Profi sound, image a přístup. Blízko mé představě jsou např. finští HIM, ale nebude to žádná kopírka. Hledám…",
-      "description": "Ahoj,\njsem zpěvák s vlastní tvorbou. Rád bych založil kapelu ve stylu melodického rocku s přesahy do dalších žánrů a romanticky-temným nádechem.\nTvrdší kytary, čistý vokál, výrazné (popovější) melodie, hlubší texty. Profi sound, image a přístup. Blízko mé představě jsou např. finští HIM, ale nebude to žádná kopírka.\nHledám mladého, kreativního a ambiciózního kytaristu z Prahy, který má chuť tvořit a ochotu zamakat, abychom co nejdříve mohli do studia a na pódium.\nPokud tě takový směr zaujal, ozvi se!",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 75,
-      "reasons": [
-        "zpěv hledá",
-        "Praha 4",
-        "vlastní tvorba",
-        "podrobný inzerát"
       ]
     }
   ],
@@ -6750,27 +6728,6 @@
         "Praha 10",
         "lokální networking",
         "odkaz na profil / ukázku"
-      ]
-    },
-    {
-      "id": "hudebnibazar:772272",
-      "title": "Kytarista pro založení kapely - gothic rock",
-      "url": "https://hudebnibazar.cz/kytarista-pro-zalozeni-kapely-gothic-rock/ID772272/",
-      "date": "2026-10-20T23:19:00+02:00",
-      "location": "Praha 4",
-      "author": "Gothic.Rock",
-      "excerpt": "Ahoj, jsem zpěvák s vlastní tvorbou. Rád bych založil kapelu ve stylu melodického rocku s přesahy do dalších žánrů a romanticky-temným nádechem. Tvrdší kytary, čistý vokál, výrazné (popovější) melodie, hlubší texty. Profi sound, image a přístup. Blízko mé představě jsou např. finští HIM, ale nebude to žádná kopírka. Hledám…",
-      "description": "Ahoj,\njsem zpěvák s vlastní tvorbou. Rád bych založil kapelu ve stylu melodického rocku s přesahy do dalších žánrů a romanticky-temným nádechem.\nTvrdší kytary, čistý vokál, výrazné (popovější) melodie, hlubší texty. Profi sound, image a přístup. Blízko mé představě jsou např. finští HIM, ale nebude to žádná kopírka.\nHledám mladého, kreativního a ambiciózního kytaristu z Prahy, který má chuť tvořit a ochotu zamakat, abychom co nejdříve mohli do studia a na pódium.\nPokud tě takový směr zaujal, ozvi se!",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 74,
-      "reasons": [
-        "Praha 4",
-        "lokální networking",
-        "podrobný inzerát"
       ]
     }
   ]
