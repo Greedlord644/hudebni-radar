@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:01:28.112315+00:00",
+  "updatedAt": "2026-12-19T21:11:47.689234+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -365,6 +365,30 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:800175",
+      "title": "Koncert v Ostravě shání kapelu",
+      "url": "https://hudebnibazar.cz/koncert-v-ostrave-shani-kapelu/ID800175/",
+      "date": "2026-12-19T22:04:00+01:00",
+      "location": "Ostrava",
+      "author": "Matej.Humenik",
+      "excerpt": "Ahoj 🤘. Tady Matěj z Ostravské kapely Train Corpse 🤘. Pořádám se svou kapelou 30. Ledna 2027 v ostravském klubu Rock hill kapelu, která nás zde může doplnit! Hrajeme zde celkem 3 kapely s tim že 2 máme. My a kapela The north. Koho hledáme? Hledáme kapelu, která hraje stylově rock, hard rock, trash metal, heavy metal apod.…",
+      "description": "Ahoj 🤘.\nTady Matěj z Ostravské kapely Train Corpse 🤘.\nPořádám se svou kapelou 30. Ledna 2027 v ostravském klubu Rock hill kapelu, která nás zde může doplnit!\nHrajeme zde celkem 3 kapely s tim že 2 máme.\nMy a kapela The north.\nKoho hledáme?\nHledáme kapelu, která hraje stylově rock, hard rock, trash metal, heavy metal apod.\nBohužel kapelky na styl death/ black metal musíme odmítnout. Nespadají do žánru. To samé platí pro pop :(.\nBudeme rádi za odpověď. V případě zájmu mne nejlépe zkontaktujete na mém osobním instagramu: @matejhumenik\nDále na tel. Čís.:\nE-mail: matejhumenik20@seznam. Cz\nBudu se těšit na odpovědi!",
+      "externalLinks": [
+        "https://instagram.com/matejhumenik"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 81,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "odkaz na profil / ukázku",
+        "Ostrava"
+      ]
+    },
     {
       "id": "bandmate:9e7dd54b-8f34-4fda-bb36-ef95c24b4536",
       "title": "Kytarista zacatecnik hleda garazovou kapelu \"na rozkoukani se\"",
