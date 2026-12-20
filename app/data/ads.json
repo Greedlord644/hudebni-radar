@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:51:51.347062+00:00",
+  "updatedAt": "2026-12-20T17:01:30.984102+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -343,6 +343,27 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:800316",
+      "title": "HLEDÁME KYTARISTU",
+      "url": "https://hudebnibazar.cz/hledame-kytaristu/ID800316/",
+      "date": "2026-12-20T17:57:00+01:00",
+      "location": "Karviná",
+      "author": "Luke",
+      "excerpt": "Zdar, s klukama (zpěv, basa a bicí) hledáme kytaru do začínajícího projektu. Ideálně rocker, styl např. Audioslave. Žádné dvojšlapky a podobné nesmysly. Máme zkušebnu v Karviné. Hledáme někoho normálního, kdo má rád srandu a není nafoukaná píča. Nejlépe okolo 30 let věku. Pokud se v tomhle vidíš, PIŠ!!",
+      "description": "Zdar,\ns klukama (zpěv, basa a bicí) hledáme kytaru do začínajícího projektu. Ideálně rocker, styl např. Audioslave. Žádné dvojšlapky a podobné nesmysly. Máme zkušebnu v Karviné. Hledáme někoho normálního, kdo má rád srandu a není nafoukaná píča. Nejlépe okolo 30 let věku. Pokud se v tomhle vidíš, PIŠ!!",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 66,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "Karviná"
+      ]
+    },
     {
       "id": "hudebnibazar:800273",
       "title": "Šeptej, zpívej, řvi!",
