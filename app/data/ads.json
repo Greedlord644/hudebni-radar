@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:01:30.082419+00:00",
+  "updatedAt": "2026-12-20T14:11:01.878836+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -343,6 +343,58 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:800273",
+      "title": "Šeptej, zpívej, řvi!",
+      "url": "https://hudebnibazar.cz/septej-zpivej-rvi/ID800273/",
+      "date": "2026-12-20T15:10:00+01:00",
+      "location": "Chomutov",
+      "author": "Hudakmarek122",
+      "excerpt": "Máme songy, vybavení i ambice. Chybí nám hlas. 🎤 Jsme Trojka. Moderní rock a metal s elektronikou, vlastní tvorba, české texty. Děláme to naplno a profesionálně, protože chceme dál než do zkušebny. Hledáme zpěváka, nebo zpěvačku, co se nebojí šeptat, zpívat nebo řvát. První krok: zanech nám soukromou zprávu zde, nebo na IG 👉…",
+      "description": "Máme songy, vybavení i ambice. Chybí nám hlas. 🎤\nJsme Trojka. Moderní rock a metal s elektronikou, vlastní tvorba, české texty.\nDěláme to naplno a profesionálně, protože chceme dál než do zkušebny.\nHledáme zpěváka, nebo zpěvačku, co se nebojí šeptat, zpívat nebo řvát.\nPrvní krok: zanech nám soukromou zprávu zde, nebo na IG 👉 instagram.com/trojkaofficial",
+      "externalLinks": [
+        "https://instagram.com/.com"
+      ],
+      "influences": [],
+      "genres": [
+        "Modern rock"
+      ],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 73,
+      "reasons": [
+        "moderní rock",
+        "odkaz na profil / ukázku",
+        "vlastní tvorba",
+        "Chomutov"
+      ]
+    },
+    {
+      "id": "hudebnibazar:800269",
+      "title": "Trojka hledá zpěváka / zpěvačku !!!",
+      "url": "https://hudebnibazar.cz/trojka-hleda-zpevaka-zpevacku/ID800269/",
+      "date": "2026-12-20T15:02:00+01:00",
+      "location": "Karlovy Vary",
+      "author": "Tomas.Fiala",
+      "excerpt": "Máme songy, vybavení i ambice. Chybí nám hlas. 🎤 Jsme Trojka. Moderní rock a metal s elektronikou, vlastní tvorba, české texty. Děláme to naplno a profesionálně, protože chceme dál než do zkušebny. Hledáme zpěváka, nebo zpěvačku, co se nebojí šeptat, zpívat nebo řvát. Zkušebna v Klášterci nad Ohří. První krok: zanech nám…",
+      "description": "Máme songy, vybavení i ambice. Chybí nám hlas. 🎤\nJsme Trojka. Moderní rock a metal s elektronikou, vlastní tvorba, české texty.\nDěláme to naplno a profesionálně, protože chceme dál než do zkušebny.\nHledáme zpěváka, nebo zpěvačku, co se nebojí šeptat, zpívat nebo řvát.\nZkušebna v Klášterci nad Ohří.\nPrvní krok: zanech nám soukromou zprávu zde na FB, nebo na IG 👉 instagram.com/trojkaofficial",
+      "externalLinks": [
+        "https://instagram.com/.com"
+      ],
+      "influences": [],
+      "genres": [
+        "Modern rock"
+      ],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 80,
+      "reasons": [
+        "moderní rock",
+        "odkaz na profil / ukázku",
+        "vlastní tvorba",
+        "Karlovy Vary"
+      ]
+    },
     {
       "id": "hudebnibazar:775914",
       "title": "Hledáme Baskytaristu/Baskytaristku do Modern Metal Kapely",
