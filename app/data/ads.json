@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T00:41:05.743618+00:00",
+  "updatedAt": "2026-12-20T00:51:04.844050+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -6705,29 +6705,6 @@
         "lokální networking",
         "odkaz na profil / ukázku",
         "podrobný inzerát"
-      ]
-    },
-    {
-      "id": "hudebnibazar:788942",
-      "title": "Hledam basaka altrock, shoegaze",
-      "url": "https://hudebnibazar.cz/hledam-basaka-altrock-shoegaze/ID788942/",
-      "date": "2026-10-21T02:47:00+02:00",
-      "location": "Praha 10",
-      "author": "Josef.Lipcak",
-      "excerpt": "Ahoj, hledam basaka do kapely. Ukazky zde https://soundcloud.com/blueshit-/sets/inz?si=026cf4673c3f456886729b56f94ea7d0 kdyztak piste na Praha, vek 30 (muj)",
-      "description": "Ahoj, hledam basaka do kapely. Ukazky zde\nhttps://soundcloud.com/blueshit-/sets/inz?si=026cf4673c3f456886729b56f94ea7d0\nkdyztak piste na\nPraha, vek 30 (muj)",
-      "externalLinks": [
-        "https://soundcloud.com/blueshit-213166442/sets/inz?si=026cf4673c3f456886729b56f94ea7d0"
-      ],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 78,
-      "reasons": [
-        "Praha 10",
-        "lokální networking",
-        "odkaz na profil / ukázku"
       ]
     }
   ]
