@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-12-20T23:11:04.634373+00:00",
+  "updatedAt": "2026-12-20T23:21:57.465347+00:00",
   "windowDays": 60,
   "singerSeeking": [
+    {
+      "id": "hudebnibazar:800380",
+      "title": "Hledáme zpěváka do hard/alternative metal kapely",
+      "url": "https://hudebnibazar.cz/hledame-zpevaka-do-hard-alternative-metal-kapely/ID800380/",
+      "date": "2026-12-21T00:19:00+01:00",
+      "location": "Benešov",
+      "author": "Lukas.Janata",
+      "excerpt": "Jsme mladá a nadějná kapela z Týnce nad Sázavou která tvoří vlastní hudbu a Hledá člověka (17-25), který se bude kapele naplno věnovat a bude mít chuť se posouvat – jak po hudební stránce, tak i jako součást kapely. Zatím máme za sebou dva koncerty a od nového roku plánujeme pracovat na albu. Bohužel jsme momentálně bez…",
+      "description": "Jsme mladá a nadějná kapela z Týnce nad Sázavou která tvoří vlastní hudbu a Hledá člověka (17-25), který se bude kapele naplno věnovat a bude mít chuť se posouvat – jak po hudební stránce, tak i jako součást kapely.\nZatím máme za sebou dva koncerty a od nového roku plánujeme pracovat na albu. Bohužel jsme momentálně bez zpěváka, a proto hledáme někoho, kdo do toho půjde s námi a pomůže nám posunout kapelu zase o kus dál.",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=xZqHHFwW0Ac"
+      ],
+      "influences": [],
+      "genres": [
+        "Alt-metal"
+      ],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 77,
+      "reasons": [
+        "kapela hledá zpěv",
+        "Benešov",
+        "Alt-metal"
+      ]
+    },
     {
       "id": "hudebnibazar:761523",
       "title": "Zpěvačka hledá kapelu :)",
@@ -343,6 +368,31 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:800380",
+      "title": "Hledáme zpěváka do hard/alternative metal kapely",
+      "url": "https://hudebnibazar.cz/hledame-zpevaka-do-hard-alternative-metal-kapely/ID800380/",
+      "date": "2026-12-21T00:19:00+01:00",
+      "location": "Benešov",
+      "author": "Lukas.Janata",
+      "excerpt": "Jsme mladá a nadějná kapela z Týnce nad Sázavou která tvoří vlastní hudbu a Hledá člověka (17-25), který se bude kapele naplno věnovat a bude mít chuť se posouvat – jak po hudební stránce, tak i jako součást kapely. Zatím máme za sebou dva koncerty a od nového roku plánujeme pracovat na albu. Bohužel jsme momentálně bez…",
+      "description": "Jsme mladá a nadějná kapela z Týnce nad Sázavou která tvoří vlastní hudbu a Hledá člověka (17-25), který se bude kapele naplno věnovat a bude mít chuť se posouvat – jak po hudební stránce, tak i jako součást kapely.\nZatím máme za sebou dva koncerty a od nového roku plánujeme pracovat na albu. Bohužel jsme momentálně bez zpěváka, a proto hledáme někoho, kdo do toho půjde s námi a pomůže nám posunout kapelu zase o kus dál.",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=xZqHHFwW0Ac"
+      ],
+      "influences": [],
+      "genres": [
+        "Alt-metal"
+      ],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 94,
+      "reasons": [
+        "alternative metal",
+        "odkaz na profil / ukázku",
+        "Benešov"
+      ]
+    },
     {
       "id": "hudebnibazar:800316",
       "title": "HLEDÁME KYTARISTU",
