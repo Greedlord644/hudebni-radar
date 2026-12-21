@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T19:01:35.955434+00:00",
+  "updatedAt": "2026-12-21T19:11:37.754753+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -368,6 +368,34 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:800516",
+      "title": "Kapela Ante Mortem(Black/thrash) hledá kytaristu",
+      "url": "https://hudebnibazar.cz/kapela-ante-mortem-black-thrash-hleda-kytaristu/ID800516/",
+      "date": "2026-12-21T20:08:00+01:00",
+      "location": "Hradec Králové",
+      "author": "Mefisatanas",
+      "excerpt": "Black/thrash metalová kapela Ante Mortem hledá kytaristu. Jsme z Chlumce n. Cidlinou - zkušebna v Zábědově u Nového Bydžova. Vydané máme demo a neustále pracujeme na novém materiálu. Zkoušky 1x za týden v neděli. Podmínkou je chuť hrát a vlastní aparát. V případě zájmu piš zprávu. https://www.facebook.com/share/1ADJJ7ne5o/…",
+      "description": "Black/thrash metalová kapela Ante Mortem hledá kytaristu.\nJsme z Chlumce n. Cidlinou - zkušebna v Zábědově u Nového Bydžova.\nVydané máme demo a neustále pracujeme na novém materiálu.\nZkoušky 1x za týden v neděli.\nPodmínkou je chuť hrát a vlastní aparát.\nV případě zájmu piš zprávu.\nhttps://www.facebook.com/share/1ADJJ7ne5o/\nhttps://bandzone.cz/amtemortem\nhttps://youtube.com/@antemortem666?si=LI8sSnH9r8-R4KOv",
+      "externalLinks": [
+        "https://www.facebook.com/share/1ADJJ7ne5o/",
+        "https://bandzone.cz/amtemortem",
+        "https://youtube.com/@antemortem666?si=LI8sSnH9r8-R4KOv",
+        "https://instagram.com/antemortem666"
+      ],
+      "influences": [],
+      "genres": [
+        "Emo"
+      ],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 74,
+      "reasons": [
+        "emo",
+        "odkaz na profil / ukázku",
+        "Hradec Králové"
+      ]
+    },
     {
       "id": "hudebnibazar:800498",
       "title": "Nově vznikající kapela Dehonestace",
