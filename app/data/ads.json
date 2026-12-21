@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T17:41:09.925974+00:00",
+  "updatedAt": "2026-12-21T17:52:04.726965+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -368,6 +368,28 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:800498",
+      "title": "Nově vznikající kapela Dehonestace",
+      "url": "https://hudebnibazar.cz/nove-vznikajici-kapela-dehonestace/ID800498/",
+      "date": "2026-12-21T18:50:00+01:00",
+      "location": "Ústí nad Orlicí",
+      "author": "Dehonestace",
+      "excerpt": "Dobrý den, My jsme kapela Dehonestace, která hraje Thrash Metal. Jsme z Lanškrouna. Teď děláme na našem materiálu pro naší první desku. Kdybyste někdo měl zájem o poslech našich dvou demo nahrávek tak nám napište nebo zavolejte. Když budete vědět o někom nebo jste člověk, který pořádá metalový koncerty tak neváhejte a ozvěte se.",
+      "description": "Dobrý den,\nMy jsme kapela Dehonestace, která hraje Thrash Metal. Jsme z Lanškrouna. Teď děláme na našem materiálu pro naší první desku. Kdybyste někdo měl zájem o poslech našich dvou demo nahrávek tak nám napište nebo zavolejte. Když budete vědět o někom nebo jste člověk, který pořádá metalový koncerty tak neváhejte a ozvěte se.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Emo"
+      ],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 58,
+      "reasons": [
+        "emo",
+        "Ústí nad Orlicí"
+      ]
+    },
     {
       "id": "hudebnibazar:784806",
       "title": "HLEDÁM AUTORSKÝ BAND",
