@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:31:41.012551+00:00",
+  "updatedAt": "2026-12-21T11:41:07.299735+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -368,6 +368,27 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:711741",
+      "title": "Klávesáka  do autorského  projektu",
+      "url": "https://hudebnibazar.cz/klavesaka-do-autorskeho-projektu/ID711741/",
+      "date": "2026-12-21T12:36:00+01:00",
+      "location": "Karviná",
+      "author": "Dali.Kytara",
+      "excerpt": "Starší vyhraný solový kytarista s vlastními CD a autorským projektem, hledá k doplnění kapely klávesáka s chutí si zahrát.. Složení bass, kytara, bicí, vocal, případně kláves. Spousta materiálu k realizaci, vybavená zkušebna OV, Frenštát,včetně bicích. Stylově Blues rock, Funky, pop rock,hardrock. OV,KA,N.Jičin, Frenštát.",
+      "description": "Starší vyhraný solový kytarista s vlastními CD a autorským projektem, hledá k doplnění kapely klávesáka s chutí si zahrát.. Složení bass, kytara, bicí, vocal, případně kláves. Spousta materiálu k realizaci, vybavená zkušebna OV, Frenštát,včetně bicích. Stylově Blues rock, Funky, pop rock,hardrock.\nOV,KA,N.Jičin, Frenštát.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 69,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "Karviná"
+      ]
+    },
     {
       "id": "hudebnibazar:773145",
       "title": "Basák v Praze",
