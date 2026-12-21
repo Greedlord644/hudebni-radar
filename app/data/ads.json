@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:21:08.394375+00:00",
+  "updatedAt": "2026-12-21T14:31:32.968127+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -6784,28 +6784,6 @@
         "Praha 9",
         "lokální networking",
         "odkaz na profil / ukázku"
-      ]
-    },
-    {
-      "id": "bandmate:e40537e1-3d39-4248-8194-9b49534d55d9",
-      "title": "Help for metal",
-      "url": "https://bandmate.cz/inzerat/help-for-metal-QJKzzD",
-      "date": "2026-10-22T14:29:53.684564+00:00",
-      "location": "Praha",
-      "author": "Charlie.666",
-      "excerpt": "Help for metal Čau já jsem Charlie a hledám lidi kteří by chtěli založit kapelu já jsem vokalista teda neumím moc skládat písničky ale mám typ hledám rockery metalista rock, metal, punk, psychedelic, grunge, experimentální bicí",
-      "description": "Help for metal Čau já jsem Charlie a hledám lidi kteří by chtěli založit kapelu já jsem vokalista teda neumím moc skládat písničky ale mám typ hledám rockery metalista rock, metal, punk, psychedelic, grunge, experimentální bicí",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [
-        "Grunge"
-      ],
-      "isPrague": true,
-      "source": "Bandmate",
-      "score": 100,
-      "reasons": [
-        "hledá produkci / pomoc se skladbami",
-        "Praha"
       ]
     }
   ]
