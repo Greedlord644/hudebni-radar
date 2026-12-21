@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:02:08.866476+00:00",
+  "updatedAt": "2026-12-21T12:11:04.864362+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -369,6 +369,32 @@
   ],
   "interesting": [
     {
+      "id": "hudebnibazar:790284",
+      "title": "Hledáme bubeníka a baskytaristu!",
+      "url": "https://hudebnibazar.cz/hledame-bubenika-a-baskytaristu/ID790284/",
+      "date": "2026-12-21T13:09:00+01:00",
+      "location": "Olomouc",
+      "author": "Fanynka.Vesela",
+      "excerpt": "Ahoj všichni, hledáme bubeníka/bubenici a basáka/basačku do naší energické funkrockové kapely s českou autorskou tvorbou. Věk ideálně 20-50 let. Nejsme úplní amatéři a naše songy vyžadují alespoň trochu hudebního skillu, takže bychom k sobě rádi našli někoho hudebně pokročilejšího s citem pro muziku. Zkušebnu máme v Olomouci.…",
+      "description": "Ahoj všichni, hledáme bubeníka/bubenici a basáka/basačku do naší energické funkrockové kapely s českou autorskou tvorbou.\nVěk ideálně 20-50 let.\nNejsme úplní amatéři a naše songy vyžadují alespoň trochu hudebního skillu, takže bychom k sobě rádi našli někoho hudebně pokročilejšího s citem pro muziku.\nZkušebnu máme v Olomouci.\nNěco z naší tvorby najdeš zde: https://www.youtube.com/@jocose_band\nNapiš, pošleme více info!",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=uO0BSNMJT48",
+        "https://www.youtube.com/@jocose_band",
+        "https://instagram.com/jocose_band"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 78,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "odkaz na profil / ukázku",
+        "Olomouc"
+      ]
+    },
+    {
       "id": "hudebnibazar:711741",
       "title": "Klávesáka  do autorského  projektu",
       "url": "https://hudebnibazar.cz/klavesaka-do-autorskeho-projektu/ID711741/",
@@ -707,22 +733,23 @@
     },
     {
       "id": "hudebnibazar:791100",
-      "title": "Do country party nabízím el. kytaru",
-      "url": "https://hudebnibazar.cz/do-country-party-nabizim-el-kytaru/ID791100/",
+      "title": "Doplním country partu (s el. kytarou nebo steelkou)",
+      "url": "https://hudebnibazar.cz/doplnim-country-partu-s-el-kytarou-nebo-steelkou/ID791100/",
       "date": "2026-12-19T16:41:00+01:00",
       "location": "Praha 4",
       "author": "B.G",
-      "excerpt": "Doplním partu starších muzikantů, kteří hrají především country music, ale i folk, blues, případně melodický rock a další ... Rád si zahraju sólově el. kytaru (nebo případně steelku) ... Ideálně mi jde o hru s pohodovými a již vyhranými hráči staršího věku, kteří neztrácí čas zkouškami a o to častěji hrají, třeba jen pro sebe…",
-      "description": "Doplním partu starších muzikantů, kteří hrají především country music, ale i folk, blues, případně melodický rock a další ... Rád si zahraju sólově el. kytaru (nebo případně steelku) ... Ideálně mi jde o hru s pohodovými a již vyhranými hráči staršího věku, kteří neztrácí čas zkouškami a o to častěji hrají, třeba jen pro sebe ......\nPraha ( i její bližší okolí s dobrým parkováním pro auto)",
+      "excerpt": "Doplním partu starších muzikantů, kteří hrají především country music, ale i folk, blues, případně melodický rock a další ... Rád si zahraju sólově el. kytaru (nebo případně steelku) ... Ideálně mi jde o hru s pohodovými a již vyhranými hráči staršího věku, kteří neztrácí čas zkouškami a o to častěji hrají, třeba i jen pro sebe…",
+      "description": "Doplním partu starších muzikantů, kteří hrají především country music, ale i folk, blues, případně melodický rock a další ... Rád si zahraju sólově el. kytaru (nebo případně steelku) ... Ideálně mi jde o hru s pohodovými a již vyhranými hráči staršího věku, kteří neztrácí čas zkouškami a o to častěji hrají, třeba i jen pro sebe ... prostředí vůbec nerozhoduje, jde především o muziku.\nPraha ( i její bližší okolí s dobrým parkováním pro auto)",
       "externalLinks": [],
       "influences": [],
       "genres": [],
       "isPrague": true,
       "source": "Hudební bazar",
-      "score": 66,
+      "score": 71,
       "reasons": [
         "Praha 4",
-        "lokální networking"
+        "lokální networking",
+        "podrobný inzerát"
       ]
     },
     {
@@ -2565,32 +2592,6 @@
         "podrobný inzerát",
         "jasný projekt / zkušenosti",
         "Velké Meziříčí"
-      ]
-    },
-    {
-      "id": "hudebnibazar:790284",
-      "title": "Hledáme bubeníka a baskytaristu!",
-      "url": "https://hudebnibazar.cz/hledame-bubenika-a-baskytaristu/ID790284/",
-      "date": "2026-12-09T21:38:00+01:00",
-      "location": "Olomouc",
-      "author": "Fanynka.Vesela",
-      "excerpt": "Ahoj všichni, hledáme bubeníka/bubenici a basáka/basačku do naší energické funkrockové kapely s českou autorskou tvorbou. Věk ideálně 20-50 let. Nejsme úplní amatéři a naše songy vyžadují alespoň trochu hudebního skillu, takže bychom k sobě rádi našli někoho hudebně pokročilejšího s citem pro muziku. Zkušebnu máme v Olomouci.…",
-      "description": "Ahoj všichni, hledáme bubeníka/bubenici a basáka/basačku do naší energické funkrockové kapely s českou autorskou tvorbou.\nVěk ideálně 20-50 let.\nNejsme úplní amatéři a naše songy vyžadují alespoň trochu hudebního skillu, takže bychom k sobě rádi našli někoho hudebně pokročilejšího s citem pro muziku.\nZkušebnu máme v Olomouci.\nNěco z naší tvorby najdeš zde: https://www.youtube.com/@jocose_band\nNapiš, pošleme více info!",
-      "externalLinks": [
-        "https://www.youtube.com/watch?v=uO0BSNMJT48",
-        "https://www.youtube.com/@jocose_band",
-        "https://instagram.com/jocose_band"
-      ],
-      "influences": [],
-      "genres": [],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 78,
-      "reasons": [
-        "podrobný inzerát",
-        "jasný projekt / zkušenosti",
-        "odkaz na profil / ukázku",
-        "Olomouc"
       ]
     },
     {
