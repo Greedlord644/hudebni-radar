@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T19:21:15.365799+00:00",
+  "updatedAt": "2026-12-21T19:31:29.898399+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -368,6 +368,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:800520",
+      "title": "Kytarista hleda Pražskou kapelu",
+      "url": "https://hudebnibazar.cz/kytarista-hleda-prazskou-kapelu/ID800520/",
+      "date": "2026-12-21T20:28:00+01:00",
+      "location": "Praha 4",
+      "author": "Martin.Kadlec3",
+      "excerpt": "Ahoj, jsem kytarista 23 let, hledam kapelu ke ktere bych se mohl přidat, založit. Shoegaze, altrock, ale i akustiky, hlavne folk a jeho variace. Hraju 8 let, kdyztak se ozvi papa.",
+      "description": "Ahoj,\njsem kytarista 23 let, hledam kapelu ke ktere bych se mohl přidat, založit. Shoegaze, altrock, ale i akustiky, hlavne folk a jeho variace. Hraju 8 let, kdyztak se ozvi papa.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 66,
+      "reasons": [
+        "Praha 4",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:800516",
       "title": "Kapela Ante Mortem(Black/thrash) hledá kytaristu",
