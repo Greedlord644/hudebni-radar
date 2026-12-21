@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T08:51:09.187222+00:00",
+  "updatedAt": "2026-12-21T09:01:37.404236+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -368,6 +368,53 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:773145",
+      "title": "Basák v Praze",
+      "url": "https://hudebnibazar.cz/basak-v-praze/ID773145/",
+      "date": "2026-12-21T09:54:00+01:00",
+      "location": "Praha 4",
+      "author": "Petr.P",
+      "excerpt": "Basák z Prahy pokukuje po kapele nebo projektu na méně časté hraní (Nedávám zkoušní 1x týdně, ale hraju, cvičím a je na mě spoleh;) Baví mě melodické věci (rock, pop, soul, jazz), ale nebráním se ani alternativě (post-rock, grunge, hip-hop, blues). P.S. Nedávám zkoušní 1x týdně, ale hraju, cvičím a je na mě spoleh;)",
+      "description": "Basák z Prahy pokukuje po kapele nebo projektu na méně časté hraní (Nedávám zkoušní 1x týdně, ale hraju, cvičím a je na mě spoleh;)\nBaví mě melodické věci (rock, pop, soul, jazz), ale nebráním se ani alternativě (post-rock, grunge, hip-hop, blues).\nP.S. Nedávám zkoušní 1x týdně, ale hraju, cvičím a je na mě spoleh;)",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Grunge"
+      ],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 63,
+      "reasons": [
+        "grunge",
+        "Praha 4"
+      ]
+    },
+    {
+      "id": "hudebnibazar:727629",
+      "title": "Kytarista / kytaristka do kapely Rousing Numbers",
+      "url": "https://hudebnibazar.cz/kytarista-kytaristka-do-kapely-rousing-numbers/ID727629/",
+      "date": "2026-12-21T09:52:00+01:00",
+      "location": "Kroměříž",
+      "author": "Tomas.Holomel",
+      "excerpt": "Ahoj! Kapela Rousing Numbers hledá do svých řad kytaristu nebo kytaristku. Hrajeme autorskou tvorbu na pomezí nu-metalu a moderního rocku. Co nabízíme: • Zázemí vlastní zkušebny v Hulíně • Hotový repertoár + rozpracovaný materiál na nové věci • Zkušenosti s koncertováním, nahráváním i moderní produkcí (hra do clicku / sample) •…",
+      "description": "Ahoj! Kapela Rousing Numbers hledá do svých řad kytaristu nebo kytaristku. Hrajeme autorskou tvorbu na pomezí nu-metalu a moderního rocku.\nCo nabízíme:\n• Zázemí vlastní zkušebny v Hulíně\n• Hotový repertoár + rozpracovaný materiál na nové věci\n• Zkušenosti s koncertováním, nahráváním i moderní produkcí (hra do clicku / sample)\n• Zodpovědný, ale kamarádský přístup a jasný tah na branku\nCo očekáváme:\n• Vlastní spolehlivé vybavení (aparatury/efekty odpovídající žánru)\n• Spolehlivost, dochvilnost a chuť pravidelně zkoušet a koncertovat\n• Schopnost hrát do metronomu / samplů\n• Chuť podílet se na tvorbě nových aranží\nPokud tě náš styl baví a chceš se přidat, ozvi se na tel. nebo napiš zprávu. Rádi pošleme podklady a domluvíme se na zkoušce!",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=UY0mnvwFb50"
+      ],
+      "influences": [],
+      "genres": [
+        "Nu-metal"
+      ],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 94,
+      "reasons": [
+        "nu-metal",
+        "odkaz na profil / ukázku",
+        "Kroměříž"
+      ]
+    },
     {
       "id": "hudebnibazar:799270",
       "title": "PRIMADONNAS - hledáme bubeníka Jižní Čechy / Praha",
@@ -1676,31 +1723,6 @@
       ]
     },
     {
-      "id": "hudebnibazar:727629",
-      "title": "Kytarista / kytaristka do kapely Rousing Numbers",
-      "url": "https://hudebnibazar.cz/kytarista-kytaristka-do-kapely-rousing-numbers/ID727629/",
-      "date": "2026-12-16T09:44:00+01:00",
-      "location": "Kroměříž",
-      "author": "Tomas.Holomel",
-      "excerpt": "Ahoj! Kapela Rousing Numbers hledá do svých řad kytaristu nebo kytaristku. Hrajeme autorskou tvorbu na pomezí nu-metalu a moderního rocku. Co nabízíme: • Zázemí vlastní zkušebny v Hulíně • Hotový repertoár + rozpracovaný materiál na nové věci • Zkušenosti s koncertováním, nahráváním i moderní produkcí (hra do clicku / sample) •…",
-      "description": "Ahoj! Kapela Rousing Numbers hledá do svých řad kytaristu nebo kytaristku. Hrajeme autorskou tvorbu na pomezí nu-metalu a moderního rocku.\nCo nabízíme:\n• Zázemí vlastní zkušebny v Hulíně\n• Hotový repertoár + rozpracovaný materiál na nové věci\n• Zkušenosti s koncertováním, nahráváním i moderní produkcí (hra do clicku / sample)\n• Zodpovědný, ale kamarádský přístup a jasný tah na branku\nCo očekáváme:\n• Vlastní spolehlivé vybavení (aparatury/efekty odpovídající žánru)\n• Spolehlivost, dochvilnost a chuť pravidelně zkoušet a koncertovat\n• Schopnost hrát do metronomu / samplů\n• Chuť podílet se na tvorbě nových aranží\nPokud tě náš styl baví a chceš se přidat, ozvi se na tel. nebo napiš zprávu. Rádi pošleme podklady a domluvíme se na zkoušce!",
-      "externalLinks": [
-        "https://www.youtube.com/watch?v=UY0mnvwFb50"
-      ],
-      "influences": [],
-      "genres": [
-        "Nu-metal"
-      ],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 94,
-      "reasons": [
-        "nu-metal",
-        "odkaz na profil / ukázku",
-        "Kroměříž"
-      ]
-    },
-    {
       "id": "hudebnibazar:774411",
       "title": "Hledáme zpěvačku - Praha - HC/punk/pop",
       "url": "https://hudebnibazar.cz/hledame-zpevacku-praha-hc-punk-pop/ID774411/",
@@ -1859,28 +1881,6 @@
       "reasons": [
         "nu metal",
         "Vrchlabí"
-      ]
-    },
-    {
-      "id": "hudebnibazar:773145",
-      "title": "Basák v Praze",
-      "url": "https://hudebnibazar.cz/basak-v-praze/ID773145/",
-      "date": "2026-12-15T17:11:00+01:00",
-      "location": "Praha 4",
-      "author": "Petr.P",
-      "excerpt": "Basák z Prahy pokukuje po kapele nebo projektu na méně časté hraní (Nedávám zkoušní 1x týdně, ale hraju, cvičím a je na mě spoleh;) Baví mě melodické věci (rock, pop, soul, jazz), ale nebráním se ani alternativě (post-rock, grunge, hip-hop, blues). P.S. Nedávám zkoušní 1x týdně, ale hraju, cvičím a je na mě spoleh;)",
-      "description": "Basák z Prahy pokukuje po kapele nebo projektu na méně časté hraní (Nedávám zkoušní 1x týdně, ale hraju, cvičím a je na mě spoleh;)\nBaví mě melodické věci (rock, pop, soul, jazz), ale nebráním se ani alternativě (post-rock, grunge, hip-hop, blues).\nP.S. Nedávám zkoušní 1x týdně, ale hraju, cvičím a je na mě spoleh;)",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [
-        "Grunge"
-      ],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 63,
-      "reasons": [
-        "grunge",
-        "Praha 4"
       ]
     },
     {
