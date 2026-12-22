@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T19:31:29.581939+00:00",
+  "updatedAt": "2026-12-22T19:41:15.666005+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -388,6 +388,27 @@
     }
   ],
   "interesting": [
+    {
+      "id": "bandmate:97c5ff62-4931-47de-9cb0-8ab69b39e754",
+      "title": "Kytarista s rockovým vystupováním hledá rockovou/metalovou kapelu.",
+      "url": "https://bandmate.cz/inzerat/kytarista-s-rockov-m-vystupov-n-m-hled-rockovou-metalovou-ka-w3Izlz",
+      "date": "2026-12-22T19:35:26.188472+00:00",
+      "location": "Praha",
+      "author": "Martin",
+      "excerpt": "Kytarista s rockovým vystupováním hledá rockovou/metalovou kapelu. Miluju hudbu 70. let, především progresivní rock. King Crimson má v mém srdci speciální místo. Nejsem ale uzavřený ani jiným žánrům – rád si zahraju i něco odlišného a nebráním se experimentování. Ke kytaře jsem se vrátil teprve před měsícem, ale mám za sebou…",
+      "description": "Kytarista s rockovým vystupováním hledá rockovou/metalovou kapelu. Miluju hudbu 70. let, především progresivní rock. King Crimson má v mém srdci speciální místo.\nNejsem ale uzavřený ani jiným žánrům – rád si zahraju i něco odlišného a nebráním se experimentování.\nKe kytaře jsem se vrátil teprve před měsícem, ale mám za sebou zhruba 3 roky aktivního hraní a zkušenosti s jamováním. Na hmatníku se docela dobře orientuju.\nRád bych poznal nové muzikanty, společně si zajamoval a případně si vyzkoušel i hraní v kapele. rock, progressive, psychedelic, metal kytara",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Bandmate",
+      "score": 71,
+      "reasons": [
+        "Praha",
+        "lokální networking",
+        "podrobný inzerát"
+      ]
+    },
     {
       "id": "hudebnibazar:769759",
       "title": "Hledám pohodové rockery...",
