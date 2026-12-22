@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T13:21:08.607910+00:00",
+  "updatedAt": "2026-12-22T13:31:30.233135+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -388,6 +388,29 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:799773",
+      "title": "Basák hledá kapelu - Praha",
+      "url": "https://hudebnibazar.cz/basak-hleda-kapelu-praha/ID799773/",
+      "date": "2026-12-22T14:24:00+01:00",
+      "location": "Praha 8",
+      "author": "Egi",
+      "excerpt": "Ahoj, jsem basák, je mi 30 a hledám kapelu z Prahy, která hraje autorskou tvorbu. Mám za sebou hraní ve dvou rockových kapelách, stylově se pohybuji kolem indie rock, alternative rock (Friday Pilots Club, Kensington, Last Dinosaurs, Foo Fighters). Nehledám styly jako folk, metal, hard rock a podobné, ačkoliv je respektuji a…",
+      "description": "Ahoj, jsem basák, je mi 30 a hledám kapelu z Prahy, která hraje autorskou tvorbu. Mám za sebou hraní ve dvou rockových kapelách, stylově se pohybuji kolem indie rock, alternative rock (Friday Pilots Club, Kensington, Last Dinosaurs, Foo Fighters).\nNehledám styly jako folk, metal, hard rock a podobné, ačkoliv je respektuji a také někdy poslouchám. Rád bych hrál s někým podobně starým, tzn. 25-35 let.\nPište prosím na WhatsApp (, Instagram (egimusick) nebo Facebook (egermaj).",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Alt-rock"
+      ],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 100,
+      "reasons": [
+        "alternative rock",
+        "odkaz na profil / ukázku",
+        "Praha 8"
+      ]
+    },
     {
       "id": "hudebnibazar:787060",
       "title": "Hledáme zpěváka (s kytarou)",
@@ -1630,29 +1653,6 @@
         "lokální networking",
         "odkaz na profil / ukázku",
         "podrobný inzerát"
-      ]
-    },
-    {
-      "id": "hudebnibazar:799773",
-      "title": "Basák hledá kapelu - Praha",
-      "url": "https://hudebnibazar.cz/basak-hleda-kapelu-praha/ID799773/",
-      "date": "2026-12-17T14:10:00+01:00",
-      "location": "Praha 8",
-      "author": "Egi",
-      "excerpt": "Ahoj, jsem basák, je mi 30 a hledám kapelu z Prahy, která hraje autorskou tvorbu. Mám za sebou hraní ve dvou rockových kapelách, stylově se pohybuji kolem indie rock, alternative rock (Friday Pilots Club, Kensington, Last Dinosaurs, Foo Fighters). Nehledám styly jako folk, metal, hard rock a podobné, ačkoliv je respektuji a…",
-      "description": "Ahoj, jsem basák, je mi 30 a hledám kapelu z Prahy, která hraje autorskou tvorbu. Mám za sebou hraní ve dvou rockových kapelách, stylově se pohybuji kolem indie rock, alternative rock (Friday Pilots Club, Kensington, Last Dinosaurs, Foo Fighters).\nNehledám styly jako folk, metal, hard rock a podobné, ačkoliv je respektuji a také někdy poslouchám. Rád bych hrál s někým podobně starým, tzn. 25-35 let.\nPište prosím na WhatsApp (, Instagram (egimusick) nebo Facebook (egermaj).",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [
-        "Alt-rock"
-      ],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 100,
-      "reasons": [
-        "alternative rock",
-        "odkaz na profil / ukázku",
-        "Praha 8"
       ]
     },
     {
