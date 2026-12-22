@@ -1,7 +1,27 @@
 {
-  "updatedAt": "2026-12-22T12:02:27.397956+00:00",
+  "updatedAt": "2026-12-22T12:12:09.821796+00:00",
   "windowDays": 60,
   "singerSeeking": [
+    {
+      "id": "hudebnibazar:787060",
+      "title": "Hledáme zpěváka (s kytarou)",
+      "url": "https://hudebnibazar.cz/hledame-zpevaka-s-kytarou/ID787060/",
+      "date": "2026-12-22T13:08:00+01:00",
+      "location": "Praha 4",
+      "author": "B.G",
+      "excerpt": "Basa, housle, el. kytara, harp, mandolina čekají na zpěváka do country, folku, blues a dalších stylů, s vlastním kytarovým doprovodem (akustickou kytarou). Stačí nám úroveň dobrá amatérská, podpoříme tě instrumentálně sólově - hlavně že rád zpíváš a bydlíš také v Praze (ideálně P4, P10, P11 a okolí ) a byl bys se svou účastí…",
+      "description": "Basa, housle, el. kytara, harp, mandolina čekají na zpěváka do country, folku, blues a dalších stylů, s vlastním kytarovým doprovodem (akustickou kytarou). Stačí nám úroveň dobrá amatérská, podpoříme tě instrumentálně sólově - hlavně že rád zpíváš a bydlíš také v Praze (ideálně P4, P10, P11 a okolí ) a byl bys se svou účastí většinou časově v pohodě (podle potřeby cca 2x až 4x měsíčně). Jde především o vlastní zábavu, nezkouší se - není třeba, máme něco už za sebou, jsme starší ročníky ... Praha",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 62,
+      "reasons": [
+        "kapela hledá zpěv",
+        "Praha 4"
+      ]
+    },
     {
       "id": "hudebnibazar:795535",
       "title": "Zpěvák s kytarou Praha ?",
@@ -65,26 +85,6 @@
       "reasons": [
         "zpěvák hledá kapelu",
         "Praha 5"
-      ]
-    },
-    {
-      "id": "hudebnibazar:787060",
-      "title": "Hledáme zpěváka (s kytarou)",
-      "url": "https://hudebnibazar.cz/hledame-zpevaka-s-kytarou/ID787060/",
-      "date": "2026-12-17T13:34:00+01:00",
-      "location": "Praha 4",
-      "author": "B.G",
-      "excerpt": "Basa, housle, el. kytara, harp, mandolina čekají na zpěváka do country, folku, blues a dalších stylů, s vlastním kytarovým doprovodem (akustickou kytarou). Stačí nám úroveň dobrá amatérská, podpoříme tě instrumentálně sólově - hlavně že rád zpíváš a bydlíš také v Praze (ideálně P4, P10, P11 a okolí ) a byl bys se svou účastí…",
-      "description": "Basa, housle, el. kytara, harp, mandolina čekají na zpěváka do country, folku, blues a dalších stylů, s vlastním kytarovým doprovodem (akustickou kytarou). Stačí nám úroveň dobrá amatérská, podpoříme tě instrumentálně sólově - hlavně že rád zpíváš a bydlíš také v Praze (ideálně P4, P10, P11 a okolí ) a byl bys se svou účastí většinou časově v pohodě (podle potřeby cca 2x až 4x měsíčně). Jde především o vlastní zábavu, nezkouší se - není třeba, máme něco už za sebou, jsme starší ročníky ... Praha",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 62,
-      "reasons": [
-        "kapela hledá zpěv",
-        "Praha 4"
       ]
     },
     {
@@ -388,6 +388,60 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:787060",
+      "title": "Hledáme zpěváka (s kytarou)",
+      "url": "https://hudebnibazar.cz/hledame-zpevaka-s-kytarou/ID787060/",
+      "date": "2026-12-22T13:08:00+01:00",
+      "location": "Praha 4",
+      "author": "B.G",
+      "excerpt": "Basa, housle, el. kytara, harp, mandolina čekají na zpěváka do country, folku, blues a dalších stylů, s vlastním kytarovým doprovodem (akustickou kytarou). Stačí nám úroveň dobrá amatérská, podpoříme tě instrumentálně sólově - hlavně že rád zpíváš a bydlíš také v Praze (ideálně P4, P10, P11 a okolí ) a byl bys se svou účastí…",
+      "description": "Basa, housle, el. kytara, harp, mandolina čekají na zpěváka do country, folku, blues a dalších stylů, s vlastním kytarovým doprovodem (akustickou kytarou). Stačí nám úroveň dobrá amatérská, podpoříme tě instrumentálně sólově - hlavně že rád zpíváš a bydlíš také v Praze (ideálně P4, P10, P11 a okolí ) a byl bys se svou účastí většinou časově v pohodě (podle potřeby cca 2x až 4x měsíčně). Jde především o vlastní zábavu, nezkouší se - není třeba, máme něco už za sebou, jsme starší ročníky ... Praha",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 71,
+      "reasons": [
+        "Praha 4",
+        "lokální networking",
+        "podrobný inzerát"
+      ]
+    },
+    {
+      "id": "hudebnibazar:794691",
+      "title": "Hledáme Zpěváka/Zpěvačku do Modern Metal Kapely",
+      "url": "https://hudebnibazar.cz/hledame-zpevaka-zpevacku-do-modern-metal-kapely/ID794691/",
+      "date": "2026-12-22T13:01:00+01:00",
+      "location": "Ostrava",
+      "author": "Vitek.Krizek",
+      "excerpt": "Zdravím Kytarista (17) a bubeník (16) hledají zpěváka/zpěvačku do modern metalové kapely ve stylu: The Plot In You, Spiritbox, Bad Omens, A Day to Remember a Bring Me The Horizon. Hledáme někoho, kdo by zvládl čistý zpěv. Zpěv a texty bychom chtěli v angličtině. Věk okolo 14-21 let. Zkušebnu máme v Ostravě. Pokud bys měl/a…",
+      "description": "Zdravím\nKytarista (17) a bubeník (16) hledají zpěváka/zpěvačku do modern metalové kapely ve stylu: The Plot In You, Spiritbox, Bad Omens, A Day to Remember a Bring Me The Horizon.\nHledáme někoho, kdo by zvládl čistý zpěv.\nZpěv a texty bychom chtěli v angličtině.\nVěk okolo 14-21 let.\nZkušebnu máme v Ostravě.\nPokud bys měl/a zájem tak klidně napiš, nejlépe na Instagram\n@vitothecross nebo @damianstross\nNíže je odkaz na naší nahrávku:\nhttps://drive.google.com/file/d/1NurvJXZZgWt5Y3n_CCzHwQCZV9cu0Atx/view?usp=sharing",
+      "externalLinks": [
+        "https://drive.google.com/file/d/1NurvJXZZgWt5Y3n_CCzHwQCZV9cu0Atx/view?usp=sharing",
+        "https://instagram.com/vitothecross",
+        "https://instagram.com/damianstross"
+      ],
+      "influences": [
+        "Bring Me The Horizon",
+        "Bad Omens",
+        "Spiritbox",
+        "The Plot In You"
+      ],
+      "genres": [
+        "Modern metal"
+      ],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 100,
+      "reasons": [
+        "Bring Me The Horizon",
+        "Bad Omens",
+        "odkaz na profil / ukázku",
+        "Ostrava"
+      ]
+    },
     {
       "id": "hudebnibazar:800588",
       "title": "Beatdown/Hardcore",
@@ -1602,27 +1656,6 @@
       ]
     },
     {
-      "id": "hudebnibazar:787060",
-      "title": "Hledáme zpěváka (s kytarou)",
-      "url": "https://hudebnibazar.cz/hledame-zpevaka-s-kytarou/ID787060/",
-      "date": "2026-12-17T13:34:00+01:00",
-      "location": "Praha 4",
-      "author": "B.G",
-      "excerpt": "Basa, housle, el. kytara, harp, mandolina čekají na zpěváka do country, folku, blues a dalších stylů, s vlastním kytarovým doprovodem (akustickou kytarou). Stačí nám úroveň dobrá amatérská, podpoříme tě instrumentálně sólově - hlavně že rád zpíváš a bydlíš také v Praze (ideálně P4, P10, P11 a okolí ) a byl bys se svou účastí…",
-      "description": "Basa, housle, el. kytara, harp, mandolina čekají na zpěváka do country, folku, blues a dalších stylů, s vlastním kytarovým doprovodem (akustickou kytarou). Stačí nám úroveň dobrá amatérská, podpoříme tě instrumentálně sólově - hlavně že rád zpíváš a bydlíš také v Praze (ideálně P4, P10, P11 a okolí ) a byl bys se svou účastí většinou časově v pohodě (podle potřeby cca 2x až 4x měsíčně). Jde především o vlastní zábavu, nezkouší se - není třeba, máme něco už za sebou, jsme starší ročníky ... Praha",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 71,
-      "reasons": [
-        "Praha 4",
-        "lokální networking",
-        "podrobný inzerát"
-      ]
-    },
-    {
       "id": "hudebnibazar:772011",
       "title": "Hledám zpěváka/zpěvačku - Praha",
       "url": "https://hudebnibazar.cz/hledam-zpevaka-zpevacku-praha/ID772011/",
@@ -1668,39 +1701,6 @@
       "reasons": [
         "alternativní rock",
         "Brno"
-      ]
-    },
-    {
-      "id": "hudebnibazar:794691",
-      "title": "Hledáme Zpěváka/Zpěvačku do Modern Metal Kapely",
-      "url": "https://hudebnibazar.cz/hledame-zpevaka-zpevacku-do-modern-metal-kapely/ID794691/",
-      "date": "2026-12-17T11:24:00+01:00",
-      "location": "Ostrava",
-      "author": "Vitek.Krizek",
-      "excerpt": "Zdravím Kytarista (17) a bubeník (16) hledají zpěváka/zpěvačku do modern metalové kapely ve stylu: The Plot In You, Spiritbox, Bad Omens, A Day to Remember a Bring Me The Horizon. Hledáme někoho, kdo by zvládl čistý zpěv. Zpěv a texty bychom chtěli v angličtině. Věk okolo 14-21 let. Zkušebnu máme v Ostravě. Pokud bys měl/a…",
-      "description": "Zdravím\nKytarista (17) a bubeník (16) hledají zpěváka/zpěvačku do modern metalové kapely ve stylu: The Plot In You, Spiritbox, Bad Omens, A Day to Remember a Bring Me The Horizon.\nHledáme někoho, kdo by zvládl čistý zpěv.\nZpěv a texty bychom chtěli v angličtině.\nVěk okolo 14-21 let.\nZkušebnu máme v Ostravě.\nPokud bys měl/a zájem tak klidně napiš, nejlépe na Instagram\n@vitothecross nebo @damianstross\nNíže je odkaz na naší nahrávku:\nhttps://drive.google.com/file/d/1NurvJXZZgWt5Y3n_CCzHwQCZV9cu0Atx/view?usp=sharing",
-      "externalLinks": [
-        "https://drive.google.com/file/d/1NurvJXZZgWt5Y3n_CCzHwQCZV9cu0Atx/view?usp=sharing",
-        "https://instagram.com/vitothecross",
-        "https://instagram.com/damianstross"
-      ],
-      "influences": [
-        "Bring Me The Horizon",
-        "Bad Omens",
-        "Spiritbox",
-        "The Plot In You"
-      ],
-      "genres": [
-        "Modern metal"
-      ],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 100,
-      "reasons": [
-        "Bring Me The Horizon",
-        "Bad Omens",
-        "odkaz na profil / ukázku",
-        "Ostrava"
       ]
     },
     {
