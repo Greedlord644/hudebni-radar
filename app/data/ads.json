@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:41:10.099923+00:00",
+  "updatedAt": "2026-12-26T15:51:04.778895+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -388,6 +388,28 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:801064",
+      "title": "Metalový kytarista hledá kapelu/spoluhráče",
+      "url": "https://hudebnibazar.cz/metalovy-kytarista-hleda-kapelu-spoluhrace/ID801064/",
+      "date": "2026-12-26T16:45:00+01:00",
+      "location": "Prostějov",
+      "author": "Jiri.Palenik",
+      "excerpt": "Zdravím, ​je mi 16 let a skoro 4 roky hraju na elektrickou kytaru (hlavně metal a hard rock). Hledám mladé pohodové spoluhráče (bubeníky, basáky, zpěváky) na živé hraní i jen tak pro radost. U metalu se nebráním různým směrům, ale nesedí mi nu-metal a moderní extrémy postavené na 7+ strunách. ​Bydlím v okolí Konice, zkoušet…",
+      "description": "Zdravím,\n​je mi 16 let a skoro 4 roky hraju na elektrickou kytaru (hlavně metal a hard rock). Hledám mladé pohodové spoluhráče (bubeníky, basáky, zpěváky) na živé hraní i jen tak pro radost. U metalu se nebráním různým směrům, ale nesedí mi nu-metal a moderní extrémy postavené na 7+ strunách.\n​Bydlím v okolí Konice, zkoušet bych chtěl v okolí Prostějova a Olomouce (případně po domluvě i u mě). Mám vlastní vybavení i zkušenosti s hraním živě.\n​V případě zájmu prosím pište (zprávu/SMS), na hovory nereaguji.\n​S pozdravem\nJura",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Nu-metal"
+      ],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 88,
+      "reasons": [
+        "nu-metal",
+        "Prostějov"
+      ]
+    },
     {
       "id": "hudebnibazar:788736",
       "title": "NOVĚ VZNIKAJÍCÍ KAPELA HLEDÁ KYTARU",
