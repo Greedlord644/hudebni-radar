@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:11:05.462775+00:00",
+  "updatedAt": "2026-12-26T20:21:11.436523+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -388,6 +388,27 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:801090",
+      "title": "Hledám kapelu",
+      "url": "https://hudebnibazar.cz/hledam-kapelu/ID801090/",
+      "date": "2026-12-26T21:12:00+01:00",
+      "location": "Blansko",
+      "author": "Tomhetsmaker",
+      "excerpt": "Hledám začínající black metalovou kapelu – vokalista Zdravím, je mi 16 let a rád bych se přidal k nějaké mladé, rozjíždějící se black metalové kapele jako vokalista. Nejsem žádný profík, spíš nadšenec do žánru, co si pár měsíců zkouší extrémní vokály, rád píše texty a hledá partu, se kterou by se dalo pravidelně zajamovat,…",
+      "description": "Hledám začínající black metalovou kapelu – vokalista\nZdravím, je mi 16 let a rád bych se přidal k nějaké mladé, rozjíždějící se black metalové kapele jako vokalista.\nNejsem žádný profík, spíš nadšenec do žánru, co si pár měsíců zkouší extrémní vokály, rád píše texty a hledá partu, se kterou by se dalo pravidelně zajamovat, dělat bordel ve zkušebně a postupně tvořit vlastní věci. Důležitější než dokonalá technika je pro mě chuť hrát a sednout si lidsky.\nBaví mě hlavně: Mayhem, Morbid, Darkthrone.\nPokud už máte základ kapely a chybí vám někdo k mikrofonu a nevadí vám že nemám absolutně žádné zkušenosti a teprve se učím, odpovězte na tento inzerát.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 69,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "Blansko"
+      ]
+    },
     {
       "id": "hudebnibazar:785363",
       "title": "Melodic deathmetalová kapela z Prahy hledá bubeníka",
