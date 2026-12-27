@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:31:33.172847+00:00",
+  "updatedAt": "2026-12-27T21:41:11.109108+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -411,6 +411,33 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:801249",
+      "title": "Mladá Grungeová kapela shání koncerty",
+      "url": "https://hudebnibazar.cz/mlada-grungeova-kapela-shani-koncerty/ID801249/",
+      "date": "2026-12-27T22:35:00+01:00",
+      "location": "Hradec Králové",
+      "author": "Eduardmatys1",
+      "excerpt": "Zdravím jsme mladá kapela PaperCuts z Pardubicka a hrajeme převážně alternativní rock 90. let ve stylu kapel jako Nirvana, Alice in Chains nebo Smashing Pumpkins s vlastní tvorbou v angličtině. Rádi bychom si v nejbližších měsících co nejvíce zahráli naživo, a proto hledáme možnosti vystoupení ať už v okolí Pardubic nebo Hradce…",
+      "description": "Zdravím\njsme mladá kapela PaperCuts z Pardubicka a hrajeme převážně alternativní rock 90. let ve stylu kapel jako Nirvana, Alice in Chains nebo Smashing Pumpkins s vlastní tvorbou v angličtině.\nRádi bychom si v nejbližších měsících co nejvíce zahráli naživo, a proto hledáme možnosti vystoupení ať už v okolí Pardubic nebo Hradce Králové, tak i někde dál.\nCo můžeme nabídnout:\n• Vlastní set v délce cca 60 minut\n• Spolehlivost, vlastní nástrojovou aparaturu\n• Aktivní sdílení a propagaci akce na našich sítích\nRádi se přidáme jako předkapela na váš klubový večer, doplníme line-up menšího festivalu nebo s dalšími kapelami společně poskládáme celý večer.\nUkázka naší tvorby\nhttps://open.spotify.com/album/3ZqX8x7bb5g2Ai3wD5MOUr?si=q6iC7grcTQ-KYpavhZMaXA&utm_source=copy-link&sci=spotify%3Acard-config%3A6jdiBGRFUvc9sqdzHbBG\nNejlépe mě prosím kontaktujte na mém osobním instagramovém účtu @edwarrdos, případně na můj",
+      "externalLinks": [
+        "https://open.spotify.com/album/3ZqX8x7bb5g2Ai3wD5MOUr?si=q6iC7grcTQ-KYpavhZMaXA&utm_source=copy-link&sci=spotify%3Acard-config%3A6jdiBGRFUvc9sqdzHbBG",
+        "https://instagram.com/edwarrdos"
+      ],
+      "influences": [],
+      "genres": [
+        "Alt-rock",
+        "Grunge"
+      ],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 94,
+      "reasons": [
+        "alternativní rock",
+        "odkaz na profil / ukázku",
+        "Hradec Králové"
+      ]
+    },
     {
       "id": "hudebnibazar:769759",
       "title": "Hledám pohodové rockery...",
