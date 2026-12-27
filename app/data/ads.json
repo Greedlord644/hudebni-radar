@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:21:13.222090+00:00",
+  "updatedAt": "2026-12-27T21:31:33.172847+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -538,24 +538,25 @@
     },
     {
       "id": "bandmate:1526906a-8604-4718-af29-742ff1847df3",
-      "title": "⬜HLEDÁME KYTARISTU DO NOVÉHO ALTERNATIVNÍHO METALOVÉHO PROJEKTU⬛",
-      "url": "https://bandmate.cz/inzerat/hled-me-kytaristu-do-nov-ho-alternativn-ho-metalov-ho-proje-gMFZU2",
+      "title": "⬜HLEDÁME KYTARISTU DO NOVÉHO NETRADIČNÍHO PROJEKTU⬛",
+      "url": "https://bandmate.cz/inzerat/hled-me-kytaristu-do-nov-ho-netradi-n-ho-projektu-gMFZU2",
       "date": "2026-12-27T13:08:06.394481+00:00",
       "location": "Polička",
       "author": "Adam Novák",
-      "excerpt": "⬜HLEDÁME KYTARISTU DO NOVÉHO ALTERNATIVNÍHO METALOVÉHO PROJEKTU⬛ 📍 Polička (Pardubický kraj) Budujeme autorský projekt s vlastní hudební, zvukovou a vizuální identitou. Skladatelské jádro tvoří rytmika, na kterou chceme postavit specifický tříkytarový koncept. Máme připravený koncept debutového EP, název, logo, vizuální…",
-      "description": "⬜HLEDÁME KYTARISTU DO NOVÉHO ALTERNATIVNÍHO METALOVÉHO PROJEKTU⬛ 📍 Polička (Pardubický kraj)\nBudujeme autorský projekt s vlastní hudební, zvukovou a vizuální identitou. Skladatelské jádro tvoří rytmika, na kterou chceme postavit specifický tříkytarový koncept.\nMáme připravený koncept debutového EP, název, logo, vizuální směřování a rozpracovaná dema.\nHledáme technicky zdatného a spolehlivého kytaristu s vlastním stylem, aparátem a možností pravidelně dojíždět do Poličky. Nehledáme nájemného hráče, ale plnohodnotného člena kapely.\nJsme striktně ANTI-AI.\nKompletní inzerát: https://www.facebook.com/photo/?fbid=2413419629471704&set=a. alternative, metal kytara",
+      "excerpt": "⬜HLEDÁME KYTARISTU DO NOVÉHO NETRADIČNÍHO PROJEKTU⬛ Žánr: Alternativní metal bez žánrových hranic 📍 Polička (Pardubický kraj) Budujeme autorský projekt s vlastní hudební, zvukovou a vizuální identitou. Skladatelské jádro tvoří rytmika, na kterou chceme postavit specifický tříkytarový koncept. Máme připravený koncept debutového…",
+      "description": "⬜HLEDÁME KYTARISTU DO NOVÉHO NETRADIČNÍHO PROJEKTU⬛ Žánr: Alternativní metal bez žánrových hranic\n📍 Polička (Pardubický kraj)\nBudujeme autorský projekt s vlastní hudební, zvukovou a vizuální identitou. Skladatelské jádro tvoří rytmika, na kterou chceme postavit specifický tříkytarový koncept.\nMáme připravený koncept debutového EP, název, logo, vizuální směřování a rozpracovaná dema.\nHledáme technicky zdatného a spolehlivého kytaristu s vlastním stylem, aparátem a možností pravidelně dojíždět do Poličky. Nehledáme nájemného hráče, ale plnohodnotného člena kapely.\nJsme striktně ANTI-AI.\nKompletní inzerát: https://www.facebook.com/photo/?fbid=2413419629471704&set=a. alternative, metal kytara",
       "externalLinks": [
         "https://www.facebook.com/photo/?fbid=2413419629471704&set=a.681223992691285"
       ],
       "influences": [],
-      "genres": [],
+      "genres": [
+        "Alt-metal"
+      ],
       "isPrague": false,
       "source": "Bandmate",
-      "score": 87,
+      "score": 94,
       "reasons": [
-        "podrobný inzerát",
-        "jasný projekt / zkušenosti",
+        "alternativní metal",
         "odkaz na profil / ukázku",
         "Polička"
       ]
