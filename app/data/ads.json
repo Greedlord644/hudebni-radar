@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T15:41:09.773826+00:00",
+  "updatedAt": "2026-12-27T15:51:08.140399+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -388,6 +388,30 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:797232",
+      "title": "Baskytarista do STÍNOVLASE",
+      "url": "https://hudebnibazar.cz/baskytarista-do-stinovlase/ID797232/",
+      "date": "2026-12-27T16:43:00+01:00",
+      "location": "Benešov",
+      "author": "Mara.E.J",
+      "excerpt": "Ahoj! Hledám parťáka, basáka do nové autorské, rockové kapely. Na YT máme první singl a videoklip. Nahraný už máme i druhý singl. Šlapeme do toho jak se dá... Při živých hraních by se nám hodil pěvecký support, hlavně do chorusu a do dvojhlasů. Koncerty se nám rýsují po celé ČR, ale zázemí máme v okrese Benešov. Hledám někoho,…",
+      "description": "Ahoj!\nHledám parťáka, basáka do nové autorské, rockové kapely.\nNa YT máme první singl a videoklip. Nahraný už máme i druhý singl. Šlapeme do toho jak se dá...\nPři živých hraních by se nám hodil pěvecký support, hlavně do chorusu a do dvojhlasů.\nKoncerty se nám rýsují po celé ČR, ale zázemí máme v okrese Benešov.\nHledám někoho, kdo by chtěl dělat hudbu víc než jako koníček.\nChtěli bychom parťáka v našem věku, tedy 20-30 let.\nTak jestli tě to trošku zaujalo, určitě brnkni :-)",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=BTsFo7TV4SQ"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 81,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "odkaz na profil / ukázku",
+        "Benešov"
+      ]
+    },
     {
       "id": "hudebnibazar:787060",
       "title": "Hledáme zpěváka (s kytarou)",
@@ -2079,30 +2103,6 @@
       "reasons": [
         "Praha 9",
         "lokální networking"
-      ]
-    },
-    {
-      "id": "hudebnibazar:797232",
-      "title": "Baskytarista do STÍNOVLASE",
-      "url": "https://hudebnibazar.cz/baskytarista-do-stinovlase/ID797232/",
-      "date": "2026-12-16T21:53:00+01:00",
-      "location": "Benešov",
-      "author": "Mara.E.J",
-      "excerpt": "Ahoj! Hledám parťáka, basáka do nové autorské, rockové kapely. Na YT máme první singl a videoklip. Nahraný už máme i druhý singl. Šlapeme do toho jak se dá... Při živých hraních by se nám hodil pěvecký support, hlavně do chorusu a do dvojhlasů. Koncerty se nám rýsují po celé ČR, ale zázemí máme v okrese Benešov. Hledám někoho,…",
-      "description": "Ahoj!\nHledám parťáka, basáka do nové autorské, rockové kapely.\nNa YT máme první singl a videoklip. Nahraný už máme i druhý singl. Šlapeme do toho jak se dá...\nPři živých hraních by se nám hodil pěvecký support, hlavně do chorusu a do dvojhlasů.\nKoncerty se nám rýsují po celé ČR, ale zázemí máme v okrese Benešov.\nHledám někoho, kdo by chtěl dělat hudbu víc než jako koníček.\nChtěli bychom parťáka v našem věku, tedy 20-30 let.\nTak jestli tě to trošku zaujalo, určitě brnkni :-)",
-      "externalLinks": [
-        "https://www.youtube.com/watch?v=BTsFo7TV4SQ"
-      ],
-      "influences": [],
-      "genres": [],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 81,
-      "reasons": [
-        "podrobný inzerát",
-        "jasný projekt / zkušenosti",
-        "odkaz na profil / ukázku",
-        "Benešov"
       ]
     },
     {
