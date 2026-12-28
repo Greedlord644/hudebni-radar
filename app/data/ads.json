@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T13:41:13.699679+00:00",
+  "updatedAt": "2026-12-28T13:51:14.388032+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -431,6 +431,28 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:801349",
+      "title": "Hledáme zpěv",
+      "url": "https://hudebnibazar.cz/hledame-zpev/ID801349/",
+      "date": "2026-12-28T14:48:00+01:00",
+      "location": "Teplice",
+      "author": "Petr.Melichar3",
+      "excerpt": "Kapela z Ústí nad Labem hrající alternativní rock-metal hledá zpěvačku stylu Floor Jansen, Anette Olson nebo Tarja Turunen. Zpěvákem také nepohrdnem. Jedná se o vlastní tvorbu. Uvítali bychom aktivní přístup k tvoření zpěvu a textu.",
+      "description": "Kapela z Ústí nad Labem hrající alternativní rock-metal hledá zpěvačku stylu Floor Jansen, Anette Olson nebo Tarja Turunen. Zpěvákem také nepohrdnem. Jedná se o vlastní tvorbu. Uvítali bychom aktivní přístup k tvoření zpěvu a textu.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Alt-rock"
+      ],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 88,
+      "reasons": [
+        "alternativní rock",
+        "Teplice"
+      ]
+    },
     {
       "id": "hudebnibazar:801326",
       "title": "Hledáme kytaristu",
