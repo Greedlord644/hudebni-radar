@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T12:41:08.318443+00:00",
+  "updatedAt": "2026-12-28T12:51:09.285804+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -431,6 +431,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:801326",
+      "title": "Hledáme kytaristu",
+      "url": "https://hudebnibazar.cz/hledame-kytaristu/ID801326/",
+      "date": "2026-12-28T13:43:00+01:00",
+      "location": "Praha 2",
+      "author": "Vaclav.Chaloupka2",
+      "excerpt": "Ahoj, hledáme kytaristu do kapely rock, heardrock, americký rock apod. Zkušebna zajištěna. Důležitá je chuť a čas. Klidně volej pro více informací, Venca",
+      "description": "Ahoj, hledáme kytaristu do kapely rock, heardrock, americký rock apod. Zkušebna zajištěna. Důležitá je chuť a čas. Klidně volej pro více informací, Venca",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 69,
+      "reasons": [
+        "Praha 2",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:795974",
       "title": "!!! Zpěvák!!!",
