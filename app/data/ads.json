@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-28T22:31:26.856138+00:00",
+  "updatedAt": "2026-12-28T22:41:18.122685+00:00",
   "windowDays": 60,
   "singerSeeking": [
+    {
+      "id": "hudebnibazar:774411",
+      "title": "Hledáme zpěvačku/zpěváka - Praha - HC/punk/pop",
+      "url": "https://hudebnibazar.cz/hledame-zpevacku-zpevaka-praha-hc-punk-pop/ID774411/",
+      "date": "2026-12-28T23:35:00+01:00",
+      "location": "Praha 1",
+      "author": "Lukas.Triska2",
+      "excerpt": "Nově založená kapela ve složení kytara, basa, bicí. Inspirujeme se kapelou Blood Command. Taková energická směs punku, hardcoru a popu. Máme vlastní zkušebnu v Praze a každý pár let hraní v různých kapelách. Hledáme někoho kdo zvládne čistý zpěv a ideálně i scream. Důležitá je pro nás energie, osobnost a chuť aktivně tvořit…",
+      "description": "Nově založená kapela ve složení kytara, basa, bicí. Inspirujeme se kapelou Blood Command. Taková energická směs punku, hardcoru a popu.\nMáme vlastní zkušebnu v Praze a každý pár let hraní v různých kapelách. Hledáme někoho kdo zvládne čistý zpěv a ideálně i scream. Důležitá je pro nás energie, osobnost a chuť aktivně tvořit vlastní věci.\nPokud tě to zaujalo, ozvi se. Rádi o sobě řekneme víc.",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=f8cutevXNho"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 62,
+      "reasons": [
+        "kapela hledá zpěv",
+        "Praha 1"
+      ]
+    },
     {
       "id": "hudebnibazar:801185",
       "title": "Hledám začínající hudebníky",
@@ -100,28 +122,6 @@
       "excerpt": "Looking for SINGER, NEW SONGS, ROCK, FOLK ROCK, BLUES ROCK. New songs. Hledá se ZPĚVÁK, ROCK, FOLK ROCK, BLUES ROCK. Chci dělat nové songy, rock, folk rock, blues rock.",
       "description": "Looking for SINGER, NEW SONGS, ROCK, FOLK ROCK, BLUES ROCK. New songs.\nHledá se ZPĚVÁK, ROCK, FOLK ROCK, BLUES ROCK. Chci dělat nové songy, rock, folk rock, blues rock.",
       "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 62,
-      "reasons": [
-        "kapela hledá zpěv",
-        "Praha 1"
-      ]
-    },
-    {
-      "id": "hudebnibazar:774411",
-      "title": "Hledáme zpěvačku - Praha - HC/punk/pop",
-      "url": "https://hudebnibazar.cz/hledame-zpevacku-praha-hc-punk-pop/ID774411/",
-      "date": "2026-12-24T00:19:00+01:00",
-      "location": "Praha 1",
-      "author": "Lukas.Triska2",
-      "excerpt": "Zakládáme novou kapelu ve složení kytara, basa, bicí. Inspirujeme se kapelou Blood Command. Taková energická směs punku, hardcoru a popu. Máme vlastní zkušebnu v Praze a každý pár let hraní v různých kapelách. Hledáme zpěvačku, která zvládne čistý zpěv, ideálně i scream. Důležitá je pro nás energie, osobnost a chuť aktivně…",
-      "description": "Zakládáme novou kapelu ve složení kytara, basa, bicí. Inspirujeme se kapelou Blood Command. Taková energická směs punku, hardcoru a popu.\nMáme vlastní zkušebnu v Praze a každý pár let hraní v různých kapelách. Hledáme zpěvačku, která zvládne čistý zpěv, ideálně i scream. Důležitá je pro nás energie, osobnost a chuť aktivně tvořit vlastní věci.\nPokud tě to zaujalo, ozvi se. Rádi o sobě řekneme víc.",
-      "externalLinks": [
-        "https://www.youtube.com/watch?v=f8cutevXNho"
-      ],
       "influences": [],
       "genres": [],
       "isPrague": true,
@@ -431,6 +431,30 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:774411",
+      "title": "Hledáme zpěvačku/zpěváka - Praha - HC/punk/pop",
+      "url": "https://hudebnibazar.cz/hledame-zpevacku-zpevaka-praha-hc-punk-pop/ID774411/",
+      "date": "2026-12-28T23:35:00+01:00",
+      "location": "Praha 1",
+      "author": "Lukas.Triska2",
+      "excerpt": "Nově založená kapela ve složení kytara, basa, bicí. Inspirujeme se kapelou Blood Command. Taková energická směs punku, hardcoru a popu. Máme vlastní zkušebnu v Praze a každý pár let hraní v různých kapelách. Hledáme někoho kdo zvládne čistý zpěv a ideálně i scream. Důležitá je pro nás energie, osobnost a chuť aktivně tvořit…",
+      "description": "Nově založená kapela ve složení kytara, basa, bicí. Inspirujeme se kapelou Blood Command. Taková energická směs punku, hardcoru a popu.\nMáme vlastní zkušebnu v Praze a každý pár let hraní v různých kapelách. Hledáme někoho kdo zvládne čistý zpěv a ideálně i scream. Důležitá je pro nás energie, osobnost a chuť aktivně tvořit vlastní věci.\nPokud tě to zaujalo, ozvi se. Rádi o sobě řekneme víc.",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=f8cutevXNho"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 86,
+      "reasons": [
+        "Praha 1",
+        "lokální networking",
+        "odkaz na profil / ukázku",
+        "podrobný inzerát"
+      ]
+    },
     {
       "id": "hudebnibazar:797600",
       "title": "ALTERACT - searchin' for singer",
@@ -1509,30 +1533,6 @@
       "reasons": [
         "Praha 4",
         "lokální networking"
-      ]
-    },
-    {
-      "id": "hudebnibazar:774411",
-      "title": "Hledáme zpěvačku - Praha - HC/punk/pop",
-      "url": "https://hudebnibazar.cz/hledame-zpevacku-praha-hc-punk-pop/ID774411/",
-      "date": "2026-12-24T00:19:00+01:00",
-      "location": "Praha 1",
-      "author": "Lukas.Triska2",
-      "excerpt": "Zakládáme novou kapelu ve složení kytara, basa, bicí. Inspirujeme se kapelou Blood Command. Taková energická směs punku, hardcoru a popu. Máme vlastní zkušebnu v Praze a každý pár let hraní v různých kapelách. Hledáme zpěvačku, která zvládne čistý zpěv, ideálně i scream. Důležitá je pro nás energie, osobnost a chuť aktivně…",
-      "description": "Zakládáme novou kapelu ve složení kytara, basa, bicí. Inspirujeme se kapelou Blood Command. Taková energická směs punku, hardcoru a popu.\nMáme vlastní zkušebnu v Praze a každý pár let hraní v různých kapelách. Hledáme zpěvačku, která zvládne čistý zpěv, ideálně i scream. Důležitá je pro nás energie, osobnost a chuť aktivně tvořit vlastní věci.\nPokud tě to zaujalo, ozvi se. Rádi o sobě řekneme víc.",
-      "externalLinks": [
-        "https://www.youtube.com/watch?v=f8cutevXNho"
-      ],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 86,
-      "reasons": [
-        "Praha 1",
-        "lokální networking",
-        "odkaz na profil / ukázku",
-        "podrobný inzerát"
       ]
     },
     {
