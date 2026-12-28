@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:11:04.792227+00:00",
+  "updatedAt": "2026-12-28T08:21:55.443135+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -411,6 +411,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:785807",
+      "title": "VOLNÝ KYTARISTA",
+      "url": "https://hudebnibazar.cz/volny-kytarista/ID785807/",
+      "date": "2026-12-28T09:14:00+01:00",
+      "location": "Praha 4",
+      "author": "Gogen.77",
+      "excerpt": "Hledám schopné muzikanty (kapelu) co tvoří nebo chtějí tvořit, pouze vlastní muziku... (Hard Rock / Sofistikovaný Metal) Jen Praha.",
+      "description": "Hledám schopné muzikanty (kapelu) co tvoří nebo chtějí tvořit, pouze vlastní muziku...\n(Hard Rock / Sofistikovaný Metal)\nJen Praha.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 66,
+      "reasons": [
+        "Praha 4",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:799773",
       "title": "Basák hledá kapelu - Praha",
@@ -1386,26 +1406,6 @@
         "Semily",
         "lokální networking",
         "odkaz na profil / ukázku"
-      ]
-    },
-    {
-      "id": "hudebnibazar:785807",
-      "title": "VOLNÝ KYTARISTA",
-      "url": "https://hudebnibazar.cz/volny-kytarista/ID785807/",
-      "date": "2026-12-22T11:34:00+01:00",
-      "location": "Praha 4",
-      "author": "Gogen.77",
-      "excerpt": "Hledám schopné muzikanty (kapelu) co tvoří nebo chtějí tvořit, pouze vlastní muziku... (Hard Rock / Sofistikovaný Metal) Jen Praha.",
-      "description": "Hledám schopné muzikanty (kapelu) co tvoří nebo chtějí tvořit, pouze vlastní muziku...\n(Hard Rock / Sofistikovaný Metal)\nJen Praha.",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 66,
-      "reasons": [
-        "Praha 4",
-        "lokální networking"
       ]
     },
     {
