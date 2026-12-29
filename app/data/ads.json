@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T10:51:08.429813+00:00",
+  "updatedAt": "2026-12-29T11:02:31.079642+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -431,6 +431,30 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:801507",
+      "title": "Do Rockového sboru MELODY hledáme muže - zpěváky. 🎤✨",
+      "url": "https://hudebnibazar.cz/do-rockoveho-sboru-melody-hledame-muze-zpevaky/ID801507/",
+      "date": "2026-12-29T12:01:00+01:00",
+      "location": "Praha 5",
+      "author": "Katerina.Skalova",
+      "excerpt": "Ahoj, do našeho Rockového sboru MELODY hledáme muže - zpěváky. 🎤✨ Zpíváme rock, pop a občas muzikál. Vystupujeme, nahráváme, ale hlavně si zpěv užíváme. Jsme amatérský sbor, který sdílí nadšení pro zpěv a hudbu a přátelskou atmosféru. Moc rádi vás přivítáme mezi sebe. Zkoušíme úterky od 17h v Praze na Andělu. ☺️ V případě zájmu…",
+      "description": "Ahoj,\ndo našeho Rockového sboru MELODY hledáme muže - zpěváky. 🎤✨\nZpíváme rock, pop a občas muzikál. Vystupujeme, nahráváme, ale hlavně si zpěv užíváme. Jsme amatérský sbor, který sdílí nadšení pro zpěv a hudbu a přátelskou atmosféru. Moc rádi vás přivítáme mezi sebe.\nZkoušíme úterky od 17h v Praze na Andělu. ☺️ V případě zájmu vyplňte přihlášku na webu a budu vás kontaktovat s detaily. :)\nVíce o nás můžete zjistit tady: https://www.rockovysbormelody.cz/",
+      "externalLinks": [
+        "https://www.rockovysbormelody.cz/"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 86,
+      "reasons": [
+        "Praha 5",
+        "lokální networking",
+        "odkaz na profil / ukázku",
+        "podrobný inzerát"
+      ]
+    },
     {
       "id": "bandmate:1b476d49-1a05-4191-9548-487f09fe6be0",
       "title": "Hledám kapelu",
@@ -6842,27 +6866,6 @@
         "alt metal",
         "odkaz na profil / ukázku",
         "Praha 4"
-      ]
-    },
-    {
-      "id": "bandmate:d2b4a26d-8118-40ea-9898-d2aaa4fc7460",
-      "title": "Praha – hledáme zpěvačku | blues, americana, country, folk",
-      "url": "https://bandmate.cz/inzerat/praha-hled-me-zp-va-ku-blues-americana-country-folk-wV0nwN",
-      "date": "2026-10-30T10:52:10.117157+00:00",
-      "location": "Praha",
-      "author": "Tomas Prihonsky",
-      "excerpt": "Praha – hledáme zpěvačku | blues, americana, country, folk Jsme dva muzikanti – kytarista a bubeník – a hledáme zpěvačku, která má ráda dobrou americkou muziku a chtěla by s námi vytvořit malou kapelu. Hudebně nás baví blues, americana, country, folk, roots a soul. Inspirací jsou například Bonnie Raitt, Susan Tedeschi, Emmylou…",
-      "description": "Praha – hledáme zpěvačku | blues, americana, country, folk Jsme dva muzikanti – kytarista a bubeník – a hledáme zpěvačku, která má ráda dobrou americkou muziku a chtěla by s námi vytvořit malou kapelu. Hudebně nás baví blues, americana, country, folk, roots a soul. Inspirací jsou například Bonnie Raitt, Susan Tedeschi, Emmylou Harris, JJ Cale nebo Eric Clapton. Nechceme se uzavírat do jednoho žánru. Máme rádi klidnější melodickou hudbu, příjemný groove, kytarové party a prostor pro improvizaci. Repertoár převážně anglicky. Cílem je společně zkoušet, vytvořit repertoár a vystupovat v menších klubech, barech a kavárnách v Praze a okolí. Nehledáme nutně profesionálku; důležitý je hudební cit, osobitý hlas, spolehlivost a radost ze společného hraní. Pokud tě to oslovuje, ozvi se přes tento server, rádi si poslechneme ukázku zpěvu a domluvíme společné kytara",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Bandmate",
-      "score": 74,
-      "reasons": [
-        "Praha",
-        "lokální networking",
-        "podrobný inzerát"
       ]
     }
   ]
