@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T19:51:13.611959+00:00",
+  "updatedAt": "2026-12-29T20:01:32.849243+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -431,6 +431,30 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:734251",
+      "title": "Bicí hledají kapelu",
+      "url": "https://hudebnibazar.cz/bici-hledaji-kapelu/ID734251/",
+      "date": "2026-12-29T20:52:00+01:00",
+      "location": "Česká Lípa",
+      "author": "Pali.Palicka",
+      "excerpt": "Ahoj všem, hledám kapelu Liberecký kraj žánr pop rock, grunge, modern rock ,hlavní je aby to všechny bavilo, věk 40+ díky za nabídky",
+      "description": "Ahoj všem, hledám kapelu Liberecký kraj žánr pop rock, grunge, modern rock ,hlavní je aby to všechny bavilo, věk 40+ díky za nabídky",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Modern rock",
+        "Grunge"
+      ],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 64,
+      "reasons": [
+        "modern rock",
+        "grunge",
+        "Česká Lípa"
+      ]
+    },
     {
       "id": "hudebnibazar:797765",
       "title": "Hledá se bubeník pro melodický metal (Hranice)",
