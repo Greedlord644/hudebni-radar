@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:21:09.664041+00:00",
+  "updatedAt": "2026-12-29T22:31:22.554534+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -431,6 +431,30 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:799680",
+      "title": "pop, dance projekt - spojit síly",
+      "url": "https://hudebnibazar.cz/pop-dance-projekt-spojit-sily/ID799680/",
+      "date": "2026-12-29T23:27:00+01:00",
+      "location": "Praha 9",
+      "author": "V.G",
+      "excerpt": "ahoj, někdo popíkový, taneční.... spojit síly - jen vlastní tvorba, +- jako erasure, pet shop boys, roxette... :-) https://www.youtube.com/@allthevogue1992/videos",
+      "description": "ahoj,\nněkdo popíkový, taneční.... spojit síly - jen vlastní tvorba, +- jako erasure, pet shop boys, roxette... :-)\nhttps://www.youtube.com/@allthevogue1992/videos",
+      "externalLinks": [
+        "https://www.youtube.com/@allthevogue1992/videos",
+        "https://instagram.com/allthevogue1992"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 84,
+      "reasons": [
+        "Praha 9",
+        "lokální networking",
+        "odkaz na profil / ukázku"
+      ]
+    },
     {
       "id": "hudebnibazar:783198",
       "title": "Hledáme baskytaristu (rock, autorská tvorba)",
@@ -1734,30 +1758,6 @@
         "jasný projekt / zkušenosti",
         "odkaz na profil / ukázku",
         "Náchod"
-      ]
-    },
-    {
-      "id": "hudebnibazar:799680",
-      "title": "pop, dance projekt - spojit síly",
-      "url": "https://hudebnibazar.cz/pop-dance-projekt-spojit-sily/ID799680/",
-      "date": "2026-12-23T15:20:00+01:00",
-      "location": "Praha 9",
-      "author": "V.G",
-      "excerpt": "ahoj, někdo popíkový, taneční.... spojit síly - jen vlastní tvorba, +- jako erasure, pet shop boys, roxette... :-) https://www.youtube.com/@allthevogue1992/videos",
-      "description": "ahoj,\nněkdo popíkový, taneční.... spojit síly - jen vlastní tvorba, +- jako erasure, pet shop boys, roxette... :-)\nhttps://www.youtube.com/@allthevogue1992/videos",
-      "externalLinks": [
-        "https://www.youtube.com/@allthevogue1992/videos",
-        "https://instagram.com/allthevogue1992"
-      ],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 84,
-      "reasons": [
-        "Praha 9",
-        "lokální networking",
-        "odkaz na profil / ukázku"
       ]
     },
     {
