@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:02:19.911059+00:00",
+  "updatedAt": "2026-12-29T02:11:53.507579+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -431,6 +431,27 @@
     }
   ],
   "interesting": [
+    {
+      "id": "bandmate:1b476d49-1a05-4191-9548-487f09fe6be0",
+      "title": "Hledám kapelu",
+      "url": "https://bandmate.cz/inzerat/hled-m-kapelu-G6sTl2",
+      "date": "2026-12-29T02:03:02.501071+00:00",
+      "location": "Praha",
+      "author": "Jay",
+      "excerpt": "Hledám kapelu Ahoj jsem Jay. Je mi 16 let a hledám kapelu nebo partu muzikantů, se kterýma bych mohla založit kapelu nebo se mohla přidat, případně k lidem, kteří právě zakládají novou kapelu a hledají zpěvačku. S kapelou bych do budoucna chtěla koncertovat dělat radost lidem našemi písněmi a snažit se prorazit a dotáhnout to…",
+      "description": "Hledám kapelu Ahoj jsem Jay. Je mi 16 let a hledám kapelu nebo partu muzikantů, se kterýma bych mohla založit kapelu nebo se mohla přidat, případně k lidem, kteří právě zakládají novou kapelu a hledají zpěvačku.\nS kapelou bych do budoucna chtěla koncertovat dělat radost lidem našemi písněmi a snažit se prorazit a dotáhnout to co nejdál.\nZpěvu se věnuji už přibližně 10 let a mám za sebou spoustu zkušeností z pěveckých soutěží a divadelního prostředí, včetně projektů na profesionálnější úrovni pop, indie, country, klasika, experimentální, house, world zpěv",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Bandmate",
+      "score": 77,
+      "reasons": [
+        "Praha",
+        "lokální networking",
+        "podrobný inzerát"
+      ]
+    },
     {
       "id": "hudebnibazar:774411",
       "title": "Hledáme zpěvačku/zpěváka - Praha - HC/punk/pop",
