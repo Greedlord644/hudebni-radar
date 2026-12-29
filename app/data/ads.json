@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T21:41:09.908352+00:00",
+  "updatedAt": "2026-12-29T21:51:03.009329+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -456,6 +456,31 @@
         "jasný projekt / zkušenosti",
         "odkaz na profil / ukázku",
         "Hradec Králové"
+      ]
+    },
+    {
+      "id": "bandmate:f7c55823-3119-4bd0-9795-54b595153953",
+      "title": "REPLAY (Brno) hledá zpěváka nebo zpěvačku",
+      "url": "https://bandmate.cz/inzerat/replay-brno-hled-zp-v-ka-nebo-zp-va-ku-EA8WZX",
+      "date": "2026-12-29T21:48:20.344501+00:00",
+      "location": "Brno",
+      "author": "Radovan Přikryl",
+      "excerpt": "REPLAY (Brno) hledá zpěváka nebo zpěvačku Jsme nová brněnská kapela Replay, kterou tvoří bývalá polovina členů skupiny The Balladist. S písničkou Time jsme se celý měsíc drželi na prvním místě hitparády Rádia Krokodýl. Hledáme zpěváka nebo zpěvačku z Brna ve věku do 30 let, se zajímavým hlasem a chutí podílet se na vlastní…",
+      "description": "REPLAY (Brno) hledá zpěváka nebo zpěvačku Jsme nová brněnská kapela Replay, kterou tvoří bývalá polovina členů skupiny The Balladist. S písničkou Time jsme se celý měsíc drželi na prvním místě hitparády Rádia Krokodýl.\nHledáme zpěváka nebo zpěvačku z Brna ve věku do 30 let, se zajímavým hlasem a chutí podílet se na vlastní tvorbě. Schopnost psát texty je výhodou.\nZkušebnu máme v centru Brna na Kraví hoře.\nPokud tě to zaujalo, napiš nám pár slov o sobě a pošli krátkou ukázku svého zpěvu. Stačí nahrávka na mobil.\nUkázky naší předchozí tvorby:\nSpotify: https://open.spotify.com/artist/3M7vrlXNzEh2qgQIwtqnEv\nBandzone: https://bandzone.cz/the-balladist\nKontakt:\nRadovan Přikryl\nTel.: zpěv",
+      "externalLinks": [
+        "https://open.spotify.com/artist/3M7vrlXNzEh2qgQIwtqnEv",
+        "https://bandzone.cz/the-balladist"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Bandmate",
+      "score": 87,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "odkaz na profil / ukázku",
+        "Brno"
       ]
     },
     {
