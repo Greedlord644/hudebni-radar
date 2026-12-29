@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:11:12.897788+00:00",
+  "updatedAt": "2026-12-29T13:21:07.417407+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -431,6 +431,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:786121",
+      "title": "Kapela Zales chce koncertovat",
+      "url": "https://hudebnibazar.cz/kapela-zales-chce-koncertovat/ID786121/",
+      "date": "2026-12-29T14:10:00+01:00",
+      "location": "Praha 6",
+      "author": "Krystof.Mrazek",
+      "excerpt": "Čau, jsme mladá punk-rocková kapela z Prahy. Hledáme kapely na společné koncerty nebo místa kde hrát. Složení: 2x kytara, basa, bicí Aparatury i bicí máme, PA zatím ne",
+      "description": "Čau, jsme mladá punk-rocková kapela z Prahy. Hledáme kapely na společné koncerty nebo místa kde hrát.\nSložení: 2x kytara, basa, bicí\nAparatury i bicí máme, PA zatím ne",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 69,
+      "reasons": [
+        "Praha 6",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:801507",
       "title": "Do Rockového sboru MELODY hledáme muže - zpěváky. 🎤✨",
@@ -6789,27 +6809,6 @@
       "reasons": [
         "Praha 4",
         "lokální networking"
-      ]
-    },
-    {
-      "id": "hudebnibazar:790687",
-      "title": "Seeking Musicians for Celtic Metal Project",
-      "url": "https://hudebnibazar.cz/seeking-musicians-for-celtic-metal-project/ID790687/",
-      "date": "2026-10-30T14:20:00+01:00",
-      "location": "Ostrava",
-      "author": "E.G",
-      "excerpt": "Hey everyone!! I'm looking to start a Celtic/folk metal band in the Ostrava area. The main focus is driving, atmospheric Celtic metal, mixing original songs with authentic Irish trad arrangements... though I definitely would like to weave in some doom elements and slow-burning riffs as well. Think Cruachan, Primordial, and…",
-      "description": "Hey everyone!! I'm looking to start a Celtic/folk metal band in the Ostrava area.\nThe main focus is driving, atmospheric Celtic metal, mixing original songs with authentic Irish trad arrangements... though I definitely would like to weave in some doom elements and slow-burning riffs as well. Think Cruachan, Primordial, and early Ulver (Bergtatt), with a bit of Mael Mórdha weight when things get heavier. Having lived in Ireland for 13 years, I want to bring actual trad material into heavy arrangements rather than just generic folk melodies, with the addition of creating original stuff. The plan is to build a solid setup, write and record an album, and get out on stage.\nI’m completely flexible with the lineup. Whether you play guitar, bass, drums, or traditional instruments (bouzouki, violin, flute, tin whistle, accordion, etc.), or handle vocals (harsh, clean, folk) if you like the style and want to collaborate, let's talk. Synergy matters way more to me than filling a traditional setup, tbh.\nLogistics could be already taken care of, I can have a rehearsal spot just outside Ostrava with a possibly low split rent ready to go.\nIf you're interested, shoot me a message with a quick intro!\nApologies for the message in English, but I'm not originally Czech!",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 69,
-      "reasons": [
-        "podrobný inzerát",
-        "jasný projekt / zkušenosti",
-        "Ostrava"
       ]
     }
   ]
