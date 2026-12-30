@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:21:09.355393+00:00",
+  "updatedAt": "2026-12-30T13:31:25.792362+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -451,6 +451,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:801724",
+      "title": "Hledám country partu/kapelu",
+      "url": "https://hudebnibazar.cz/hledam-country-partu-kapelu/ID801724/",
+      "date": "2026-12-30T13:58:00+01:00",
+      "location": "Praha 4",
+      "author": "B.G",
+      "excerpt": "Doplním partu muzikantů, kteří hrají především country music, ale i folk, blues, případně melodický rock a další ... Rád si zahraju sólovou kytaru (nebo steelku) ... Jde o hru s pohodovými hráči staršího věku, kteří neztrácí čas zkouškami a o to častěji hrají, třeba i jen pro sebe ... prostředí vůbec nerozhoduje, jde především…",
+      "description": "Doplním partu muzikantů, kteří hrají především country music, ale i folk, blues, případně melodický rock a další ... Rád si zahraju sólovou kytaru (nebo steelku) ... Jde o hru s pohodovými hráči staršího věku, kteří neztrácí čas zkouškami a o to častěji hrají, třeba i jen pro sebe ... prostředí vůbec nerozhoduje, jde především o muziku.\nPraha ( i její bližší okolí s dobrým parkováním pro auto)",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 66,
+      "reasons": [
+        "Praha 4",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:761277",
       "title": "SINGER WANTED, ROCK/FOLK ROCK",
