@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:32:04.479165+00:00",
+  "updatedAt": "2026-12-30T16:42:05.146448+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -451,6 +451,32 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:800660",
+      "title": "Zpěvák/ Zpěvačka - rock/ metal",
+      "url": "https://hudebnibazar.cz/zpevak-zpevacka-rock-metal/ID800660/",
+      "date": "2026-12-30T17:33:00+01:00",
+      "location": "Praha-západ",
+      "author": "Venca.Schornik",
+      "excerpt": "Ahoj, hledáme do kapely zpěváka/ zpěvačku - vlastní tvorba - rock/metal. Vlastní zkušebna v okolí Sedlčan - případně Praha Odkaz na demo - https://soundcloud.com/venca-schorn-k/15mg Máme toho mnohem víc, nebojte se napsat.",
+      "description": "Ahoj, hledáme do kapely zpěváka/ zpěvačku - vlastní tvorba - rock/metal.\nVlastní zkušebna v okolí Sedlčan - případně Praha\nOdkaz na demo - https://soundcloud.com/venca-schorn-k/15mg\nMáme toho mnohem víc, nebojte se napsat.",
+      "externalLinks": [
+        "https://soundcloud.com/venca-schorn-k/15mg"
+      ],
+      "influences": [],
+      "genres": [
+        "Emo"
+      ],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 78,
+      "reasons": [
+        "emo",
+        "odkaz na profil / ukázku",
+        "vlastní tvorba",
+        "Praha-západ"
+      ]
+    },
     {
       "id": "hudebnibazar:800269",
       "title": "Trojka hledá zpěváka / zpěvačku !!!",
@@ -1904,29 +1930,6 @@
         "Praha",
         "lokální networking",
         "podrobný inzerát"
-      ]
-    },
-    {
-      "id": "hudebnibazar:800660",
-      "title": "Zpěvák/ Zpěvačka - rock/ metal",
-      "url": "https://hudebnibazar.cz/zpevak-zpevacka-rock-metal/ID800660/",
-      "date": "2026-12-22T17:29:00+01:00",
-      "location": "Praha-západ",
-      "author": "Venca.Schornik",
-      "excerpt": "Ahoj, hledáme do kapely zpěváka/ zpěvačku - vlastní tvorba - rock/metal. Vlastní zkušebna v okolí Sedlčan - případně Praha Odkaz na demo - viz odkaz Máme toho mnohem víc, nebojte se napsat.",
-      "description": "Ahoj, hledáme do kapely zpěváka/ zpěvačku - vlastní tvorba - rock/metal.\nVlastní zkušebna v okolí Sedlčan - případně Praha\nOdkaz na demo - viz odkaz\nMáme toho mnohem víc, nebojte se napsat.",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [
-        "Emo"
-      ],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 66,
-      "reasons": [
-        "emo",
-        "vlastní tvorba",
-        "Praha-západ"
       ]
     },
     {
