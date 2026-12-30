@@ -1,7 +1,27 @@
 {
-  "updatedAt": "2026-12-30T12:21:12.760679+00:00",
+  "updatedAt": "2026-12-30T12:31:29.807291+00:00",
   "windowDays": 60,
   "singerSeeking": [
+    {
+      "id": "hudebnibazar:761277",
+      "title": "SINGER WANTED, ROCK/FOLK ROCK",
+      "url": "https://hudebnibazar.cz/singer-wanted-rock-folk-rock/ID761277/",
+      "date": "2026-12-30T13:28:00+01:00",
+      "location": "Praha 1",
+      "author": "Petr.Burke",
+      "excerpt": "Looking for SINGER, NEW SONGS, ROCK, FOLK ROCK, BLUES ROCK. New songs. Hledá se ZPĚVÁK, ROCK, FOLK ROCK, BLUES ROCK. Chci dělat nové songy, rock, folk rock, blues rock.",
+      "description": "Looking for SINGER, NEW SONGS, ROCK, FOLK ROCK, BLUES ROCK. New songs.\nHledá se ZPĚVÁK, ROCK, FOLK ROCK, BLUES ROCK. Chci dělat nové songy, rock, folk rock, blues rock.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 62,
+      "reasons": [
+        "kapela hledá zpěv",
+        "Praha 1"
+      ]
+    },
     {
       "id": "hudebnibazar:801678",
       "title": "Zpěvačka hledá kapelu – R&B / Soul / Jazz / Blues / Pop",
@@ -150,26 +170,6 @@
         "kapela hledá zpěv",
         "Praha 8",
         "Alt-rock"
-      ]
-    },
-    {
-      "id": "hudebnibazar:761277",
-      "title": "SINGER WANTED, ROCK/FOLK ROCK",
-      "url": "https://hudebnibazar.cz/singer-wanted-rock-folk-rock/ID761277/",
-      "date": "2026-12-25T10:50:00+01:00",
-      "location": "Praha 1",
-      "author": "Petr.Burke",
-      "excerpt": "Looking for SINGER, NEW SONGS, ROCK, FOLK ROCK, BLUES ROCK. New songs. Hledá se ZPĚVÁK, ROCK, FOLK ROCK, BLUES ROCK. Chci dělat nové songy, rock, folk rock, blues rock.",
-      "description": "Looking for SINGER, NEW SONGS, ROCK, FOLK ROCK, BLUES ROCK. New songs.\nHledá se ZPĚVÁK, ROCK, FOLK ROCK, BLUES ROCK. Chci dělat nové songy, rock, folk rock, blues rock.",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 62,
-      "reasons": [
-        "kapela hledá zpěv",
-        "Praha 1"
       ]
     },
     {
@@ -451,6 +451,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:761277",
+      "title": "SINGER WANTED, ROCK/FOLK ROCK",
+      "url": "https://hudebnibazar.cz/singer-wanted-rock-folk-rock/ID761277/",
+      "date": "2026-12-30T13:28:00+01:00",
+      "location": "Praha 1",
+      "author": "Petr.Burke",
+      "excerpt": "Looking for SINGER, NEW SONGS, ROCK, FOLK ROCK, BLUES ROCK. New songs. Hledá se ZPĚVÁK, ROCK, FOLK ROCK, BLUES ROCK. Chci dělat nové songy, rock, folk rock, blues rock.",
+      "description": "Looking for SINGER, NEW SONGS, ROCK, FOLK ROCK, BLUES ROCK. New songs.\nHledá se ZPĚVÁK, ROCK, FOLK ROCK, BLUES ROCK. Chci dělat nové songy, rock, folk rock, blues rock.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 66,
+      "reasons": [
+        "Praha 1",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:801678",
       "title": "Zpěvačka hledá kapelu – R&B / Soul / Jazz / Blues / Pop",
@@ -1729,26 +1749,6 @@
         "Praha 5",
         "lokální networking",
         "podrobný inzerát"
-      ]
-    },
-    {
-      "id": "hudebnibazar:761277",
-      "title": "SINGER WANTED, ROCK/FOLK ROCK",
-      "url": "https://hudebnibazar.cz/singer-wanted-rock-folk-rock/ID761277/",
-      "date": "2026-12-25T10:50:00+01:00",
-      "location": "Praha 1",
-      "author": "Petr.Burke",
-      "excerpt": "Looking for SINGER, NEW SONGS, ROCK, FOLK ROCK, BLUES ROCK. New songs. Hledá se ZPĚVÁK, ROCK, FOLK ROCK, BLUES ROCK. Chci dělat nové songy, rock, folk rock, blues rock.",
-      "description": "Looking for SINGER, NEW SONGS, ROCK, FOLK ROCK, BLUES ROCK. New songs.\nHledá se ZPĚVÁK, ROCK, FOLK ROCK, BLUES ROCK. Chci dělat nové songy, rock, folk rock, blues rock.",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 66,
-      "reasons": [
-        "Praha 1",
-        "lokální networking"
       ]
     },
     {
