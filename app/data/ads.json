@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:41:08.810164+00:00",
+  "updatedAt": "2026-12-30T13:51:09.621195+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -451,6 +451,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:784002",
+      "title": "Kytarista hledá Trash metal band",
+      "url": "https://hudebnibazar.cz/kytarista-hleda-trash-metal-band/ID784002/",
+      "date": "2026-12-30T14:49:00+01:00",
+      "location": "Praha-západ",
+      "author": "D.Vi",
+      "excerpt": "Ahoj. Hledám partičku, která postrádá kytaru na trash, crossover trash, trash/death. Já 35 let, kousek od Prahy, ale nemám problém dojezdu v rozumné vzdálenosti. Zkušenosti s podiem a vlastní gear mám🙂🤘",
+      "description": "Ahoj. Hledám partičku, která postrádá kytaru na trash, crossover trash, trash/death. Já 35 let, kousek od Prahy, ale nemám problém dojezdu v rozumné vzdálenosti. Zkušenosti s podiem a vlastní gear mám🙂🤘",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 66,
+      "reasons": [
+        "Praha-západ",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:801724",
       "title": "Hledám country partu/kapelu",
@@ -4408,26 +4428,6 @@
         "jasný projekt / zkušenosti",
         "odkaz na profil / ukázku",
         "Kroměříž"
-      ]
-    },
-    {
-      "id": "hudebnibazar:784002",
-      "title": "Kytarista hledá Trash metal band",
-      "url": "https://hudebnibazar.cz/kytarista-hleda-trash-metal-band/ID784002/",
-      "date": "2026-11-29T18:18:00+01:00",
-      "location": "Praha-západ",
-      "author": "D.Vi",
-      "excerpt": "Ahoj. Hledám partičku, která postrádá kytaru na trash, crossover trash, trash/death. Já 35 let, kousek od Prahy, ale nemám problém dojezdu v rozumné vzdálenosti. Zkušenosti s podiem a vlastní gear mám🙂🤘",
-      "description": "Ahoj. Hledám partičku, která postrádá kytaru na trash, crossover trash, trash/death. Já 35 let, kousek od Prahy, ale nemám problém dojezdu v rozumné vzdálenosti. Zkušenosti s podiem a vlastní gear mám🙂🤘",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 66,
-      "reasons": [
-        "Praha-západ",
-        "lokální networking"
       ]
     },
     {
