@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:51:06.701324+00:00",
+  "updatedAt": "2026-12-31T16:01:29.658059+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -451,6 +451,27 @@
     }
   ],
   "interesting": [
+    {
+      "id": "bandmate:a9cb946c-8fe1-4db1-b65e-5f33c0392d61",
+      "title": "hledame rytmickeho kytatistu do metal/rock kapely",
+      "url": "https://bandmate.cz/inzerat/hledame-rytmickeho-kytatistu-do-metal-rock-kapely-C2tS3D",
+      "date": "2026-12-31T15:59:47.249141+00:00",
+      "location": "Praha",
+      "author": "Dan",
+      "excerpt": "hledame rytmickeho kytatistu do metal/rock kapely hledame rytmickeho kytaristu do rock/metal kapely, zatim presny zanr nevime, to se domluvime az zjistime ze vsichni spolu fungujeme. ani jeden z nas neni moc zkuseny, je nam 14-15 let a hledame clena od 14 do 16 let. zatim mame basaka, prvniho kytaristu a bubenika. mame najitou…",
+      "description": "hledame rytmickeho kytatistu do metal/rock kapely hledame rytmickeho kytaristu do rock/metal kapely, zatim presny zanr nevime, to se domluvime az zjistime ze vsichni spolu fungujeme. ani jeden z nas neni moc zkuseny, je nam 14-15 let a hledame clena od 14 do 16 let. zatim mame basaka, prvniho kytaristu a bubenika. mame najitou zkusebnu na karlaku kam bychom pravdepodobne chodili, ale muzeme se domluvit na jinou rock, metal kytara",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Bandmate",
+      "score": 71,
+      "reasons": [
+        "Praha",
+        "lokální networking",
+        "podrobný inzerát"
+      ]
+    },
     {
       "id": "hudebnibazar:794505",
       "title": "Insinistra looking for a bassist",
