@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:31:25.711202+00:00",
+  "updatedAt": "2026-12-31T16:41:49.319463+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -451,6 +451,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:801931",
+      "title": "Hledáme metalového bubeníka - groove, thrash, death, sludge.",
+      "url": "https://hudebnibazar.cz/hledame-metaloveho-bubenika-groove-thrash-death-sludge/ID801931/",
+      "date": "2026-12-31T17:32:00+01:00",
+      "location": "Praha 4",
+      "author": "Filip.Mleziva",
+      "excerpt": "Je mi 18, mám skoro danou dohromady metalovou kapelu, budeme hrát starší metal, nejspíš death a sludge, každopádně dost heavy. Všichni jsme z Prahy a okolí. Potřebujeme bubenici nebo bubeníka v rozmezí tak 15-21 let. Bylo by fajn, kdybys umělx hrát rychle, nebo groovy, nebo nějak zajímavě, nebo ideálně všechno dohromady! Neboj…",
+      "description": "Je mi 18, mám skoro danou dohromady metalovou kapelu, budeme hrát starší metal, nejspíš death a sludge, každopádně dost heavy. Všichni jsme z Prahy a okolí. Potřebujeme bubenici nebo bubeníka v rozmezí tak 15-21 let. Bylo by fajn, kdybys umělx hrát rychle, nebo groovy, nebo nějak zajímavě, nebo ideálně všechno dohromady! Neboj se ozvat, bubeníků je málo!",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 66,
+      "reasons": [
+        "Praha 4",
+        "lokální networking"
+      ]
+    },
     {
       "id": "bandmate:a3a9cf94-c213-4009-82e8-d8ecab3013df",
       "title": "Hledáme metalového bubeníka - groove, thrash, death, sludge",
