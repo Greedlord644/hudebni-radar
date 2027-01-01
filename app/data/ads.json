@@ -1,7 +1,27 @@
 {
-  "updatedAt": "2027-01-01T22:51:08.304406+00:00",
+  "updatedAt": "2027-01-01T23:01:33.469332+00:00",
   "windowDays": 60,
   "singerSeeking": [
+    {
+      "id": "bandmate:7d165d83-63f9-4b64-b7b0-41c1b895b6a8",
+      "title": "Zpěvačka a vokalistka hledá kapelu!",
+      "url": "https://bandmate.cz/inzerat/zp-va-ka-a-vokalistka-hled-kapelu-d2AMHO",
+      "date": "2027-01-01T22:53:30.068507+00:00",
+      "location": "Praha",
+      "author": "Ellie",
+      "excerpt": "Zpěvačka a vokalistka hledá kapelu! Ahoj, jsem Ellie, jsem z Prahy a moc mi chybí vystupování na podiu:) Ráda bych našla nějakou super partu která chce hrát a vystupovat a společně získávat nové zkušenosti. Byla bych ráda kdyby se věkovka držela okolo mě (18). Jak jsem psala chci hlavně vystupovat takže bych ráda našla skupinu…",
+      "description": "Zpěvačka a vokalistka hledá kapelu! Ahoj, jsem Ellie, jsem z Prahy a moc mi chybí vystupování na podiu:) Ráda bych našla nějakou super partu která chce hrát a vystupovat a společně získávat nové zkušenosti. Byla bych ráda kdyby se věkovka držela okolo mě (18). Jak jsem psala chci hlavně vystupovat takže bych ráda našla skupinu která už za s sebou nějaké vystupování má a nestojí pouze u zkoušek. Jsem otevřená téměř všem žánrům:) kytara,basa,bicí,klávesy,saxofon,trumpeta,housle,jiný,zpěv",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Bandmate",
+      "score": 62,
+      "reasons": [
+        "zpěvák hledá kapelu",
+        "Praha"
+      ]
+    },
     {
       "id": "hudebnibazar:801319",
       "title": "Hledáme zpěváka s kytarou . . .",
@@ -431,6 +451,27 @@
     }
   ],
   "interesting": [
+    {
+      "id": "bandmate:7d165d83-63f9-4b64-b7b0-41c1b895b6a8",
+      "title": "Zpěvačka a vokalistka hledá kapelu!",
+      "url": "https://bandmate.cz/inzerat/zp-va-ka-a-vokalistka-hled-kapelu-d2AMHO",
+      "date": "2027-01-01T22:53:30.068507+00:00",
+      "location": "Praha",
+      "author": "Ellie",
+      "excerpt": "Zpěvačka a vokalistka hledá kapelu! Ahoj, jsem Ellie, jsem z Prahy a moc mi chybí vystupování na podiu:) Ráda bych našla nějakou super partu která chce hrát a vystupovat a společně získávat nové zkušenosti. Byla bych ráda kdyby se věkovka držela okolo mě (18). Jak jsem psala chci hlavně vystupovat takže bych ráda našla skupinu…",
+      "description": "Zpěvačka a vokalistka hledá kapelu! Ahoj, jsem Ellie, jsem z Prahy a moc mi chybí vystupování na podiu:) Ráda bych našla nějakou super partu která chce hrát a vystupovat a společně získávat nové zkušenosti. Byla bych ráda kdyby se věkovka držela okolo mě (18). Jak jsem psala chci hlavně vystupovat takže bych ráda našla skupinu která už za s sebou nějaké vystupování má a nestojí pouze u zkoušek. Jsem otevřená téměř všem žánrům:) kytara,basa,bicí,klávesy,saxofon,trumpeta,housle,jiný,zpěv",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Bandmate",
+      "score": 71,
+      "reasons": [
+        "Praha",
+        "lokální networking",
+        "podrobný inzerát"
+      ]
+    },
     {
       "id": "hudebnibazar:802103",
       "title": "Hledáme zpěv HC/punk/metal",
