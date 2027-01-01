@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T10:11:06.285267+00:00",
+  "updatedAt": "2027-01-01T10:21:05.867230+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -472,6 +472,26 @@
       "score": 69,
       "reasons": [
         "Praha 4",
+        "lokální networking"
+      ]
+    },
+    {
+      "id": "bandmate:301ff2cd-63f2-40f5-a749-deb531f63327",
+      "title": "hledame zpevaka do metal/rock kapely",
+      "url": "https://bandmate.cz/inzerat/hledame-zpevaka-do-metal-rock-kapely-sva6st",
+      "date": "2027-01-01T10:11:27.434782+00:00",
+      "location": "Praha",
+      "author": "Dan",
+      "excerpt": "hledame zpevaka do metal/rock kapely hledame zpevaka do metal/rock kapely, bylo by idealni kdyby umel normalne zpivat ale i treba fry screamy atd., mame zkusebnu v praze na karlaku, a hledame clena veku 14-16 rock, metal zpěv",
+      "description": "hledame zpevaka do metal/rock kapely hledame zpevaka do metal/rock kapely, bylo by idealni kdyby umel normalne zpivat ale i treba fry screamy atd., mame zkusebnu v praze na karlaku, a hledame clena veku 14-16 rock, metal zpěv",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Bandmate",
+      "score": 66,
+      "reasons": [
+        "Praha",
         "lokální networking"
       ]
     },
