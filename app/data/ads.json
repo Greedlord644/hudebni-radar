@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T21:02:32.147670+00:00",
+  "updatedAt": "2027-01-01T21:11:02.595140+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -431,6 +431,32 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:802103",
+      "title": "Hledáme zpěv HC/punk/metal",
+      "url": "https://hudebnibazar.cz/hledame-zpev-hc-punk-metal/ID802103/",
+      "date": "2027-01-01T22:02:00+01:00",
+      "location": "Praha 21",
+      "author": "Jakub.Krajcovic",
+      "excerpt": "Zdar. Zkušená sebranka se spoustou koncertů v zádech, hledá někoho, kdo by se ujal zpěvu v našem novém projektu. Ukázku posílám v odkaze níže : https://youtu.be/t9CRLyM-6zg Facebook : Jakub Krajčovič nebo Instagram Jakub Krajčo Piš ozvi se kamkoli ;) zdar 🤟",
+      "description": "Zdar. Zkušená sebranka se spoustou koncertů v zádech, hledá někoho, kdo by se ujal zpěvu v našem novém projektu. Ukázku posílám v odkaze níže :\nhttps://youtu.be/t9CRLyM-6zg\nFacebook : Jakub Krajčovič nebo Instagram Jakub Krajčo\nPiš ozvi se kamkoli ;) zdar 🤟",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=t9CRLyM-6zg",
+        "https://youtu.be/t9CRLyM-6zg",
+        "https://instagram.com/Jakub",
+        "https://facebook.com/Jakub"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 84,
+      "reasons": [
+        "Praha 21",
+        "lokální networking",
+        "odkaz na profil / ukázku"
+      ]
+    },
     {
       "id": "hudebnibazar:799775",
       "title": "Kytarista 25 let hledá:",
