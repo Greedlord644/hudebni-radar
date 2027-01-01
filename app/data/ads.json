@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T00:51:11.761553+00:00",
+  "updatedAt": "2027-01-01T01:01:28.585808+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -451,6 +451,30 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:801963",
+      "title": "Korepetitor/klavírista",
+      "url": "https://hudebnibazar.cz/korepetitor-klavirista/ID801963/",
+      "date": "2027-01-01T01:55:00+01:00",
+      "location": "Karviná",
+      "author": "Anezka.Skopalova",
+      "excerpt": "Ahoj, jsme ženský pěvecký sbor v Havířově a hledáme někoho, kdo by nás doprovázel na zkouškách a koncertech na klavír. Jsme fajn parta a scházíme se každé úterý v KDPB od 18 hod. www.youtube.com/@sborcanticorumhavirov",
+      "description": "Ahoj, jsme ženský pěvecký sbor v Havířově a hledáme někoho, kdo by nás doprovázel na zkouškách a koncertech na klavír. Jsme fajn parta a scházíme se každé úterý v KDPB od 18 hod.\nwww.youtube.com/@sborcanticorumhavirov",
+      "externalLinks": [
+        "https://instagram.com/sborcanticorumhavirov"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 75,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "odkaz na profil / ukázku",
+        "Karviná"
+      ]
+    },
     {
       "id": "hudebnibazar:801931",
       "title": "Hledáme metalového bubeníka - groove, thrash, death, sludge.",
