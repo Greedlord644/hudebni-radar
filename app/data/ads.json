@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:51:05.132560+00:00",
+  "updatedAt": "2027-01-01T10:01:28.900071+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -431,6 +431,30 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:788089",
+      "title": "Hledá se basák",
+      "url": "https://hudebnibazar.cz/hleda-se-basak/ID788089/",
+      "date": "2027-01-01T10:56:00+01:00",
+      "location": "Uherské Hradiště",
+      "author": "Tomas.Pa",
+      "excerpt": "Čau všichni, v kapele Shreds hledáme basáka. Nedávno jsme vydali druhé album a náš baskytarista musel odejít. Hledáme hlavně pohodového člověka, co má chuť hrát a bude ho to bavit. Zkušebnu máme ve Strážnici. Pokud bys měl zájem nebo o někom věděl, budeme rádi, když přijedeš na zkoušku!",
+      "description": "Čau všichni, v kapele Shreds hledáme basáka. Nedávno jsme vydali druhé album a náš baskytarista musel odejít. Hledáme hlavně pohodového člověka, co má chuť hrát a bude ho to bavit. Zkušebnu máme ve Strážnici. Pokud bys měl zájem nebo o někom věděl, budeme rádi, když přijedeš na zkoušku!",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=G1BkTSaKT3E"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 78,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "odkaz na profil / ukázku",
+        "Uherské Hradiště"
+      ]
+    },
     {
       "id": "hudebnibazar:784806",
       "title": "HLEDÁM AUTORSKÝ BAND",
@@ -1881,30 +1905,6 @@
         "Praha 5",
         "lokální networking",
         "podrobný inzerát"
-      ]
-    },
-    {
-      "id": "hudebnibazar:788089",
-      "title": "Hledá se basák",
-      "url": "https://hudebnibazar.cz/hleda-se-basak/ID788089/",
-      "date": "2026-12-25T10:25:00+01:00",
-      "location": "Uherské Hradiště",
-      "author": "Tomas.Pa",
-      "excerpt": "Čau všichni, v kapele Shreds hledáme basáka. Nedávno jsme vydali druhé album a náš baskytarista musel odejít. Hledáme hlavně pohodového člověka, co má chuť hrát a bude ho to bavit. Zkušebnu máme ve Strážnici. Pokud bys měl zájem nebo o někom věděl, budeme rádi, když přijedeš na zkoušku!",
-      "description": "Čau všichni, v kapele Shreds hledáme basáka. Nedávno jsme vydali druhé album a náš baskytarista musel odejít. Hledáme hlavně pohodového člověka, co má chuť hrát a bude ho to bavit. Zkušebnu máme ve Strážnici. Pokud bys měl zájem nebo o někom věděl, budeme rádi, když přijedeš na zkoušku!",
-      "externalLinks": [
-        "https://www.youtube.com/watch?v=G1BkTSaKT3E"
-      ],
-      "influences": [],
-      "genres": [],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 78,
-      "reasons": [
-        "podrobný inzerát",
-        "jasný projekt / zkušenosti",
-        "odkaz na profil / ukázku",
-        "Uherské Hradiště"
       ]
     },
     {
