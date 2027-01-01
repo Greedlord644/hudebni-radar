@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:31:19.860635+00:00",
+  "updatedAt": "2027-01-01T19:41:08.922133+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -431,6 +431,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:799775",
+      "title": "Kytarista 25 let hledá:",
+      "url": "https://hudebnibazar.cz/kytarista-25-let-hleda/ID799775/",
+      "date": "2027-01-01T20:39:00+01:00",
+      "location": "Plzeň",
+      "author": "Jt.Guitars",
+      "excerpt": "Ahoj, je mi 25 let a hledám kapelu, se kterou bych mohl pravidelně hrát, zkoušet a vystupovat. Jsem kytarista, který má zkušenosti z rockové kapely a živého hraní (hraji tak aktivně přes 5let). Zvládám doprovodnou i sólovou kytaru a mám vlastní a podle mého oka slušný vybavení. Nejbližší je mi rock a hard rock, ale nebráním se…",
+      "description": "Ahoj, je mi 25 let a hledám kapelu, se kterou bych mohl pravidelně hrát, zkoušet a vystupovat.\nJsem kytarista, který má zkušenosti z rockové kapely a živého hraní (hraji tak aktivně přes 5let). Zvládám doprovodnou i sólovou kytaru a mám vlastní a podle mého oka slušný vybavení.\nNejbližší je mi rock a hard rock, ale nebráním se ani dalším hudebním směrům.\nRád bych touto cestou našel partu lidí, se kterými si hudebně i lidsky sedneme a budeme mít společný cíl – dělat dobrou muziku a užít si to na pódiu :-D\nPřevážně bych si představoval partu lidí +- do 30 let.\nMěl bych ale sebou také nějaké podmínky :-)\nPreferuju hraní na klasický lampový aparát s reproboxem\nDále použití vlastního in-ear monitoringu, který budu mít u sebe v racku, kde mám ještě další věci, jako bezdrát ke kytaře, ladičku a jednoduchourozvodnu. :-)\nDále mohu nabídnou, že semnou se může do kapely zapojit i zvukař s vlastní technikou, takže o tuhle stránku by bylo postaráno :-)\n📍 Plzeň a okolí.\nV případě zájmu budu rád za zprávu! :-)",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 66,
+      "reasons": [
+        "podrobný inzerát",
+        "Plzeň"
+      ]
+    },
     {
       "id": "hudebnibazar:797735",
       "title": "Zkušený kytarista hledá metalovou kapelu",
@@ -2726,26 +2746,6 @@
         "odkaz na profil / ukázku",
         "vlastní tvorba",
         "Praha 4"
-      ]
-    },
-    {
-      "id": "hudebnibazar:799775",
-      "title": "Kytarista 25 let hledá:",
-      "url": "https://hudebnibazar.cz/kytarista-25-let-hleda/ID799775/",
-      "date": "2026-12-17T14:19:00+01:00",
-      "location": "Plzeň",
-      "author": "Jt.Guitars",
-      "excerpt": "Ahoj, je mi 25 let a hledám kapelu, se kterou bych mohl pravidelně hrát, zkoušet a vystupovat. Jsem kytarista, který má zkušenosti z rockové kapely a živého hraní (hraji tak aktivně přes 5let). Zvládám doprovodnou i sólovou kytaru a mám vlastní a podle mého oka slušný vybavení. Nejbližší je mi rock a hard rock, ale nebráním se…",
-      "description": "Ahoj, je mi 25 let a hledám kapelu, se kterou bych mohl pravidelně hrát, zkoušet a vystupovat.\nJsem kytarista, který má zkušenosti z rockové kapely a živého hraní (hraji tak aktivně přes 5let). Zvládám doprovodnou i sólovou kytaru a mám vlastní a podle mého oka slušný vybavení.\nNejbližší je mi rock a hard rock, ale nebráním se ani dalším hudebním směrům.\nRád bych touto cestou našel partu lidí, se kterými si hudebně i lidsky sedneme a budeme mít společný cíl – dělat dobrou muziku a užít si to na pódiu :-D\nPřevážně bych si představoval partu lidí +- do 30 let.\nMěl bych ale sebou také nějaké podmínky :-)\nPreferuju hraní na klasický lampový aparát s reproboxem\nDále použití vlastního in-ear monitoringu, který budu mít u sebe v racku, kde mám ještě další věci, jako bezdrát ke kytaře, ladičku a jednoduchourozvodnu. :-)\nDále mohu nabídnou, že semnou se může do kapely zapojit i zvukař s vlastní technikou, takže o tuhle stránku by bylo postaráno :-)\n📍 Plzeň a okolí.\nV případě zájmu budu rád za zprávu! :-)",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 66,
-      "reasons": [
-        "podrobný inzerát",
-        "Plzeň"
       ]
     },
     {
