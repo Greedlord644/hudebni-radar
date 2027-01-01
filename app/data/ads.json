@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:01:27.456361+00:00",
+  "updatedAt": "2027-01-01T09:11:03.819811+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -431,6 +431,28 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:799391",
+      "title": "Zlín - Zpěv - HLEDÁM kapelu",
+      "url": "https://hudebnibazar.cz/zlin-zpev-hledam-kapelu/ID799391/",
+      "date": "2027-01-01T10:03:00+01:00",
+      "location": "Zlín",
+      "author": "O.M",
+      "excerpt": "Hledám kapelu, jsem stylově nevyhraněný, nicméně na pomezí rocku a metalu/nu metalu by to nebylo špatný. Pop/rock trošku energičtější není problém. Zpívám pár let, je mi 39, nyní po delší pauze, takže se hodnotím jako lehce pokročilý začátečník. Je spousta práce přede mnou, nicméně základy mám. Kapela se zkušebnou a zpěvovým…",
+      "description": "Hledám kapelu, jsem stylově nevyhraněný, nicméně na pomezí rocku a metalu/nu metalu by to nebylo špatný. Pop/rock trošku energičtější není problém.\nZpívám pár let, je mi 39, nyní po delší pauze, takže se hodnotím jako lehce pokročilý začátečník. Je spousta práce přede mnou, nicméně základy mám.\nKapela se zkušebnou a zpěvovým apcem vítana. Místo ideálně pouze Zlín.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [
+        "Nu-metal"
+      ],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 88,
+      "reasons": [
+        "nu metal",
+        "Zlín"
+      ]
+    },
     {
       "id": "hudebnibazar:801963",
       "title": "Korepetitor/klavírista",
@@ -1818,28 +1840,6 @@
         "alternative rock",
         "odkaz na profil / ukázku",
         "Praha 8"
-      ]
-    },
-    {
-      "id": "hudebnibazar:799391",
-      "title": "Zlín - Zpěv - HLEDÁM kapelu",
-      "url": "https://hudebnibazar.cz/zlin-zpev-hledam-kapelu/ID799391/",
-      "date": "2026-12-25T12:06:00+01:00",
-      "location": "Zlín",
-      "author": "O.M",
-      "excerpt": "Hledám kapelu, jsem stylově nevyhraněný, nicméně na pomezí rocku a metalu/nu metalu by to nebylo špatný. Pop/rock trošku energičtější není problém. Zpívám pár let, je mi 39, nyní po delší pauze, takže se hodnotím jako lehce pokročilý začátečník. Je spousta práce přede mnou, nicméně základy mám. Kapela se zkušebnou a zpěvovým…",
-      "description": "Hledám kapelu, jsem stylově nevyhraněný, nicméně na pomezí rocku a metalu/nu metalu by to nebylo špatný. Pop/rock trošku energičtější není problém.\nZpívám pár let, je mi 39, nyní po delší pauze, takže se hodnotím jako lehce pokročilý začátečník. Je spousta práce přede mnou, nicméně základy mám.\nKapela se zkušebnou a zpěvovým apcem vítana. Místo ideálně pouze Zlín.",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [
-        "Nu-metal"
-      ],
-      "isPrague": false,
-      "source": "Hudební bazar",
-      "score": 88,
-      "reasons": [
-        "nu metal",
-        "Zlín"
       ]
     },
     {
