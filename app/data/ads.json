@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T19:11:03.092386+00:00",
+  "updatedAt": "2027-01-02T19:21:02.717436+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -451,6 +451,30 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:802268",
+      "title": "Společné hraní Drum&Fun",
+      "url": "https://hudebnibazar.cz/spolecne-hrani-drum-fun/ID802268/",
+      "date": "2027-01-02T20:15:00+01:00",
+      "location": "Brno",
+      "author": "Lukas.Cech",
+      "excerpt": "Rádi bychom v novém roce pokračovali ve společném hraní pro lidi, kteří si rádi zahrají, nebo zazpívají a nechtějí hrát v klasické kapele. Profláklé skladby žánrů rock/pop/funk. Časově neděle večer 18-21h, párkrát do měsíce. Obsazení: zpěv, kytara, klávesy, basa,bicí....nebráníme se i jiným nástrojům. Zkušebna a vybavení řešit…",
+      "description": "Rádi bychom v novém roce pokračovali ve společném hraní pro lidi, kteří si rádi zahrají, nebo zazpívají a nechtějí hrát v klasické kapele.\nProfláklé skladby žánrů rock/pop/funk.\nČasově neděle večer 18-21h, párkrát do měsíce.\nObsazení: zpěv, kytara, klávesy, basa,bicí....nebráníme se i jiným nástrojům.\nZkušebna a vybavení řešit nemusíš. A je to zdarma!\nNemusíš být hvězda, jde o radost z hudby.\nPokud Tě to zaujalo, ozvi se a probereme playlist",
+      "externalLinks": [
+        "https://www.youtube.com/watch?v=2uzC4JSEv30"
+      ],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 75,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "odkaz na profil / ukázku",
+        "Brno"
+      ]
+    },
     {
       "id": "bandmate:aafaf813-2df8-4df7-869c-9bf83ac2d763",
       "title": "Hledám kapelu",
