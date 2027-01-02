@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T20:21:28.844360+00:00",
+  "updatedAt": "2027-01-02T20:31:22.474662+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -451,6 +451,27 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:802274",
+      "title": "Hledáme baskytaru",
+      "url": "https://hudebnibazar.cz/hledame-baskytaru/ID802274/",
+      "date": "2027-01-02T21:22:00+01:00",
+      "location": "Brno",
+      "author": "Musik.22",
+      "excerpt": "Jsme zpěvačka, kytarista a bubeník z Brna. Do nového projektu hledáme pohodového člověka, se kterým si sedneme hudebně i lidsky. Vlastní tvorba, české texty, líbí se nám rock a punk, ale jsme otevřeni různým žánrům. Ozvi se, zkusíme si zahrát, pokecáme o představách a uvidí se. Zkušebnu máme zajištěnou. Začátečník nevadí,…",
+      "description": "Jsme zpěvačka, kytarista a bubeník z Brna. Do nového projektu hledáme pohodového člověka, se kterým si sedneme hudebně i lidsky.\nVlastní tvorba, české texty, líbí se nám rock a punk, ale jsme otevřeni různým žánrům.\nOzvi se, zkusíme si zahrát, pokecáme o představách a uvidí se.\nZkušebnu máme zajištěnou.\nZačátečník nevadí, důležitá je chuť se učit a zlepšovat.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 69,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "Brno"
+      ]
+    },
     {
       "id": "hudebnibazar:802268",
       "title": "Společné hraní Drum&Fun",
