@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T10:11:03.952345+00:00",
+  "updatedAt": "2027-01-02T10:21:26.298779+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -451,6 +451,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:785807",
+      "title": "VOLNÝ KYTARISTA",
+      "url": "https://hudebnibazar.cz/volny-kytarista/ID785807/",
+      "date": "2027-01-02T11:11:00+01:00",
+      "location": "Praha 4",
+      "author": "Gogen.77",
+      "excerpt": "Hledám schopné muzikanty (kapelu) co tvoří nebo chtějí tvořit, pouze vlastní muziku... (Hard Rock / Sofistikovaný Metal) Jen Praha.",
+      "description": "Hledám schopné muzikanty (kapelu) co tvoří nebo chtějí tvořit, pouze vlastní muziku...\n(Hard Rock / Sofistikovaný Metal)\nJen Praha.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Hudební bazar",
+      "score": 66,
+      "reasons": [
+        "Praha 4",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:785618",
       "title": "Live bubeníka & kytaristu do death metalové kapely",
@@ -1681,26 +1701,6 @@
       "author": "Allen.Novak",
       "excerpt": "Cuss Jsem kytarista, je mi 19, hraju cca 2 roky. Chci založit kapelu a za měsíc jet na celosvětovou turné. Žánrově jsem zaměřen na 70-80s Hard Rock. Nejvíc mě inspirují: Guns N’ Roses, Mötley Crüe, Led Zeppelin, Def Leppard, KISS apod. cekam na vase odpovedi",
       "description": "Cuss\nJsem kytarista, je mi 19, hraju cca 2 roky.\nChci založit kapelu a za měsíc jet na celosvětovou turné.\nŽánrově jsem zaměřen na 70-80s Hard Rock.\nNejvíc mě inspirují: Guns N’ Roses, Mötley Crüe, Led Zeppelin, Def Leppard, KISS apod.\ncekam na vase odpovedi",
-      "externalLinks": [],
-      "influences": [],
-      "genres": [],
-      "isPrague": true,
-      "source": "Hudební bazar",
-      "score": 66,
-      "reasons": [
-        "Praha 4",
-        "lokální networking"
-      ]
-    },
-    {
-      "id": "hudebnibazar:785807",
-      "title": "VOLNÝ KYTARISTA",
-      "url": "https://hudebnibazar.cz/volny-kytarista/ID785807/",
-      "date": "2026-12-28T09:14:00+01:00",
-      "location": "Praha 4",
-      "author": "Gogen.77",
-      "excerpt": "Hledám schopné muzikanty (kapelu) co tvoří nebo chtějí tvořit, pouze vlastní muziku... (Hard Rock / Sofistikovaný Metal) Jen Praha.",
-      "description": "Hledám schopné muzikanty (kapelu) co tvoří nebo chtějí tvořit, pouze vlastní muziku...\n(Hard Rock / Sofistikovaný Metal)\nJen Praha.",
       "externalLinks": [],
       "influences": [],
       "genres": [],
