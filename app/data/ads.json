@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T11:40:59.533517+00:00",
+  "updatedAt": "2027-01-02T11:51:02.956509+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -451,6 +451,27 @@
     }
   ],
   "interesting": [
+    {
+      "id": "hudebnibazar:802172",
+      "title": "Hledám kytaristu (Old-School Black Metal)",
+      "url": "https://hudebnibazar.cz/hledam-kytaristu-old-school-black-metal/ID802172/",
+      "date": "2027-01-02T12:49:00+01:00",
+      "location": "Blansko",
+      "author": "Tomhetsmaker",
+      "excerpt": "Zdravím, jsem vokalista a textař (16 let) a zakládám kapelu ve stylu první a druhé vlny black metalu (Bathory, Venom, Mayhem, Morbid, Darkthrone). Hledám hlavně kytaristu v podobném věku, (16-19) který má chuť tvořit syrové riffy pro starou školu – klidně i začátečníka, se kterým se společně vyhrajeme ve zkušebně. Mám hotové…",
+      "description": "Zdravím, jsem vokalista a textař (16 let) a zakládám kapelu ve stylu první a druhé vlny black metalu (Bathory, Venom, Mayhem, Morbid, Darkthrone). Hledám hlavně kytaristu v podobném věku, (16-19) který má chuť tvořit syrové riffy pro starou školu – klidně i začátečníka, se kterým se společně vyhrajeme ve zkušebně.\nMám hotové vlastní texty v angličtině a jasnou představu o směru kapely. Postupně chci doplnit i basu a bicí, ale kytara je teď pro mě základ, od kterého se odpíchneme.\nJsem z Blanska, ale můžu dojíždět po celém Jihomoravském případně i Pardubickém kraji.",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": false,
+      "source": "Hudební bazar",
+      "score": 69,
+      "reasons": [
+        "podrobný inzerát",
+        "jasný projekt / zkušenosti",
+        "Blansko"
+      ]
+    },
     {
       "id": "hudebnibazar:785807",
       "title": "VOLNÝ KYTARISTA",
