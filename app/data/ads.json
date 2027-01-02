@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T18:31:20.501510+00:00",
+  "updatedAt": "2027-01-02T18:41:09.659224+00:00",
   "windowDays": 60,
   "singerSeeking": [
     {
@@ -451,6 +451,26 @@
     }
   ],
   "interesting": [
+    {
+      "id": "bandmate:aafaf813-2df8-4df7-869c-9bf83ac2d763",
+      "title": "Hledám kapelu",
+      "url": "https://bandmate.cz/inzerat/hled-m-kapelu-OUkTg5",
+      "date": "2027-01-02T18:40:07.47596+00:00",
+      "location": "Praha",
+      "author": "Míša",
+      "excerpt": "Hledám kapelu Měl by někdo zájem o holku, co má ráda hudbu? Základy hry na piano akustickou kytaru, elektrickou neumím, dobře zvládnu i flétnu. Na žánru tolik nezáleží, ale punk a metal nedam. Zpěv mi moc nejde kytara,klávesy",
+      "description": "Hledám kapelu Měl by někdo zájem o holku, co má ráda hudbu? Základy hry na piano akustickou kytaru, elektrickou neumím, dobře zvládnu i flétnu. Na žánru tolik nezáleží, ale punk a metal nedam. Zpěv mi moc nejde kytara,klávesy",
+      "externalLinks": [],
+      "influences": [],
+      "genres": [],
+      "isPrague": true,
+      "source": "Bandmate",
+      "score": 66,
+      "reasons": [
+        "Praha",
+        "lokální networking"
+      ]
+    },
     {
       "id": "hudebnibazar:802229",
       "title": "Kytarista hledá kapelu (post-hardcore,post-rock,indie rock)",
